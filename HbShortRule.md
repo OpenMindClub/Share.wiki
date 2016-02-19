@@ -1,0 +1,82 @@
+# 缩写规约
+
+为统一各元素的标识追踪方便团队协作，特此约定一组简单缩写，代表固定属性。
+
+
+## 常用指代
+
+（常见于文件名、标签系统或 commit line 中，注意大小写）
+
++ `WIP` ~ Work In Press 任务进行中
++ `PR` ~ Public Relationship 公关稿
++ `HR` ~ Human Resource 人力资源/人事
++ `Ml` ~ Mailling-list 邮件列表通告
++ `SOP` ~ Standard Operating Procedure 标准操作流程
++ `BGM` ~ Background Music 背景音乐
++ `Hb` ~ Handbook 手册
++ `Doc` ~ Document 文档
++ `Docs` ~ Google Docs 谷歌在线共享文档
++ `Idx` ~ Index 索引
++ `Info` ~ Infomation 资料(注意和索引类文档性质上的区别)
++ `Rec` ~ Record 录音
++ `Rep` ~ Report 报告
++ `Res` ~ Resource 资源
++ `Ref` ~ Reference 参考（资料）
++ `Fb` ~ Feedback 反馈
++ `Tep` ~ Template 模板
++ `Ol` ~ Outline 大纲/提纲
++ `OC` ~ Organizing Committee 
++ `Gen` ~ 梗 ，那种有 meme 性能的短剧情
++ `Del` ~ Delete 删除
++ `upd` ~ update 更新
++ `KM` ~ Knowledge Management 知识管理
++ `LM` ~ LogMeeting 会议纪要
++ `wt` ~ worktile 
++ `w` ~ week 周
++ `d` ~ day 天
++ `4` ~ for
++ `2` ~ to 
+
+
+## 数字
+
+- 充分使用程序思想
+- 数字序列从 0 开始
+- 自然周从 星期天开始,计为 `第0日`
+
+## 时间
+
+- `w` ~ week 周
+- `d` ~ day 日
+- `h` ~ hour 小时
+- 时间的表述最短为 `.5h` ~ 半小时
+- 以固定的项目起点为中心点，以课程举例，假设 20151010 开课
+    + 开课前,为负数
+        * `-4wd3` 为 10.10前四周第三天,即 150916
+    + 开课后,为正数
+        * `0wd3` 为 10.10当周第三天,即 151014
+
+
+
+## 开智学堂课程常用标识
+
+### 专用代号
+
+- `OM` ~ OpenMind 开智学堂
+- `Writer` ~ 认知写作学课程
+- `Py` ~ Python 课程
+- `Data` ~ 数据科学 课程
+- `Hacker` ~ 像黑客一样创作 课程
+- `101` ~ 基础班第一期
+- `102` ~ 基础班第二期
+- `201` ~ 进阶班第一期
+- `202` ~ 进阶班第二期
+- `301` ~ 高级班第一期
+- `302` ~ 高级班第二期
+
+举例：
+
+`OMWriter101` ~ 开智学堂认知写作学基础班第一期
+在文件名中各课程还可进一步简写为 `OMW`  `OMPy` `OMD` `OMH` 
+
+

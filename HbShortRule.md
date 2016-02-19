@@ -64,7 +64,7 @@
 ### 专用代号
 
 - `OM` ~ OpenMind 开智学堂
-- `Writer` ~ 认知写作学课程
+- `Writer` ~ 认知写作学 课程
 - `Py` ~ Python 课程
 - `Data` ~ 数据科学 课程
 - `Hacker` ~ 像黑客一样创作 课程

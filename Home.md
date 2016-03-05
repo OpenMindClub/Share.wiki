@@ -1,1 +1,5 @@
-Welcome to the KnowledgeManager wiki!
+# 开智学堂共享仓库
+
+本仓库主要用于存放各课程常用资料，资料索引见 sidebar 。
+
+

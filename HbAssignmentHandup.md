@@ -4,11 +4,11 @@
 开智学堂常用 GitHub 作为课程主题讨论、提交&互评作业平台，为方便学员快速上手，往期优秀学员 [@Scott Ming](https://github.com/scottming) 和开智同事 [@Azeril](https://github.com/Azeril) 录了视频教程说明常用操作和注意事项，供参考:
 
 
-0.0 为什么使用 GitHub 作为教学平台
-1.0 在网页上如何提交笔记&互评
-1.1 如何用 GitHub 客户端提交笔记&互评
-1.2 如何用命令行提交笔记&互评
-2.0 在课程仓库发布主题讨论注意事项
+[0.0 为什么使用 GitHub 作为教学平台](http://1931.vod.myqcloud.com/1931_2f940f50e2d111e5a2a22790a03305c4.f0.mp4)
+[1.0 在网页上如何提交笔记&互评](http://1931.vod.myqcloud.com/1931_2e4060c0e2d811e5a2a22790a03305c4.f0.mp4)
+[1.1 如何用 GitHub 客户端提交笔记&互评](http://1931.vod.myqcloud.com/1931_2ee6c044e2da11e5a2a22790a03305c4.f0.mp4)
+[1.2 如何用命令行提交笔记&互评](http://1931.vod.myqcloud.com/1931_b41ff5fae2da11e582aa65c181fdba13.f0.mp4)
+[2.0 在课程仓库发布主题讨论注意事项](http://1931.vod.myqcloud.com/1931_79b0a29ce2db11e5a2a22790a03305c4.f0.mp4)
 
 ## 注意
 
@@ -23,7 +23,7 @@
 	>
 	> 现在，大多数的计算机用户只是熟悉图形用户界面（GUI），并且产品供应商和此领域的学者会灌输给用户这样的思想， 命令行界面（CLI）是过去使用的一种很恐怖的东西。这就很不幸，因为一个好的命令行界面， 是用来和计算机进行交流沟通的非常有效的方式，正像人类社会使用文字互通信息一样。人们说，“图形用户界面让简单的任务更容易完成， 而命令行界面使完成复杂的任务成为可能”，到现在这句话仍然很正确。
 	
-	若想学习更多命令行的知识，他推荐这本极品好书：[《TLCL》](http://billie66.github.io/TLCL/book/chap01.html)， 若想了解 Git，可以看看 [《Git 简明指南》](http://rogerdudler.github.io/git-guide/index.zh.html)，[《廖雪峰的 Git 教程》](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)。
+	若想学习更多命令行的知识，他推荐这本书：[《TLCL》](http://billie66.github.io/TLCL/book/chap01.html)， 若想了解 Git，可以看看 [《Git 简明指南》](http://rogerdudler.github.io/git-guide/index.zh.html)，[《廖雪峰的 Git 教程》](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)，若想练习 git 使用，可以直接在 [Code School - Try Git](https://try.github.io/levels/1/challenges/1) 尝试。
 	
 	
 	

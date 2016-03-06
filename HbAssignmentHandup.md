@@ -24,7 +24,7 @@
 	>
 	> 现在，大多数的计算机用户只是熟悉图形用户界面（GUI），并且产品供应商和此领域的学者会灌输给用户这样的思想， 命令行界面（CLI）是过去使用的一种很恐怖的东西。这就很不幸，因为一个好的命令行界面， 是用来和计算机进行交流沟通的非常有效的方式，正像人类社会使用文字互通信息一样。人们说，“图形用户界面让简单的任务更容易完成， 而命令行界面使完成复杂的任务成为可能”，到现在这句话仍然很正确。
 	
-	若想学习更多命令行的知识，他推荐这本书：[《TLCL》](http://billie66.github.io/TLCL/book/chap01.html)， 若想了解 Git，可以看看 [《Git 简明指南》](http://rogerdudler.github.io/git-guide/index.zh.html)，[《廖雪峰的 Git 教程》](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)，若想练习使用 git ，可以直接在 [Code School - Try Git](https://try.github.io/levels/1/challenges/1) 尝试。
+	若想学习更多命令行的知识，他推荐这本书：[《TLCL》](http://billie66.github.io/TLCL/book/chap01.html)， 若想了解 Git，可以看看 [《Git 简明指南》](http://rogerdudler.github.io/git-guide/index.zh.html)，[《廖雪峰的 Git 教程》](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)，若想练习使用 Git ，可以直接在 [Code School - Try Git](https://try.github.io/levels/1/challenges/1) 尝试。
 	
 	
 	

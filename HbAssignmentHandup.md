@@ -11,7 +11,7 @@
 
 ## 注意
 
-1. 以上操作建立在你已 Fork 课程主库的前提下，如果你未 Fork，需先 Fork，参考下图右上角红框中的图标：
+1. 以上操作建立在你已 Fork 课程主库的前提下，如果你未 Fork，需先 Fork，参考下图，点击右上角红框中的 `Fork` 图标：
 ![](http://7xjuve.com1.z0.glb.clouddn.com/160301-how_to_fork.png?imageView2/2/w/800)
 
 	如果 Fork 了某仓库后不想要了，可进入 Fork 下来的这个仓库 setting 页面拉到最底下，选择 `Delete this repository` 后按提示操作。

@@ -42,13 +42,13 @@
 ### 活动前
 
 1. 开智简单整理了一份[各地活动场地资源列表](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)，欢迎增补你所在城市适合学员互助活动的场地。
-2. 活动开始前 5 天，发起人需在 Issue 发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 模板](#1)。
+2. 活动开始前 5 天，发起人需在 Issue 发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 规约](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)。
 3. 活动所用水牌见 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8），欢迎将背景替换有本地特色的图片。请提前打印好带到活动现场。
 
 
 ### 活动现场
 
-1. 具体参考[现场流程建议](#2)，欢迎发挥你的创意弄出更多有意思的玩法。
+1. 具体参考[现场流程建议](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#%E7%8E%B0%E5%9C%BA%E6%B5%81%E7%A8%8B%E5%BB%BA%E8%AE%AE)，欢迎发挥你的创意弄出更多有意思的玩法。
 2. 现场别忘了抓拍精彩瞬间哦！
 3. 如果是线上活动，别忘了截图;-)
 
@@ -121,7 +121,7 @@
 ### 2. 提及资源汇总
 
 - [各地活动场地资源](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)
-- [互助活动 Issue 报名模板](#1)
+- [互助活动 Issue 报名模板](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)
 - 活动水牌 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8）
 - 快速写作玩法（待增补）
 

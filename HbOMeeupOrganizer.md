@@ -41,7 +41,7 @@
 
 ### 活动前
 
-1. 开智简单整理了一份[各地活动场地资源列表](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)，欢迎增补你所在城市适合学员互助活动的场地。
+1. 发起人尽量在活动开始前 6 天确认场地，场地选址可参考开智之前简单整理的[各地活动场地资源列表](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)。欢迎你增补所在城市适合学员互助活动的场地。
 2. 活动开始前 5 天，发起人需在 Issue 发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 规约](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)。
 3. 活动所用水牌见 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8），欢迎将背景替换有本地特色的图片。请提前打印好带到活动现场。
 

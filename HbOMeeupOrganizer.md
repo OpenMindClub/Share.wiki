@@ -17,8 +17,8 @@
 以 7~10 人 2 h 的互助活动为例：
 
 - `10mins` 自我介绍/本周进度更新
-- `30mins` 互评每周作业
-- `60mins` 快速写作练习+互评
+- `50mins` 现场快速写作
+- `40mins` 互评
 - `15mins` 自由交流 BP 进展
 - `5mins`  发起人小结+合影
 
@@ -104,13 +104,16 @@
 - **费用**：预计人均 30 元
 - **活动流程**：
 	- `10mins` 自我介绍/本周进度更新
-	- `30mins` 互评本周作业
-	- `60mins` 快速写作练习+互评
+	- `50mins` 现场快速写作
+	- `40mins` 互评
 	- `15mins` 自由交流 BP 进展
-	- `5mins`  小结+合影
+	- `5mins`  发起人小结+合影
+- **温馨提示**：
+	- 请提前积累写作卡片素材，具体参考[纳博科夫的卡片 - 阳志平的网志](http://www.yangzhiping.com/psy/nabokov.html)及课程视频中关于快速写作的建议
+	- 现场练习快速写作，别忘了带上你的笔记本电脑
 - **报名方式**：1wd5 20:00 前回复本 Issue 你的
 	- 名号
-	- 本周作业/笔记链接
+	- 本周学习心得/笔记链接
 	- 想讨论的问题
 
 
@@ -123,7 +126,6 @@
 - [各地活动场地资源](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)
 - [互助活动 Issue 报名模板](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)
 - 活动水牌 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8）
-- 快速写作玩法（待增补）
 
 
 ## CHANGELOG 

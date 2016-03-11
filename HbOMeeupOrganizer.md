@@ -1,7 +1,7 @@
 # 认知写作学学员互助活动指南 | 开智学堂
 
 
-认知写作学二期课程鼓励各地学员自行发起学员互助活动，快速写作完成当周作业、相互点评反馈、交流结课大作业 BP 进展。特此起草学员互助活动指南，供各地学员互助活动组织者参考。
+认知写作学二期课程鼓励各地学员自行发起学员互助活动，每周快速写作完成当周作业、相互点评反馈、交流结课大作业 BP 进展。特此起草学员互助活动指南，供各地学员互助活动组织者参考。
 
 ## 互助活动概览
 
@@ -27,7 +27,7 @@
 ### 筹备流程建议
 
 
-以活动当天为 0d ，活动前后需要发起人牵头做以下准备：
+以活动当天为 `0d` ，活动前后需要发起人牵头做以下准备：
 
 - `-6d` ，确认活动时间地点
 - `-5d` ，在 writer002 仓库发布活动报名 Issue，并通知所在地区成员
@@ -42,7 +42,7 @@
 ### 活动前
 
 1. 发起人尽量在活动开始前 6 天确认场地，场地选址可参考开智之前简单整理的[各地活动场地资源列表](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)。欢迎你增补所在城市适合学员互助活动的场地。
-2. 活动开始前 5 天，发起人需在 Issue 发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 规约](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)。
+2. 活动开始前 5 天，发起人需在 [Issues · OpenMindClub/Writer002](https://github.com/OpenMindClub/Writer002/issues) 发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 规约](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)。
 3. 活动所用水牌见 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8），打开 psd 或 ppt 文件，插入有本地特色的图片作为背景，类似下图，就可以做出本地活动的水牌啦。请提前打印好带到活动现场。
 ![](http://openmindclub.qiniudn.com/share/OMeetupPost)
 
@@ -77,7 +77,7 @@
 
 ### 其它
 
-活动组织经验交流、问题探讨，优先在 [Issues · OpenMindClub/Share](https://github.com/OpenMindClub/Share/issues) 进行。若有封闭性问题想确认，联系活动对接人 @章小靛 就好：）
+若有疑问或交流活动组织经验，优先在 [Issues · OpenMindClub/Share](https://github.com/OpenMindClub/Share/issues) 进行。若有封闭性问题想确认，联系活动对接人 @章小靛 就好：）
 
 ## 附：
 
@@ -131,7 +131,7 @@
 - 活动水牌 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8）
 
 
-PS.本指南不定期增补更新，建议以链接方式查看
+PS.本指南不定期增补更新，建议以链接方式查看。
 
 ## CHANGELOG 
 

@@ -77,7 +77,7 @@
 
 ### 其它
 
-活动组织经验交流、问题探讨，优先在。。。进行。若有封闭性问题想确认，联系活动对接人 @章小靛 就好：）
+活动组织经验交流、问题探讨，优先在 [Issues · OpenMindClub/Share](https://github.com/OpenMindClub/Share/issues) 进行。若有封闭性问题想确认，联系活动对接人 @章小靛 就好：）
 
 ## 附：
 

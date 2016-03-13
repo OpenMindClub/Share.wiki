@@ -14,7 +14,7 @@ GitHub 作为本次课程的主题交流、笔记提交&互评、活动发起及
 
 >GitHub 作为全球最大的程序员协作平台，必然有优雅高效的消息提醒机制。但你收件箱不断收到 GitHub Writer002 仓库的消息，白花花一片心烦意乱。为什么你收到的消息提醒方式如此不优雅？
 
-其实只要连问自己 3 个为什么，一般都能找到解决方案。
+其实只要连问自己 3 个为什么，一般都能找到解决思路。
 
 ## 分析
 
@@ -23,7 +23,7 @@ GitHub 作为本次课程的主题交流、笔记提交&互评、活动发起及
 
 - 为什么我会收到这个 Writer002 仓库的提醒？
  
-	>因为你 `watching` 这个仓库。参考：
+	>因为你 `watching` 了这个仓库。参考：
 	
 	> - [About notifications - User Documentation](https://help.github.com/articles/about-notifications/)
 	> - [Watching repositories - User Documentation](https://help.github.com/articles/watching-repositories/)
@@ -44,6 +44,7 @@ GitHub 作为本次课程的主题交流、笔记提交&互评、活动发起及
 
 1. 在 Issues 发布通告正文，正文中输入 `@OpenMindClub/writer002`  mention [writer002 team](https://github.com/orgs/OpenMindClub/teams/writer002)
 2. 在微信群中用群公告的方式 @所有人 通知大伙儿查看该公告 Issue，且给出 Issue 链接
+3. 用 email 通知近期需要重点查看的 Issue 公告
 
 嗯哼，基于这些已知信息，现在你基本能根据自己需求，想到如何避免被 issue 信息轰炸又不错过课程重要通知了吧！如果没有，来看看别人如何解决这个问题的----
 
@@ -60,7 +61,7 @@ GitHub 作为本次课程的主题交流、笔记提交&互评、活动发起及
 ### 所需条件
 
 - 环境上没啥要求，能正常使用 web 版邮箱就好
-- 但有习惯要求，以下配置适合经常查看 GitHub 消息人士，如果你平常就很少登陆 GitHub 页面，那请配置完后留意
+- 但有习惯要求，以下配置适合经常查看 GitHub 消息人士，如果你平常就很少登陆 GitHub 页面，那请配置完后留意`注意1`
 
 ### 配置步骤
 
@@ -79,10 +80,10 @@ GitHub 作为本次课程的主题交流、笔记提交&互评、活动发起及
 再处理一下炸裂的收件箱，让来自 writer002 repo 的通知不出现在收件箱，直接过滤到某个标签或文件夹下。以本次课程最多人使用的腾讯系邮箱举例：
 
 4. 观察所收到的课程通知邮件共同特点：
-	5. 发件人都为 notifications@github.com 
-	6. 主题前缀 Writer002
+	5. 发件人都为 `notifications@github.com` 
+	6. 邮件主题前缀 `Writer002`
 4. 查询所用邮箱邮件过滤规则配置方式： [什么是收信规则/过滤器？我怎样设置它们？_腾讯邮箱帮助中心](http://service.mail.qq.com/cgi-bin/help?subtype=1&&id=14&&no=157)
-	5. 在 `如果发件人包含` 选项中填入 notifications@github.com ，在 `如果主题中包含` 选项中填入 Writer002 ，
+	5. 在 `如果发件人包含` 选项中填入 `notifications@github.com` ，在 `如果主题中包含` 选项中填入 `Writer002` ，
 	4. 将邮件移动到 `认知写作学二期` 文件夹，并标记 `GitHub` 标签
 	5. 保存配置，在弹出的提示中选择应用到已有邮件
 
@@ -102,19 +103,19 @@ GitHub 作为本次课程的主题交流、笔记提交&互评、活动发起及
  - [网易邮箱帮助中心_如何设置邮件“来信分类”功能？](http://help.mail.163.com/faqDetail.do?code=d7a5dc8471cd0c0e8b4b8f4f8e49998b374173cfe9171305fa1ce630d7f67ac25b3018a9ebe40944)
 	- 不属于以上派系就自行动手检索 `收信规则+邮箱域名` 等关键词吧
 - 会话模式设置参见
-	- Gmail 默认为会话模式，不必更改
+	- Gmail 默认为会话模式，不必更改（人生苦短，快用 Gmail）
 	- [网易邮箱帮助中心_如何开通/关闭邮件会话?](http://help.mail.163.com/faqDetail.do?code=d7a5dc8471cd0c0e8b4b8f4f8e49998b374173cfe9171305fa1ce630d7f67ac2beef4a0361bc9569)
 	- 不属于以上派系就自行动手检索 `会话模式+邮箱域名` 等关键词吧
 
-总之，GitHub 肯定可以配置成让你舒服的样子，用对 GitHub 能幸福的！
+总之，GitHub 肯定可以配置成让你舒服的样子，**用对 GitHub 能幸福的**！
 
 ## 注意
 
 
 1. 课程会有不少有意思的、由学员发起的 Issue 讨论，按以上方式配置后就没法及时知晓了，所以，建议课程期间至少每三天固定时间看看 GitHub  Issues 消息，并重点查看学员群公告通知要看的 Issue；
-2. 自己参与了某个 Issue 却不想持续收到 email 通知，比如报名了 [认知写作学二期开学典礼 ](https://github.com/OpenMindClub/Writer002/issues/21) ，可以进入该 Issue 页面，如图示点选该 Issue 旁的 Unsubscribe 选项，这样就不会再收到这个 Issue 的通知啦；
+2. 自己参与了某个 Issue 却不想持续收到 email 通知，比如报名了 [认知写作学二期开学典礼 ](https://github.com/OpenMindClub/Writer002/issues/21) ，可以进入该 Issue 页面，如图示点选该 Issue 旁的 `Unsubscribe` 选项，这样就不会再收到这个 Issue 的通知啦；
 	 ![](https://camo.githubusercontent.com/d870aee1814992dc15a10adb3c116dcf2d95eb94/687474703a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f3435343937362d353634653639663639383162396365322e6a70673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430)    
-3. 入手一个新工具，先翻**官方文档**，可以让自己少走很多弯路。遇到问题先找官方文档查阅一手资料也是很多高手的默认习惯。《[GitHub Help](https://help.github.com/)》，你翻过吗？
+3. 入手一个新工具，先翻**官方文档**，可以让自己少走很多弯路。遇到问题先找官方文档查阅一手资料也是很多高手的默认习惯。《[GitHub Guides](https://guides.github.com/)》《[GitHub Help](https://help.github.com/)》，你翻过吗？
 
 ## CHANGELOG 
 

@@ -1,7 +1,14 @@
 # 开智学堂作业提交&互评指南
 
 
-开智学堂常用 GitHub 作为课程主题讨论、提交&互评作业平台，为方便学员快速上手，往期优秀学员 [@Scott Ming](https://github.com/scottming) 和开智同事 [@Azeril](https://github.com/Azeril) 录了视频教程说明常用操作和注意事项，供参考:
+开智学堂常用 GitHub 作为课程主题讨论、提交&互评作业平台，你就把它当做一个web在线写作网站使用即可，不必掌握 git 命令。为方便学员快速上手，往期优秀学员 [@Scott Ming](https://github.com/scottming) 和开智同事 [@Azeril](https://github.com/Azeril) 录了视频教程说明常用操作和注意事项，供参考。
+
+以下操作建立在你已 Fork 课程主库的前提下，如果你未 Fork，需先 Fork，参考下图，点击右上角红框中的 `Fork` 图标：
+![](http://7xjuve.com1.z0.glb.clouddn.com/160301-how_to_fork.png?imageView2/2/w/800)
+
+如果 Fork 了某仓库后不想要了，可进入 Fork 下来的这个仓库 setting 页面拉到最底下，选择 `Delete this repository` 后按提示操作。
+
+Fork 成功后，来看视频吧——
 
 - [0.0 为什么使用 GitHub 作为教学平台](http://1931.vod.myqcloud.com/1931_2f940f50e2d111e5a2a22790a03305c4.f0.mp4)
 - [1.0 在网页上如何提交笔记&互评](http://1931.vod.myqcloud.com/1931_2e4060c0e2d811e5a2a22790a03305c4.f0.mp4)
@@ -11,10 +18,7 @@
 
 ## 注意
 
-1. 以上操作建立在你已 Fork 课程主库的前提下，如果你未 Fork，需先 Fork，参考下图，点击右上角红框中的 `Fork` 图标：
-![](http://7xjuve.com1.z0.glb.clouddn.com/160301-how_to_fork.png?imageView2/2/w/800)
-
-	如果 Fork 了某仓库后不想要了，可进入 Fork 下来的这个仓库 setting 页面拉到最底下，选择 `Delete this repository` 后按提示操作。
+1. 参考视频中的演示，本期课程会 GitHub 网页版和客户端常用操作即可，尤其[通过客户端提交 MarkDown 文件](https://guides.github.com/activities/forking/)、查看修订记录、[使用 Issue 进行讨论](https://guides.github.com/features/issues/)）。
 
 2. 提交改动 commit 时，Summary 处尽量用`英文`概括总结改动内容。
 

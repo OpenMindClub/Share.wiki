@@ -66,6 +66,12 @@ A：关于三者之间的关系。这个理论源头受益于大师的大师，�
 
 ```
 
+
+# 资源链接
+
+- 2wd6 录音 [http://pan.baidu.com/s/1o8pcxT4](http://pan.baidu.com/s/1o8pcxT4) 密码: t4ui
+- 3wd6 录音 [http://pan.baidu.com/s/1o8iqLbs](http://pan.baidu.com/s/1o8iqLbs) 密码: krh4
+
 # ChangeLog
 
 - 160406 @小靛 创建 

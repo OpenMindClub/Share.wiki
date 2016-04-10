@@ -26,6 +26,7 @@
 + `Tep` ~ Template 模板
 + `Ol` ~ Outline 大纲/提纲
 + `OC` ~ Organizing Committee 组委会
++ `OKR` ~  Objectives and Key Results 目标和关键成果
 + `Gen` ~ 梗 ，那种有 meme 性能的短剧情
 + `Del` ~ Delete 删除
 + `upd` ~ update 更新

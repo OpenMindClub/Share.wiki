@@ -7,36 +7,50 @@
 
 （常见于文件名、标签系统或 commit line 中，注意大小写）
 
-+ `WIP` ~ Work In Press 任务进行中
-+ `PR` ~ Public Relationship 公关稿
-+ `HR` ~ Human Resource 人力资源/人事
-+ `Ml` ~ Mailling-list 邮件列表通告
-+ `SOP` ~ Standard Operating Procedure 标准操作流程
-+ `BGM` ~ Background Music 背景音乐
+### 文件属性
+
+
 + `Hb` ~ Handbook 手册
 + `Doc` ~ Document 文档
-+ `Docs` ~ Google Docs 谷歌在线共享文档
 + `Idx` ~ Index 索引
 + `Info` ~ Infomation 资料(注意和索引类文档性质上的区别)
-+ `Rec` ~ Record 录音
-+ `Rep` ~ Report 报告
 + `Res` ~ Resource 资源
 + `Ref` ~ Reference 参考（资料）
 + `Fb` ~ Feedback 反馈
 + `Tep` ~ Template 模板
 + `Ol` ~ Outline 大纲/提纲
++ `Ml` ~ Mailling-list 邮件列表通告，开智学堂课程团队中常指每周通告 Issue 发布的通告文案
+
+
+### 业界通用名词指代
+
++ `CIS` ~ Corporate Identity System 企业形象识别系统
++ `PR` ~ Public Relationship 公关
++ `HR` ~ Human Resource 人力资源/人事
++ `SOP` ~ Standard Operating Procedure 标准操作流程
++ `BGM` ~ Background Music 背景音乐
 + `OC` ~ Organizing Committee 组委会
 + `OKR` ~  Objectives and Key Results 目标和关键成果
++ `KM` ~ Knowledge Management 知识管理
+
+
+
+### 专有产品缩写
+
++ `Docs` ~ Google Docs 谷歌在线共享文档
++ `wt` ~ worktile 
++ `OM`/`OMC` ~ `OpenMind`/`OpenMindClub`  开智学堂
+
+### 其它
+
 + `Gen` ~ 梗 ，那种有 meme 性能的短剧情
 + `Del` ~ Delete 删除
 + `upd` ~ update 更新
-+ `KM` ~ Knowledge Management 知识管理
-+ `LM` ~ LogMeeting 会议纪要
-+ `wt` ~ worktile 
 + `w` ~ week 周
 + `d` ~ day 天
 + `4` ~ for
 + `2` ~ to 
+
 
 
 ## 数字
@@ -87,5 +101,6 @@
 
 ## CHANGELOG 
 
+- 160413 闪闪对常见缩写区分组块
 - 160219 闪闪创建
 

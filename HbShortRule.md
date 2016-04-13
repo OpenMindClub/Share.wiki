@@ -31,7 +31,7 @@
 + `BGM` ~ Background Music 背景音乐
 + `OC` ~ Organizing Committee 组委会
 + `OKR` ~  Objectives and Key Results 目标和关键成果
-+ `KM` ~ Knowledge Management 知识管理
+
 
 
 
@@ -43,6 +43,7 @@
 
 ### 其它
 
++ `KM` ~ Knowledge Management 知识管理
 + `Gen` ~ 梗 ，那种有 meme 性能的短剧情
 + `Del` ~ Delete 删除
 + `upd` ~ update 更新

@@ -25,6 +25,7 @@
 ### 业界通用名词指代
 
 + `CIS` ~ Corporate Identity System 企业形象识别系统
++ `CRM` ~ Customer Relationship Management 客户关系管理
 + `PR` ~ Public Relationship 公关
 + `HR` ~ Human Resource 人力资源/人事
 + `SOP` ~ Standard Operating Procedure 标准操作流程

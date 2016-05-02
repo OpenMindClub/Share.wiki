@@ -1,7 +1,7 @@
 # 开智学堂作业提交&互评指南
 
 
-开智学堂常用 GitHub 作为课程主题讨论、提交&互评作业平台，你就把它当做一个web在线写作网站使用即可，不必掌握 git 命令。为方便学员快速上手，往期优秀学员 [@Scott Ming](https://github.com/scottming) 和开智同事 [@Azeril](https://github.com/Azeril) 录了视频教程说明常用操作和注意事项，供参考。
+开智学堂常用 GitHub 作为课程主题讨论、提交&互评作业平台，若是非技术类课程（编程、数据科学）学员，你就把它当做一个web在线写作网站使用即可，不必掌握 git 命令。为方便学员快速上手，往期优秀学员 [@Scott Ming](https://github.com/scottming) 和开智同事 [@Azeril](https://github.com/Azeril) 录了视频教程说明常用操作和注意事项，供参考。
 
 以下操作建立在你已 Fork 课程主库的前提下，如果你未 Fork，需先 Fork，参考下图，点击右上角红框中的 `Fork` 图标：
 ![](http://7xjuve.com1.z0.glb.clouddn.com/160301-how_to_fork.png?imageView2/2/w/800)
@@ -35,6 +35,7 @@ Fork 成功后，来看视频吧——
 
 ## CHANGELOG 
 
+- 160502 闪闪增补不需掌握 Git 命令的学员条件
 - 160305 闪闪根据 @Scott 提供的材料重构
 
 

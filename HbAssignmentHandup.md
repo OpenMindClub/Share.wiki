@@ -18,7 +18,7 @@ Fork 成功后，来看视频吧——
 
 ## 注意
 
-1. 参考视频中的演示，本期课程会 GitHub 网页版和客户端常用操作即可，尤其[通过客户端提交 MarkDown 文件](https://guides.github.com/activities/forking/)、查看修订记录、[使用 Issue 进行讨论](https://guides.github.com/features/issues/)）。
+1. 参考视频中的演示，非技术类课程会 GitHub 网页版和客户端常用操作即可，尤其[通过客户端提交 MarkDown 文件](https://guides.github.com/activities/forking/)、查看修订记录、[使用 Issue 进行讨论](https://guides.github.com/features/issues/)）。
 
 2. 提交改动 commit 时，Summary 处尽量用`英文`概括总结改动内容。
 

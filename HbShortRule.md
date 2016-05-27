@@ -32,6 +32,7 @@
 + `BGM` ~ Background Music 背景音乐
 + `OC` ~ Organizing Committee 组委会
 + `OKR` ~  Objectives and Key Results 目标和关键成果
++ `SNS` ~ Social Networking Service 社交网络服务
 
 
 

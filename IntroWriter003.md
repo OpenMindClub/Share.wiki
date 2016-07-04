@@ -69,6 +69,8 @@ Part4：文序（文章篇章结构）
 
 ## 课程资源索引
 
+>如果你现在点击以下索引中一些链接出现 404 ，别着急，正式开课后你就有权限浏览啦。
+
 ### 学习材料
 
 - [认知写作学三期课程预习建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionCoursePreview) 

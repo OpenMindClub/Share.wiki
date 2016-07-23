@@ -1,6 +1,6 @@
 # 志愿者 QA 整理注意事项
 
-~ 认知写作学二期采用语音答疑，志愿者进行整理工作。本手册帮助志愿者更好地进行答疑整理工作。
+~ 认知写作学三期采用语音答疑，志愿者进行整理工作。本手册帮助志愿者更好地进行答疑整理工作。
 
 ## 任务
 
@@ -9,18 +9,19 @@
 ## 流程
 
 - 周六阳老师答疑
-- 周一 12:00 前 @小靛 将文字稿发至志愿者邮箱
-- 周一 ~ 周三 志愿者进行答疑整理，整理完毕后联系 @小靛 对接
+- 周日 18:00 前 @余姗 将文字稿发至志愿者邮箱并在微信群通知
+- 周日 ~ 周二 志愿者分工协作进行答疑整理，整理完毕后联系 @余姗 对接
+- 周二交付给阳志平老师确认修改
+- 周三发布答疑文字稿件
 
 ## 整理格式
 
 - 平台：GitHub 
 	- 志愿者协同分工处理，初稿整理至**个人仓库**中
-		- 例：整理 3w 答疑，即在个人仓库`XX 你的 GitHub 名/BookWriter002` `chapter03` 文件夹 新建 3wd6 文档。
-		- 可参考[BookWriter002/2wd6 QA.md at master · TineeOne/BookWriter002](https://github.com/TineeOne/BookWriter002/blob/master/chapter02/2wd6%20QA.md)
+		- 例：整理 1w 答疑，即在个人仓库`XX 你的 GitHub 名/WOO3 `chapter01` 文件夹 新建 1wd6 文档。
 	- 分工整理完毕后志愿者进行交叉检查
 		- 修改/增补对方整理内容
-		- 双方达成一致将终稿交接至 @小靛
+		- 双方达成一致将终稿交接至 @余姗
 - 内容修订工作：
 	- 将 QA 按照组块整理
 		- 例：课程内容、写作、学习习惯
@@ -30,7 +31,7 @@
 - 建议格式：
 	- 主题为上，不拘泥于答题顺序及解答。
 		- 最终目的是为了进行知识沉淀
-	- 注：当周学员问题可点击[仓库](https://github.com/OpenMindClub/Writer002/issues)`label`标签统一查看
+	- 注：当周学员问题可点击* [Issues · OpenMindClub/Writer003](https://github.com/OpenMindClub/Writer003/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion)
 
 ```
 # Xw QA（此处为标题）
@@ -66,12 +67,8 @@ A：关于三者之间的关系。这个理论源头受益于大师的大师，�
 
 ```
 
-
-# 资源链接
-
-- 2wd6 录音 [http://pan.baidu.com/s/1o8pcxT4](http://pan.baidu.com/s/1o8pcxT4) 密码: t4ui
-- 3wd6 录音 [http://pan.baidu.com/s/1o8iqLbs](http://pan.baidu.com/s/1o8iqLbs) 密码: krh4
-
 # ChangeLog
 
+- 160723 余姗修订
 - 160406 @小靛 创建 
+

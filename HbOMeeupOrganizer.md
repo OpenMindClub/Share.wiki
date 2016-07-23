@@ -48,7 +48,7 @@
 - `-5d` ，在 writer002 仓库发布活动报名 Issue，并通知所在地区成员
 - `-1d` ，提醒报名同学留意明日活动时间地点
 - `0d` ，张罗现场活动
-- `2d` ，将活动小结、照片等材料发布到报名 Issue 中，并通知活动对接人 (@gaohe) 查收
+- `2d` ，将活动小结、照片等材料发布到报名 Issue 中，并通知活动对接人 (@shanzibnu) 查收
 
 
 ## 各筹备环节说明
@@ -88,11 +88,11 @@
   		- 文件夹以 `city_date` 命名，比如 `beijing_1wd6`
   		- 在 Issue 中给出该文件夹的共享链接
 	
-发布后及时通知活动对接人 @章小靛 查收。
+发布后及时通知活动对接人 @shanzibnu 查收。
 
 ### 其它
 
-若有疑问或交流活动组织经验，优先在 [Issues · OpenMindClub/Share](https://github.com/OpenMindClub/Share/issues) 进行。若有封闭性问题想确认，联系活动对接人 @章小靛 就好：）
+若有疑问或交流活动组织经验，优先在 [Issues · OpenMindClub/Share](https://github.com/OpenMindClub/Share/issues) 进行。若有封闭性问题想确认，联系活动对接人 @余姗 就好：）
 
 ## 附：
 
@@ -101,7 +101,7 @@
 
 互助活动统一在 Issue 发布，发布时注意：
 
-- title：`*wd*|城市名+学员互助活动`，例如 `1wd6 北京 学员互助活动`
+- title：`*wd*|城市名+学员互助活动`，例如 `1wd6 | 北京 学员互助活动`
 - label：`Meetup`、`所在大区`
 - assignee： yourself
 - 内容要点：
@@ -150,6 +150,7 @@ PS.本指南不定期增补更新，建议以链接方式查看。
 
 ## CHANGELOG 
 
+- 160709 闪闪修订活动对接人
 - 160509 闪闪根据 [【深圳线下见面会】](https://github.com/OpenMindClub/Writer002/issues/159) 优秀实践增补现场流程方案二
 - 160306 闪闪重构并发布在 Share 仓库
 - 160302 小鹤创建

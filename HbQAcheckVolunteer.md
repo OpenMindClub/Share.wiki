@@ -15,15 +15,15 @@
 - 协作流程
   - @余姗 新建 wiki 页面发布速记稿件并告知志愿者分工协作方式
   - 志愿者内部分工后在相应的 wiki 针对各自负责部分着手整理，将内容分为不同组块
-  - 将涉及已有组块的内容迁移更新到相应文档当中
-	    - 学习习惯建议 * [SuggestionLearningStyle · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
-	    - 写作建议组块 * [SuggestionWriting · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
-	    - 可根据内容划分出独立的小组块
+  - 结合二期已有内容增补，将涉及已有组块的内容迁移更新到相应文档当中
+	    - 学习习惯建议更新在此处 * [SuggestionLearningStyle · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
+	    - 写作建议组块更新在此处 * [SuggestionWriting · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
+	    - 根据内容多少以及完整度划分出独立的小组块
 		    - 如写作清单编制建议 * [HbWritingStyleChecklist · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)
 
  - 将未能按照主题迁移的部分保留到原文档，并附上已经迁移出去的内容的相应链接
 	  - 如二期认知写作学1w 答疑整理 [Writer002 1wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-1wQA)
-	   - 如二期认知写作学2w 答疑整理 [Writer002 2wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-2wQA)
+	  - 如二期认知写作学2w 答疑整理 [Writer002 2wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-2wQA)
    
 - 协作规约
   - 文档命名：最终交付文档命名为 XwQA，各自建立的页面命名为 XwQAPart1/2/3
@@ -34,8 +34,9 @@
 
 - 内容修订工作：
 	- 将 QA 按照组块整理，便于知识沉淀。
-	  - 如在答疑部分可以分为课程内容、写作、学习习惯三个大组块，重新对问题解答过程进行排序
+	  - 如在答疑部分可以分为课程内容理解、写作建议、学习习惯建议三个大组块，重新对问题解答过程进行排序
 	  - 如在作业点评环节，可以根据涉及的知识点作为组块，将体现同一知识点的作业点评纳入该组块之下
+	- 答疑部分注意结合学员答疑后已有理解，关注相关 Issue 的更新情况
 	- 针对速记稿中错误进行修订
 	- 部分内容（书籍、论文等）增加出处
 - 建议格式：

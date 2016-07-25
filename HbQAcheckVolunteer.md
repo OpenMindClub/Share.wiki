@@ -13,9 +13,18 @@
 - 平台：GitHub  
 - 协作地址：学员仓库 wiki * [Home · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki)
 - 协作流程
-  - @余姗 新建 wiki 页面发布速记稿件并告知志愿者
-  - 志愿者内部分工后在 wiki 上新建页面针对各自负责部分着手整理
-  - 志愿者协商合并为一个 wiki 页面并交付 @余姗
+  - @余姗 新建 wiki 页面发布速记稿件并告知志愿者分工协作方式
+  - 志愿者内部分工后在相应的 wiki 针对各自负责部分着手整理，将内容分为不同组块
+  - 将涉及已有组块的内容迁移更新到相应文档当中
+	    - 学习习惯建议 * [SuggestionLearningStyle · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
+	    - 写作建议组块 * [SuggestionWriting · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
+	    - 可根据内容划分出独立的小组块
+		    - 如写作清单编制建议 * [HbWritingStyleChecklist · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)
+
+ - 将未能按照主题迁移的部分保留到原文档，并附上已经迁移出去的内容的相应链接
+	  - 如二期认知写作学1w 答疑整理 [Writer002 1wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-1wQA)
+	   - 如二期认知写作学2w 答疑整理 [Writer002 2wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-2wQA)
+   
 - 协作规约
   - 文档命名：最终交付文档命名为 XwQA，各自建立的页面命名为 XwQAPart1/2/3
   - 修订记录修订记录增补在单个 wiki page 底部，比如 * [HbDoc · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbDoc#changelog-1) 中 CHANGLOG 部分，便于了解彼此改动点

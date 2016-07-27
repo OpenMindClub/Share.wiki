@@ -27,8 +27,9 @@
    
 - 协作规约
   - 文档命名：最终交付文档命名为 XwQA，各自建立的页面命名为 XwQAPart1/2/3
-  - 修订记录修订记录增补在单个 wiki page 底部，比如 * [HbDoc · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbDoc#changelog-1) 中 CHANGLOG 部分，便于了解彼此改动点
-  - commit 时注明修订之处，哪怕很简要，比如 * [History for HbOMeeupOrganizer · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer/_history#)，回溯时也能知道各版本修订了什么，以便回退或版本比对
+  - 修订记录修订记录增补在单个 wiki page 底部，中 CHANGLOG 部分，便于了解彼此改动点
+比如 ![](http://i2.piimg.com/567571/5c483f8fc4624496.png)  
+	- commit 时注明修订之处，哪怕很简要，回溯时也能知道各版本修订了什么，以便回退或版本比对，如![](http://i2.piimg.com/567571/182f34fc0e795a92.png)
 
 ## 整理要求
 

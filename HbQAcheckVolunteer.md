@@ -1,58 +1,49 @@
 # 答疑文字整理志愿者工作手册
 
-~ 认知写作学三期采用语音+录屏答疑，志愿者对录音速记稿件进行整理工作。本手册帮助志愿者更好地进行答疑整理工作。
+~ 认知写作学三期采用语音+录屏答疑，志愿者对录音速记稿件进行整理工作。本手册帮助志愿者了解任务具体要求以及协作方式，更好地进行答疑整理工作。
 
-## 时间节点
+使用对象：课程运营助理以及文字整理志愿者
+
+## 任务关键时间节点
 
 - 周六 阳老师答疑
-- 周日 18:00 前 @余姗 将速记稿件发布在学员仓库 wiki 中并告知志愿者着手整理
-- 周二 24:00 前交付 @余姗 整理合并之后的终稿
+- 周日 18:00 前 @一休 将速记稿件发布在学员仓库 wiki 中并告知志愿者着手整理
+- 下周二 24:00 前交付 @一休 整理合并之后的终稿
 
 ## 协作方式
 
 - 平台：GitHub  
-- 协作地址：学员仓库 wiki * [Home · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki)
+- 协作地址：[学员仓库 wiki](https://github.com/OpenMindClub/Writer003/wiki)
 - 协作流程
-  - @余姗 新建 wiki 页面发布速记稿件并告知志愿者分工协作方式
-  - 志愿者内部分工（分为作业点评和答疑整理两个部分）后在相应的 wiki 针对各自负责部分着手整理，将内容分为不同组块
-  - 结合二期已有内容增补，将涉及已有组块的内容迁移更新到相应文档当中
-	    - 学习习惯建议更新在此处 [SuggestionLearningStyle · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
-	    - 写作建议组块更新在此处 [SuggestionWriting · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
-	    - 根据内容多少以及完整度划分出独立的小组块
-		    - 如写作清单编制建议 [HbWritingStyleChecklist · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)
-
- - 将未能按照主题迁移的部分保留到原文档，并附上已经迁移出去的内容的相应链接
-	  - 如二期认知写作学1w 答疑整理 [Writer002 1wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-1wQA)
-	  - 如二期认知写作学2w 答疑整理 [Writer002 2wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-2wQA)
+  - @一休 在学员仓库新建 wiki 页面并发布速记稿件，线上线下答疑稿件命名为 XwQA，作业点评文件命名为 XwArticalReview 
+  - 志愿者在相应的 wiki 页面针对各自负责部分着手整理，整理要求见下
+  - 结合上一期认知写作学课程答疑内容，将涉及已有组块的内容更新到相应文档当中
+	    -  [学习建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
+	    - [写作建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
+    - 根据内容完整度划分出独立的小组块
+	 ，  如 [写作清单编制建议](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)    
    
 - 协作规约
   - 文档命名：最终交付文档命名为 XwQA，各自建立的页面命名为 XwQAPart1/2/3
   - 修订记录修订记录增补在单个 wiki page 底部，中 CHANGLOG 部分，便于了解彼此改动点
 比如 ![](http://i2.piimg.com/567571/5c483f8fc4624496.png)  
-	- commit 时注明修订之处，哪怕很简要，回溯时也能知道各版本修订了什么，以便回退或版本比对，如![](http://i2.piimg.com/567571/182f34fc0e795a92.png)
+	- commit 时注明修订之处，回溯时也能知道各版本修订了什么，以便回退或版本比对，如![](http://i2.piimg.com/567571/182f34fc0e795a92.png)
 
 ## 整理要求
 
-- 内容修订工作：
-   - 准确理解内容
-      - 遵循阳老师原意为第一原则，在此基础上，根据理解语句意义梳理顺畅
-      - 答疑部分注意结合学员提问以及答疑后已有理解，关注相关 Issue 的更新情况
+- 内容整理：
+   - 遵循原意，准确理解内容
 	- 划分组块
-	  - 划分为4-7个大组块，如在答疑部分可以分为课程内容理解、写作建议、学习习惯建议三个大组块，重新对问题解答过程进行排序，大组块下按照具体建议分为小组快，每一个小组快重点讲解清楚一个技巧或者知识点.如[1w线上答疑修订版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wOnlineQA/_compare/1506d6704a397d0246ce988d486b6b37ede99351...d258ac67cd6d00727e706bf88ca4bfc47f42bf70)
+	  - 按涉及知识点划分组块
+	  - 一个组块讲解清楚一个技巧或者知识点
 	  - 组块之间关系清晰且便于记忆
 	- 优化语言表达
 	  - 口头用语删去
-	    - 无信息含量句子删去
-	  - 同义句式需合并精简
-	    - 多用主动语态动词
-	    - 一个段落表达一个意思，每段控制在 200~300 之间
-  - 用[写匠](http://aiwriter.cn/)对文章进行优化
-  - 酌情增加文采
-	    - 巧用修辞
-	    - 多用具体的情景描述
-  - 优化内容实践案例参考：* [1w 作业点评整理内容优化前后两版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wArticleReview/_compare/3ce3b2344895036e1cbfc3c4fea5da81e2425c85...4141577955a09e27bd5ad4119674e7d39b0bb37e)
-- 内容检查工作
-	- 针对速记稿中错别字进行修订
+	  - 无信息含量句子删去
+	  - 同义句式合并精简
+  - 用[写匠](http://aiwriter.cn/)优化文章
+- 内容修订：
+	- 检查错别字错别字进行修订
 	- 部分内容（书籍、论文等）增加出处，如 [1w 线上答疑修订前后版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wOnlineQA/_compare/1506d6704a397d0246ce988d486b6b37ede99351...d258ac67cd6d00727e706bf88ca4bfc47f42bf70)
 	- 想象自己的老师，把内容讲给自己听，是否能听懂
 - 建议格式：

@@ -16,10 +16,10 @@
   - @余姗 新建 wiki 页面发布速记稿件并告知志愿者分工协作方式
   - 志愿者内部分工（分为作业点评和答疑整理两个部分）后在相应的 wiki 针对各自负责部分着手整理，将内容分为不同组块
   - 结合二期已有内容增补，将涉及已有组块的内容迁移更新到相应文档当中
-	    - 学习习惯建议更新在此处 * [SuggestionLearningStyle · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
-	    - 写作建议组块更新在此处 * [SuggestionWriting · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
+	    - 学习习惯建议更新在此处 [SuggestionLearningStyle · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
+	    - 写作建议组块更新在此处 [SuggestionWriting · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
 	    - 根据内容多少以及完整度划分出独立的小组块
-		    - 如写作清单编制建议 * [HbWritingStyleChecklist · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)
+		    - 如写作清单编制建议 [HbWritingStyleChecklist · OpenMindClub/Writer003 Wiki](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)
 
  - 将未能按照主题迁移的部分保留到原文档，并附上已经迁移出去的内容的相应链接
 	  - 如二期认知写作学1w 答疑整理 [Writer002 1wQA · shanzibnu/worknote Wiki](https://github.com/shanzibnu/worknote/wiki/Writer002-1wQA)
@@ -38,13 +38,12 @@
       - 遵循阳老师原意为第一原则，在此基础上，根据理解语句意义梳理顺畅
       - 答疑部分注意结合学员提问以及答疑后已有理解，关注相关 Issue 的更新情况
 	- 划分组块
-	  - 划分为4-7个大组块，如在答疑部分可以分为课程内容理解、写作建议、学习习惯建议三个大组块，重新对问题解答过程进行排序，大组块下按照具体建议分为小组快，每一个小组快重点讲解清楚一个技巧或者知识点.如* [1w线上答疑修订版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wOnlineQA/_compare/1506d6704a397d0246ce988d486b6b37ede99351...d258ac67cd6d00727e706bf88ca4bfc47f42bf70
+	  - 划分为4-7个大组块，如在答疑部分可以分为课程内容理解、写作建议、学习习惯建议三个大组块，重新对问题解答过程进行排序，大组块下按照具体建议分为小组快，每一个小组快重点讲解清楚一个技巧或者知识点.如[1w线上答疑修订版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wOnlineQA/_compare/1506d6704a397d0246ce988d486b6b37ede99351...d258ac67cd6d00727e706bf88ca4bfc47f42bf70)
 	  - 组块之间关系清晰且便于记忆
 	- 优化语言表达
 	  - 口头用语删去
-	  - 根据写作清单精简表达 [写作清单整理 - 作业部落 Cmd Markdown 编辑阅读器](https://www.zybuluo.com/caos/note/146926)
 	    - 无信息含量句子删去
-       - 同义句式需合并精简
+	  - 同义句式需合并精简
 	    - 多用主动语态动词
 	    - 一个段落表达一个意思，每段控制在 200~300 之间
   - 用[写匠](http://aiwriter.cn/)对文章进行优化
@@ -54,7 +53,7 @@
   - 优化内容实践案例参考：* [1w 作业点评整理内容优化前后两版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wArticleReview/_compare/3ce3b2344895036e1cbfc3c4fea5da81e2425c85...4141577955a09e27bd5ad4119674e7d39b0bb37e)
 - 内容检查工作
 	- 针对速记稿中错别字进行修订
-	- 部分内容（书籍、论文等）增加出处，如* [1w 线上答疑修订前后版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wOnlineQA/_compare/1506d6704a397d0246ce988d486b6b37ede99351...d258ac67cd6d00727e706bf88ca4bfc47f42bf70)
+	- 部分内容（书籍、论文等）增加出处，如 [1w 线上答疑修订前后版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wOnlineQA/_compare/1506d6704a397d0246ce988d486b6b37ede99351...d258ac67cd6d00727e706bf88ca4bfc47f42bf70)
 	- 想象自己的老师，把内容讲给自己听，是否能听懂
 - 建议格式：
  主题为上，不拘泥于答题顺序及解答。 最终目的是为了进行知识沉淀

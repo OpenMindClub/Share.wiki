@@ -20,8 +20,7 @@
   - 结合上一期认知写作学课程答疑内容，将涉及已有组块的内容更新到相应文档当中
 	    -  [学习建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
 	    - [写作建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
-    - 根据内容完整度划分出独立的小组块
-	 ，  如 [写作清单编制建议](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)    
+    - 根据内容完整度划分出独立的小组块，如 [写作清单编制建议](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)    
    
 - 协作规约
   - 文档命名：最终交付文档命名为 XwQA，各自建立的页面命名为 XwQAPart1/2/3

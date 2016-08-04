@@ -1,12 +1,14 @@
+# 配置 GitBook 简易指南  
 
-背景：课程团队希望学员使用 GitBook 输出学习收获。对于技术小白的学员，配置 GitBook 较麻烦，需要一篇配置指南。
+本指南适用于开智学堂的课程学员，用 GitBook 输出课程相关笔记和作业。配置 GitBook 之前，你需要：   
+ 
+- 已经注册 GitHub 账号，熟悉 GitHub 的基本操作。
+- 已经进入你所参加课程的 GitHub 仓库。
 
-使用：课程运营团队于课程伊始发布于学员仓库。  
+ 
+## 为什么要用 GitBook？  
 
-正文：
-# 如何配置个人 GitBook？ 
-## 为什么要用 GitBook？
-用作品说话，是开智学堂的信条。学习不只是刷卡片，看视频，读文章。输出你的作品，用文字表达你的收获和感悟，是更好的学习方法，这也是我们提倡的「用输出倒逼输入」。GitBook 是呈现你作品的好工具，它使用 Git 和 Markdown 来编排内容，让你在保持在 Github 的书写习惯外，稍加配置，就能自动发布到 GitBook 上，形成界面漂亮的电子书。快来动手写一本关于本次课程的小书吧！  
+用作品说话，是开智学堂的信条。学习不只是刷卡片，看视频，读文章。输出你的作品，用文字表达你的收获和感悟，是更好的学习方法，这也是我们提倡的「用输出倒逼输入」。GitBook 是呈现你作品的好工具，它使用 Git 和 Markdown 来编排内容，让你在保持在 GitHub 的书写习惯外，稍加配置，就能自动发布到 GitBook 上，形成界面漂亮的电子书。快来动手写一本关于本次课程的小书吧！  
 
 ## GitBook 简单配置教程  
 
@@ -25,7 +27,7 @@
 
 ![](http://i4.piimg.com/567571/37767ecb7b4b689c.png)    
 
-### 第三步  
+### 第三步：创建 Gitbook 
 1. 添加你的第一本书，点击`Create or import your first book`。    
 
 2. 选择第 `GitHub`，并点击`Link to your GitHub`  
@@ -44,7 +46,62 @@
 6. 就这样配置成功啦！你可以点击 `Edit` 来自由编辑内容，点击 `Read` 可以看到图书网页版，点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。   
 ![](http://i4.piimg.com/567571/43b765958b1fff01.png)
 
+### 如何添加新内容？    
 
-### 参考资料
-@bambooom 同学的 GitBook 配置教程
+如果你在 GitHub 上添加了新的 `.md` 文档，需要在 `SUMMARY.md` 中添加新加入文档的路径，这样才能建立目录和新内容的链接，GitBook 的书籍目录才会显示新内容。例如，你在 chapter01 新添加 `new.md` 文档，此时 GitBook 的目录中并不能看到这篇文档。按下图修改 `SUMMARY.md` 之后，就可以了。`SUMMARY.md` 是整本书的框架，增删书籍内容时，不要忘记修改这个文档。    
+ 
+![22](https://cloud.githubusercontent.com/assets/14840170/13889970/2f2fff48-ed84-11e5-9d11-9a0696e3395c.png)
 
+
+### 给 GitBook 添加评论功能  
+
+如果想要获取他人对自己书籍的反馈，那么你可以选择添加评论功能。有两种实现方法：  
+
+#### 1. Disqus  
+
+Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法：  
+
+1. 首先在 [disqus.com](http://disqus.com/) 中注册一个账号，登入之后在[此页面](https://disqus.com/profile/signup/?next=/admin/create/)注册一个Disqus页面，记住 `.disqus.com` 之前空白处填写的用户名（shortName）。  
+2. 修改你 GitHub 仓库中的 book.json 文件。你只需要把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名。
+
+	```json
+	{
+    "plugins": ["disqus"],
+    "pluginsConfig": {
+        "disqus": {
+            "shortName": "your_short_name"
+        }
+    }
+	```
+	配置完成后，回到你的 GitBook，每个内容页下方就会出现 Disqus 评论区。  
+	
+#### 2.多说    
+多说的好处是速度较快，但没有 Disqus 稳定和美观。  
+
+1. 登陆[多说 - 社会化评论系统](http://duoshuo.com/)，点击首页的 “我要安装”，创建一个站点。  
+2. 修改仓库文件 book.json 
+
+	```json
+	{
+		"plugins": [
+      "duoshuo"
+	  ],
+	  "pluginsConfig": {
+      "duoshuo": {
+          "short_name": "用户名",
+          "theme": "default"
+       }
+	  }
+	}
+	```
+## 更多内容  
+
+以上只是简单的配置指南，如果你遇到更多问题，或者想进一步探索 Gitbook，请参考[GitBook 官方指南](https://help.gitbook.com/)。  
+
+期待见到你的第一本 GitBook！
+
+
+
+## CHANGLOG  
+
+- 160803 李长宸创建

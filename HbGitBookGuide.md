@@ -23,7 +23,7 @@
 
 ### 第二步：登陆 Gitbook  
 
-注册/登录 [Gitbook](https://www.gitbook.com/), 推荐用 github 账号登录。  
+注册/登录 [Gitbook](https://www.gitbook.com/), 推荐用 GitHub 账号登录。  
 
 ![](http://i4.piimg.com/567571/37767ecb7b4b689c.png)    
 
@@ -32,25 +32,26 @@
 
 2. 选择第 `GitHub`，并点击`Link to your GitHub`  
 
-![](http://i4.piimg.com/567571/1b80b32ae18e32a6.png)  
+	![](http://i4.piimg.com/567571/1b80b32ae18e32a6.png)  
 
-3. 点击后可能会跳转到上一步添加书籍的页面，重新点击 `Create or import your first book`，选择 `GitHub`。注意，因为课程仓库为 `Private` 属性, 所以 fork 后的个人仓库也是 `Private`，因此需要点击 `Grant permissions to private repositories` 获取权限。  
-![](http://i4.piimg.com/567571/5fb007e113e530f4.png)  
+3. 点击后可能会跳转到上一步添加书籍的页面，重新点击 `Create or import your first book`，选择 `GitHub`。注意，因为课程仓库为 `Private` 属性, 所以 Fork 后的个人仓库也是 `Private`，因此需要点击 `Grant permissions to private repositories` 获取权限。  
+	![](http://i4.piimg.com/567571/5fb007e113e530f4.png)    
 
-4. 获取权限之后，在列表中就可以找到之前 fork 的课程仓库了。    
-![](http://i4.piimg.com/567571/84e45ae77a22e007.png)  
+4. 获取权限之后，在列表中就可以找到之前 Fork 的课程仓库了。      
+
+	![](http://i4.piimg.com/567571/743db2c8b8d8416d.png)  
 
 5. 选好仓库之后，可以自行修改 Title。最后点击下方`Create Book`。  
-![](http://i4.piimg.com/567571/4b9984907b0a3f7f.png)
+	![](http://i4.piimg.com/567571/4b9984907b0a3f7f.png)
 
 6. 就这样配置成功啦！你可以点击 `Edit` 来自由编辑内容，点击 `Read` 可以看到图书网页版，点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。   
-![](http://i4.piimg.com/567571/43b765958b1fff01.png)
+	![](http://i4.piimg.com/567571/43b765958b1fff01.png)
 
 ### 如何添加新内容？    
 
 如果你在 GitHub 上添加了新的 `.md` 文档，需要在 `SUMMARY.md` 中添加新加入文档的路径，这样才能建立目录和新内容的链接，GitBook 的书籍目录才会显示新内容。例如，你在 chapter01 新添加 `new.md` 文档，此时 GitBook 的目录中并不能看到这篇文档。按下图修改 `SUMMARY.md` 之后，就可以了。`SUMMARY.md` 是整本书的框架，增删书籍内容时，不要忘记修改这个文档。    
  
-![22](https://cloud.githubusercontent.com/assets/14840170/13889970/2f2fff48-ed84-11e5-9d11-9a0696e3395c.png)
+![22](https://cloud.GitHubusercontent.com/assets/14840170/13889970/2f2fff48-ed84-11e5-9d11-9a0696e3395c.png)
 
 
 ### 给 GitBook 添加评论功能  
@@ -72,7 +73,8 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
             "shortName": "your_short_name"
         }
     }
-	```
+	```  
+	
 	配置完成后，回到你的 GitBook，每个内容页下方就会出现 Disqus 评论区。  
 	
 #### 2.多说    
@@ -93,10 +95,11 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
        }
 	  }
 	}
-	```
+	```  
+
 ## 更多内容  
 
-以上只是简单的配置指南，如果你遇到更多问题，或者想进一步探索 Gitbook，请参考[GitBook 官方指南](https://help.gitbook.com/)。  
+以上只是简单的配置指南，如果你遇到更多问题，或者想进一步探索 Gitbook，请参考 [GitBook 官方指南](https://help.gitbook.com/)。  
 
 期待见到你的第一本 GitBook！
 

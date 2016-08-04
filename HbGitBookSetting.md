@@ -1,9 +1,14 @@
 # 配置 GitBook 简易指南  
 
-本指南适用于开智学堂的课程学员，用 GitBook 输出课程相关笔记和作业。配置 GitBook 之前，你需要：   
+- 本指南适用于开智学堂的课程学员，用 GitBook 输出课程相关笔记和作业。配置 GitBook 之前，你需要：   
  
-- 已经注册 GitHub 账号，熟悉 GitHub 的基本操作。
-- 已经进入你所参加课程的 GitHub 仓库。
+	- 已经注册 GitHub 账号，熟悉 GitHub 的基本操作。
+	- 已经进入你所参加课程的 GitHub 仓库。  
+	
+- 大纲   
+	- 为什么要用 GitBook？
+	- GitBook 简单配置教程
+	- 更多内容
 
  
 ## 为什么要用 GitBook？  

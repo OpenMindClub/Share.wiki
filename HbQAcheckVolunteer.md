@@ -17,11 +17,11 @@
 - 协作地址：[学员仓库 wiki](https://github.com/OpenMindClub/Writer003/wiki)
 - 协作流程
   - 周日 18:00 @余姗 在学员仓库新建 wiki 页面并发布速记稿件以及相关资源，线上线下答疑稿件命名为 XwOnlineQA，XwOfflineQA作业点评文件命名为 XwAssignmentReview 
-  - 周二 20:00 前志愿者在相应的 wiki 页面针对各自负责部分独立整理并于20:00 提交至群内，由@yufei 以及 @阿花 整合组块并跟进修改
-  - 周三 12:00 前@yufei 以及 @阿花 结合上一期认知写作学课程答疑内容，将涉及已有组块的内容更新到相应文档当中并交付最终稿件至 @余姗
+  - 周二 20:00 前志愿者在相应的 wiki 页面针对各自负责部分独立整理并于20:00 提交至群内，由答疑小助手协助整合组块并跟进修改
+  - 周三 12:00 前答疑小助手将涉及已有组块的内容更新到相应文档当中并交付最终稿件至 @余姗
 	    -  [学习建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
 	    - [写作建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
-    - 根据内容完整度划分出独立的小组块，如 [写作清单编制建议](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)   
+	    - 根据内容完整度划分出独立的小组块，如 [写作清单编制建议](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)   
    - 周三 18:00 @余姗 将审定过后的内容发布至学员仓库以及微信群内 
    
 - 协作规约

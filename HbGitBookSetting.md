@@ -1,19 +1,22 @@
 # 配置 GitBook 简易指南  
 
-- 本指南适用于开智学堂的课程学员，用 GitBook 输出课程相关笔记和作业。配置 GitBook 之前，你需要：   
+本指南适用于开智学堂的课程学员，用 GitBook 输出课程相关笔记和作业。配置 GitBook 之前，你需要：   
  
-	- 已经注册 GitHub 账号，熟悉 GitHub 的基本操作。
-	- 已经进入你所参加课程的 GitHub 仓库。  
+- [ ] 已注册 GitHub 账号，熟悉 GitHub 的基本操作（比如修订 GitHub 仓库文件内容并同步）。
+- [ ] 已进入你所参加课程的 GitHub 仓库。  
 	
-- 大纲   
-	- 为什么要用 GitBook？
-	- GitBook 简单配置教程
-	- 更多内容
+本指南大纲：
+ 
+- 为什么要用 GitBook？
+- GitBook 简单配置教程
+- 其它
 
  
 ## 为什么要用 GitBook？  
 
-用作品说话，是开智学堂的信条。学习不只是刷卡片，看视频，读文章。输出你的作品，用文字表达你的收获和感悟，是更好的学习方法，这也是我们提倡的「用输出倒逼输入」。GitBook 是呈现你作品的好工具，它使用 Git 和 Markdown 来编排内容，让你在保持在 GitHub 的书写习惯外，稍加配置，就能自动发布到 GitBook 上，形成界面漂亮的电子书。快来动手写一本关于本次课程的小书吧！  
+用作品说话，是开智学堂元范儿。学习不只是刷卡片、看视频、读文章，输出你的作品，用文字记录你的经验和感悟，教三个月前的自己学这门技能，「用输出倒逼输入」是更好的学习方法。
+
+GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，借助  Git 追踪记录你的改动，稍加配置，就能自动发布到 GitBook 上，形成界面漂亮的电子书。快来动手写一本关于本次课程的小书吧！  
 
 ## GitBook 简单配置教程  
 
@@ -26,13 +29,13 @@
 ![](http://i4.piimg.com/567571/5d128bbb96318d47.png)  
 ![](http://i4.piimg.com/567571/2f0f33bb36c0d9a9.png)
 
-### 第二步：登陆 Gitbook  
+### 第二步：登陆 GitBook  
 
-注册/登录 [Gitbook](https://www.gitbook.com/), 推荐用 GitHub 账号登录。  
+注册/登录 [GitBook](https://www.gitbook.com/), 使用 GitHub 账号登录。  
 
 ![](http://i4.piimg.com/567571/37767ecb7b4b689c.png)    
 
-### 第三步：创建 Gitbook 
+### 第三步：创建 GitBook 
 1. 添加你的第一本书，点击`Create or import your first book`。    
 
 2. 选择第 `GitHub`，并点击`Link to your GitHub`  
@@ -49,21 +52,23 @@
 5. 选好仓库之后，可以自行修改 Title。最后点击下方`Create Book`。  
 	![](http://i4.piimg.com/567571/4b9984907b0a3f7f.png)
 
-6. 就这样配置成功啦！你可以点击 `Edit` 来自由编辑内容，点击 `Read` 可以看到图书网页版，点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。   
+6. 就这样配置成功啦！你可以点击 `Edit` 来自由编辑内容，点击 `Read` 可以看到图书网页版，点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。   
 	![](http://i4.piimg.com/567571/43b765958b1fff01.png)
+	
+现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。
 
 ### 如何添加新内容？    
 
-如果你在 GitHub 上添加了新的 `.md` 文档，需要在 `SUMMARY.md` 中添加新加入文档的路径，这样才能建立目录和新内容的链接，GitBook 的书籍目录才会显示新内容。例如，你在 chapter01 新添加 `new.md` 文档，此时 GitBook 的目录中并不能看到这篇文档。按下图修改 `SUMMARY.md` 之后，就可以了。`SUMMARY.md` 是整本书的框架，增删书籍内容时，不要忘记修改这个文档。    
+如果你在 GitHub 上添加了新的 MarkDown 文档，需要在 `SUMMARY.md` 中添加新加入文档的路径，这样才能建立目录和新内容的链接，GitBook 的书籍目录才会显示新内容。例如，你在 chapter01 新添加 `new.md` 文档，此时 GitBook 的目录中并不能看到这篇文档。按下图修改 `SUMMARY.md` 之后，就可以了。`SUMMARY.md` 是整本书的目录，增删书籍内容时，不要忘记修改这个文档。    
  
 ![22](https://cloud.GitHubusercontent.com/assets/14840170/13889970/2f2fff48-ed84-11e5-9d11-9a0696e3395c.png)
 
 
-### 给 GitBook 添加评论功能  
+## 给 GitBook 添加评论功能  
 
 如果想要获取他人对自己书籍的反馈，那么你可以选择添加评论功能。有两种实现方法：  
 
-#### 1. Disqus  
+### 1. Disqus  
 
 Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法：  
 
@@ -82,8 +87,9 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 	
 	配置完成后，回到你的 GitBook，每个内容页下方就会出现 Disqus 评论区。  
 	
-#### 2.多说    
-多说的好处是速度较快，但没有 Disqus 稳定和美观。  
+### 2.多说 
+   
+多说的好处是速度较快，但没有 Disqus 美观稳定。  
 
 1. 登陆[多说 - 社会化评论系统](http://duoshuo.com/)，点击首页的 “我要安装”，创建一个站点。  
 2. 修改仓库文件 book.json 
@@ -112,4 +118,7 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 
 ## CHANGLOG  
 
+- 160815 闪闪修订措辞
 - 160803 李长宸创建
+
+

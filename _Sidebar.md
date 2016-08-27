@@ -3,7 +3,7 @@
 	- [文档撰写指南](HbDoc)
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 - 开智学堂学员参与指南
-	- [「开智学堂」APP 使用指南](HbApp)
+	- [开智学堂 APP 使用指南](HbApp)
 	- [提交&互评作业/笔记 指南](HbAssignmentHandup)
 	- [GitHub 消息提醒配置](HbGitHubNotifyStu)
 	- [GitBook 配置指南](HbGitBookSetting)

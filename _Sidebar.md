@@ -1,11 +1,14 @@
-- 团队协作
+- 协作指南
 	- [缩写规约](HbShortRule)
 	- [文档撰写指南](HbDoc)
+	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 - 开智学堂学员参与指南
-	- [提交&互评作业/笔记](HbAssignmentHandup)
+	- [「开智学堂」APP 使用指南](HbApp)
+	- [提交&互评作业/笔记 指南](HbAssignmentHandup)
 	- [GitHub 消息提醒配置](HbGitHubNotifyStu)
 	- [GitBook 配置指南](HbGitBookSetting)
 	- [学员互助活动指南](HbOMeeupOrganizer)
 	- [各地活动空间清单](IdxOfflineSpace)
-
+- 开智学堂课程资料
+	- [认知写作学预习建议](SuggestionWriterCoursePreview)
 

@@ -57,7 +57,7 @@
 - 卡片收藏：汇总收藏次数 Top50 的卡片，同学们已帮你筛选出最有用的学习内容啦。
 - 作业排行：汇总写作业最勤快、提交 GitHub 次数最多的 Top50 小伙伴。点击头像还可查看他们的作业。
 
-![](http://oax0nr6r7.bkt.clouddn.com/rankinglist.jpg)
+![](http://i4.buimg.com/573081/0b3b9c557eb156e0.jpg)
 
 ## 定制你的 APP 
 

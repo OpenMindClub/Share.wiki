@@ -1,4 +1,4 @@
-- [开智在招职位](InfoJob)
+- **[开智在招职位](InfoJob)**
 - 协作指南
 	- [缩写规约](HbShortRule)
 	- [文档撰写指南](HbDoc)

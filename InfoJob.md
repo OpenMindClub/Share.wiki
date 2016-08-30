@@ -88,6 +88,7 @@
 
 ## 产品开发小组
 
+详见 [加入开智学堂工程师团队，一起追时间！](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=1&srcid=0810fSd2N6FXPI1M6WauTxmT&key=cf237d7ae24775e8270be66024422692503e967028b30af90a163de1c0dbe2fba9db6132d549c6d3e0b448d0b4b75fc0&ascene=0&uin=MzY0NjA1NjU%3D&devicetype=iMac+MacBook8%2C1+OSX+OSX+10.11.6+build(15G31)&version=11020201&pass_ticket=3C4u8X4w7MbygW6zOsBJHskzT3XuP4RdmQ7155aIPzg%3D)
 
 
 ---

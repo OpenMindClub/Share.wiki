@@ -1,3 +1,4 @@
+- [开智在招职位](InfoJob)
 - 协作指南
 	- [缩写规约](HbShortRule)
 	- [文档撰写指南](HbDoc)
@@ -11,4 +12,11 @@
 	- [各地活动空间清单](IdxOfflineSpace)
 - 开智学堂课程资料
 	- [认知写作学预习建议](SuggestionWriterCoursePreview)
+	- 预约表
+		- [认知写作学](http://openmind.mikecrm.com/AUNOix)
+		- [像黑客一样创作](http://openmind.mikecrm.com/sVE4SL)
+		- [Python 基础班](http://openmind.mikecrm.com/ci639T)
+		- [数据科学基础班](http://openmind.mikecrm.com/krZc0G)
+		- [数据科学进阶班](http://openmind.mikecrm.com/ytu8VA)
+
 

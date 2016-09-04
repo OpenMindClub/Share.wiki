@@ -117,7 +117,7 @@ PS.
 
 ### 其它问题
 
-更多问题或遇到 Bug，请移步 [OpenMindClub/OMC.App: 「开智学堂」APP 对外公开 issues](https://github.com/OpenMindClub/OMC.App/issues) 报告。
+更多问题或遇到 Bug，请移步 [OpenMindClub/OMC.App: 「开智学堂」APP 对外公开 issues](https://github.com/OpenMindClub/OMC.App) 报告。
 
 
 ## CHANGELOG 

@@ -1,4 +1,5 @@
 - **[开智在招职位](InfoJob)**
+- [2016 开智大会指南](HbOMCon2016)
 - 开智学堂学员参与指南
 	- [开智学堂 APP 使用指南](HbApp)
 	- [提交&互评作业/笔记 指南](HbAssignmentHandup)

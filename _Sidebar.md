@@ -1,8 +1,4 @@
 - **[开智在招职位](InfoJob)**
-- 协作指南
-	- [缩写规约](HbShortRule)
-	- [文档撰写指南](HbDoc)
-	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 - 开智学堂学员参与指南
 	- [开智学堂 APP 使用指南](HbApp)
 	- [提交&互评作业/笔记 指南](HbAssignmentHandup)
@@ -18,5 +14,9 @@
 		- [Python 基础班](http://openmind.mikecrm.com/ci639T)
 		- [数据科学基础班](http://openmind.mikecrm.com/krZc0G)
 		- [数据科学进阶班](http://openmind.mikecrm.com/ytu8VA)
-
+- 协作指南
+	- [缩写规约](HbShortRule)
+	- [文档撰写指南](HbDoc)
+	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
+	- [中文文档排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 

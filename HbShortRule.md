@@ -10,16 +10,16 @@
 ### 文件属性
 
 
-+ `Hb` ~ Handbook 手册
-+ `Doc` ~ Document 文档
-+ `Idx` ~ Index 索引
++ `Hb` ~ Handbook 操作手册，通常为某一项任务的执行清单
++ `Log` ~ 某次会议纪要
++ `Idx` ~ Index 索引，表现形式为同一主题链接汇总
 + `Info` ~ Infomation 资料(注意和索引类文档性质上的区别)
++ `Ol` ~ Outline 大纲/提纲
++ `Ml` ~ Mailling-list 邮件列表通告，开智学堂课程团队中常指每周通告 Issue 发布的通告文案
 + `Res` ~ Resource 资源
 + `Ref` ~ Reference 参考（资料）
 + `Fb` ~ Feedback 反馈
 + `Tep` ~ Template 模板
-+ `Ol` ~ Outline 大纲/提纲
-+ `Ml` ~ Mailling-list 邮件列表通告，开智学堂课程团队中常指每周通告 Issue 发布的通告文案
 
 
 ### 业界通用名词指代
@@ -35,9 +35,6 @@
 + `SNS` ~ Social Networking Service 社交网络服务
 
 
-
-
-
 ### 专有产品缩写
 
 + `Docs` ~ Google Docs 谷歌在线共享文档
@@ -50,6 +47,7 @@
 ### 其它
 
 + `KM` ~ Knowledge Management 知识管理
++ `Con` ~ Conference 大会
 + `Gen` ~ 梗 ，那种有 meme 性能的短剧情
 + `Del` ~ Delete 删除
 + `upd` ~ update 更新
@@ -57,8 +55,6 @@
 + `d` ~ day 天
 + `4` ~ for
 + `2` ~ to 
-
-
 
 ## 数字
 

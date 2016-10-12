@@ -138,7 +138,7 @@
 
 
 
-心动了？简历+作品+任何你觉得加分的东西 直投 h@openmindclub.com，快！
+心动了？简历+作品+任何你觉得加分的东西 直投 hr@openmindclub.com，快！
 
 ## CHANGELOG 
 

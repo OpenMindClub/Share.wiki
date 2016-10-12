@@ -59,14 +59,11 @@
 ####【职位需求】
 
 - 一周至少坐班 4 天，5 天最佳，至少实习四个月，尽快入职
-- 有线下交流活动筹划经验，统筹能力强
 - 英文过六级，有写作习惯文笔流畅，常用 Google ，不畏惧技术
 - 心细、善于和人打交道，自带发动机（很重要！）
+- 有线下交流活动筹划经验，统筹能力强
 
 当然，一切皆有特例，动机最重要。
-
-
-
 
 
 ### 内容实习生
@@ -77,23 +74,26 @@
 
 ####【职位需求】
 
-- 文笔好，信息品味好
-- 有访谈经验优先
-- 一周至少坐班 4 天，至少实习四个月
+- 一周至少坐班 4 天，至少实习四个月，尽快入职
+- 有访谈经验、上过[认知写作学课程](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651928461&idx=1&sn=92ab77490f93e9e823b5c949dfcb3328)优先
+- 常写作，爱阅读，文笔好，信息品味佳
 
+当然，一切皆有特例，动机最重要。
 
 ### 社群运营实习生
 
 ####【职位描述】
 
-辅助[开智部落](http://mp.weixin.qq.com/s?timestamp=1476180160&src=3&ver=1&signature=rxxo8TCIE38LNWjlPZRXRg*-nVSbqPiCDtOSBYQZOgJ3hEeHP*rxGuSrJeOwegjlJqogEHGhO3QnnzBr9MRu453GrRQbunjCRWY5xNxfq9NW1lZ3sRsqoTP2w86ASP8dawl-*Sjk6KbqPher2AvtSOd*ZjLR64EhwCOwaKPBUlY=)运营，推动部落成员探索更多玩法。
+辅助[开智部落](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651929754&idx=1&sn=0f23bea8ce57cd2d9d76178e55466927&chksm=8bcf7a82bcb8f394dcfa44bf97858f3b5cc510c84f2d99f09bc52b0814699d6a28fb62fbb790#rd)运营，推动部落成员探索更多玩法。
 
 ####【职位需求】
 
-- 善于和人打交道，同理心强
+- 一周至少坐班 4 天，5 天最佳，至少实习四个月，尽快入职
 - 善于统筹，能随机应变，习惯多线程工作
 - 发起或深度参与过社区/品牌建设
-- 一周至少坐班 4 天，5 天最佳，至少实习四个月，尽快入职
+- 善于和人打交道，同理心强
+
+当然，一切皆有特例，动机最重要。
 
 ## 产品开发组
 

@@ -84,7 +84,7 @@
 
 ####【职位描述】
 
-辅助[开智部落](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651929754&idx=1&sn=0f23bea8ce57cd2d9d76178e55466927&chksm=8bcf7a82bcb8f394dcfa44bf97858f3b5cc510c84f2d99f09bc52b0814699d6a28fb62fbb790#rd)运营，推动部落成员探索更多玩法。
+辅助[开智部落](http://mp.weixin.qq.com/s?src=3&timestamp=1476263371&ver=1&signature=NJLBPm8J85d3h63ZFTAfyVVp4BskNaiZrgNPbhsWxG*uuE68PYE0qfSamtnuzyi2dM4ZCS4CAn5SEyCHQpMXnHzo2ieZdxWaysPRn5wsb38tQQCnX1LYeYO6s79GvNvU3C25Qgj-Z0ubFhgLmGZ6pFwiUDX6Lzn6d0zqrOOMoY4=)运营，推动部落成员探索更多玩法。
 
 ####【职位需求】
 

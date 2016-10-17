@@ -93,7 +93,7 @@
 - 发起或深度参与过社区/品牌建设
 - 善于和人打交道，同理心强
 
-当然，一切皆有特例，动机最重要。
+当然，一切皆有特例，动机最重要。实习体验见 [来开智实习，养成受益一生的工作习惯](http://mp.weixin.qq.com/s?timestamp=1476690741&src=3&ver=1&signature=oiv38vVC*DApAbiyZ8B405dJLToijJFVbWE88tpGH49jQINDC1jXo2trnKGKzUcWzoIB2mSvssGUZhAPAvkmsiQpkolzJG6ChmfAugbN0ClqUSImXFnPTW9GUu7739f6ONoIuknC9fLpuwFPo5T6PZINFktTDz9hPeeC6FjHvV0=)。
 
 ## 产品开发组
 
@@ -108,13 +108,13 @@
   - 发起或深度参与过社区/品牌建设
   - 爱读经典，笔头功夫扎实，英文阅读无障碍
   - 有坚持 2 年以上的习惯，比如写博客、健身、早起等
-  - 用 Mac 
+  - 用 Mac ，用 Google
 
 更多技能，请放简历;-)
 
 ## 入职福利
 
-加入开智学堂，你不但有每日水果零食、高效的团队协作机制，还有以下福利：
+加入开智学堂，你不但有每日水果零食、双屏工作环境、高效的团队协作机制，还有以下福利：
 
 - 全套资源任你耍：孩子养育、青年成长、老人养老，母公司安人心智集团提供全生涯科学指导。
 - 高新产品任你耍：虚拟现实设备、脑机接口设备、益智玩具、Xbox……咱都有。

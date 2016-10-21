@@ -16,6 +16,7 @@
 		- [数据科学基础班](http://openmind.mikecrm.com/krZc0G)
 		- [数据科学进阶班](http://openmind.mikecrm.com/ytu8VA)
 - 协作指南
+	+ [文章编辑检查清单](HbEditorChecklist)
 	- [缩写规约](HbShortRule)
 	- [文档撰写指南](HbDoc)
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)

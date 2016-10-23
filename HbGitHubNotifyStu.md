@@ -67,6 +67,7 @@ GitHub 作为本次课程的主题交流、笔记提交&互评、活动发起及
 
 #### 一、watching 仓库，但 email 只接收 participating 的通知
 
+
 1. 进入仓库选择 `watching`，如图：
 ![](http://openmindclub.qiniudn.com/share/GitHubNotification0.jpg)
 

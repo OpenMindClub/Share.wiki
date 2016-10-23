@@ -130,11 +130,12 @@
 工作地点：北京中关村五道口
 实习薪资：80~120 元/天
 全职薪资：因职位而异，面谈
+入职所需准备：如果你打算加入开智团队一起共事，快提升 [这些协作基础技能](IdxCooperateBasicSkill) 哟
 
 最后，附赠公司创始人阳志平《工作谈》重磅好文，供你了解来开智工作有助于养成哪些气质和习惯：
 
-- [《<工作谈> 工作基础技能系列》](http://www.yangzhiping.com/files/worksmarter.pdf)
-- [《<工作谈> 价值观系列》](http://mp.weixin.qq.com/mp/homepage?__biz=MzA3MzM0MjUyMQ==&hid=5&sn=f486d51c89521b6287e334f04ed5e4f3#wechat_redirect)
+- [《<工作谈> 工作基础素质系列》](http://www.yangzhiping.com/files/worksmarter.pdf)
+- [《<工作谈> 高阶思维系列》](http://mp.weixin.qq.com/mp/homepage?__biz=MzA3MzM0MjUyMQ==&hid=5&sn=f486d51c89521b6287e334f04ed5e4f3#wechat_redirect)
 
 
 

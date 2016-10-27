@@ -97,10 +97,10 @@
 
 ## 产品开发组
 
-详见 [加入开智学堂工程师团队，一起追时间！](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=1&srcid=0810fSd2N6FXPI1M6WauTxmT&key=cf237d7ae24775e8270be66024422692503e967028b30af90a163de1c0dbe2fba9db6132d549c6d3e0b448d0b4b75fc0&ascene=0&uin=MzY0NjA1NjU%3D&devicetype=iMac+MacBook8%2C1+OSX+OSX+10.11.6+build(15G31)&version=11020201&pass_ticket=3C4u8X4w7MbygW6zOsBJHskzT3XuP4RdmQ7155aIPzg%3D)
+目前在招算法、前端工程师，详见 [加入开智学堂工程师团队，一起追时间！](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=1&srcid=0810fSd2N6FXPI1M6WauTxmT&key=cf237d7ae24775e8270be66024422692503e967028b30af90a163de1c0dbe2fba9db6132d549c6d3e0b448d0b4b75fc0&ascene=0&uin=MzY0NjA1NjU%3D&devicetype=iMac+MacBook8%2C1+OSX+OSX+10.11.6+build(15G31)&version=11020201&pass_ticket=3C4u8X4w7MbygW6zOsBJHskzT3XuP4RdmQ7155aIPzg%3D)
 
 
----
+--
 
 
 嗯哼，各职位除了以上招聘需求，如果再以下满足至少 2 项就更好啦：
@@ -141,8 +141,26 @@
 
 心动了？简历+作品+任何你觉得加分的东西 直投 hr@openmindclub.com，快！
 
+
+## 哦对，兄弟公司爱贝睿也在招聘！
+
+如果你对儿童教育感兴趣，欢迎加入[开智的兄弟公司爱贝睿](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504446162&idx=1&sn=989b640058d06cf0137800a51a6377ad&chksm=0bcf7aca3cb8f3dce101decbc0627a26953637a9bfba3fce3d34f8d7c04abf3ea24ed7096c3f&scene=0#rd)哦。爱贝睿不久前拿下千万 Pre-A 轮融资，目前在招 前端工程师、算法工程师、盒子设计师、内容编辑。坐标依然是中关村五道口，详见 [欢迎你来！爱贝睿招聘啦](http://mp.weixin.qq.com/s?__biz=MzAwNzUyODQxOQ==&mid=403004361&idx=1&sn=4aa3fe95ac079b6bfb9d96ea9c216eae&scene=18#wechat_redirect) 。
+
+
+> 爱贝睿，儿童大脑专家。以脑科学与人工智能为基础的儿童教育产品提供商，面向儿童及其家庭，独家推出以家庭为单位，结合大脑科技的儿童教育2.0课程与产品体系，科学养育，与宝宝一起成长！
+
+> 你将与来自香港、台湾、美国、英国、中国内地等世界顶级高校的儿童教育专家一起，为了宝宝的未来而努力。
+
+
+
+
+> 基于最新脑科学、认知科学、教育学等前沿研究，建造全新的儿童教育体系。给孩子的，给父母的，总有一样你能行。
+
+
+
 ## CHANGELOG 
 
+- 161026 闪闪增补爱贝睿招聘信息
 - 161011 闪闪增补社群运营实习生职位
 - 160930 闪闪增加技术类课程经理招聘详情
 - 160830 闪闪创建

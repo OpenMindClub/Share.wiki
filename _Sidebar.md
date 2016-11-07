@@ -14,6 +14,7 @@
 		- [Python 基础班](http://openmind.mikecrm.com/ci639T)
 		- [数据科学基础班](http://openmind.mikecrm.com/krZc0G)
 		- [数据科学进阶班](http://openmind.mikecrm.com/ytu8VA)
+		- [基于深度学习的自然语言处理](http://openmind.mikecrm.com/z9YUZx)
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
 	+ [文章编辑检查清单](HbEditorChecklist)

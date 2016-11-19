@@ -1,6 +1,6 @@
 - **[开智在招职位](InfoJob)**`持续更新`
 - 开智学堂学员参与指南
-	- [安装使用开智学堂 APP ](HbApp)
+	- [安装使用开智学堂 App ](HbApp)
 	- [提交&互评作业/笔记](HbAssignmentHandup)
 	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
 	- [配置 GitBook ](HbGitBookSetting)

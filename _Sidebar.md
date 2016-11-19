@@ -8,7 +8,7 @@
 	- [各地活动空间清单](IdxOfflineSpace)`欢迎一起增补`
 - 开智学堂课程资料
 	- [认知写作学预习建议](SuggestionWriterCoursePreview)
-	- 预约表
+	- 课程简介 & 预约
 		- [认知写作学](http://openmind.mikecrm.com/AUNOix)
 		- [像黑客一样创作](http://openmind.mikecrm.com/sVE4SL)
 		- [Python 基础班](http://openmind.mikecrm.com/ci639T)

@@ -55,6 +55,7 @@
   - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
 - 图床：[七牛云](https://www.qiniu.com/)
 - 语音转写：[讯飞听见 – 高效,准确的语音转写服务平台](http://www.iflyrec.com/)
+- 减缓眼疲劳：[f.lux: software to make your life better](https://justgetflux.com/)
 
 ### 常用小工具
 

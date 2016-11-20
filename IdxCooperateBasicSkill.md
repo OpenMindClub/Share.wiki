@@ -2,6 +2,8 @@
 
 开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。
 
+## 协作基础技能
+
 以下为开智协作基础技能，开始协作前的这段时间，希望你能尽快自学上手：
 
 1. Markdown 写作（**必须掌握**）
@@ -26,7 +28,60 @@
 	- 将 GitBook 内容导出为 PDF 文档
 
 
+## 常用服务
+
+以下所给出的具体服务不免带个人喜好，选择解决自己问题的就好。
+
+
+### 必备服务
+
+
+- 快速复制网页标题及链接：
+	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
+	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
+- 渲染网页输入框的内容为 MarkDown 样式：[Markdown Here](http://markdown-here.com/)
+- Text Expansion App for Mac：[aText - Typing accelerator - Text macro utility for Mac.](https://www.trankynam.com/atext/)
+- 全网页截图：[Awesome screenshot](https://www.awesomescreenshot.com/)
+- 管理窗口：
+  - [Magnet – Window manager for Mac](http://magnet.crowdcafe.com/)
+  - [Moom - help you spend less time moving and zooming windows](https://manytricks.com/moom/)
+- MarkDown 本地编辑器：[Atom](https://atom.io/) / [TextMate](http://macromates.com/) / [MWeb](http://zh.mweb.im/) 
+- 邮箱客户端：[YoMail 邮箱客户端_收发最快速的邮箱客户端](http://www.yomail.com/)
+- 免费高清图片网站
+  - [Free stock photos · Pexels](https://www.pexels.com/)
+  - [Free Stock Photos · Search 40+ sites with LibreStock](http://librestock.com/)
+  - [免费图片 - Pixabay](https://pixabay.com/)
+  - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
+  - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
+- 图床：[七牛云](https://www.qiniu.com/)
+- 语音转写：[讯飞听见 – 高效,准确的语音转写服务平台](http://www.iflyrec.com/)
+
+### 常用小工具
+
+- WorkFlowy ：[WorkFlowy - organize your brain](https://chrome.google.com/webstore/detail/workflowy/koegeopamaoljbmhnfjbclbocehhgmkm?utm_source=chrome-ntp-icon)
+- GitHub 客户端：
+  - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
+  - [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
+- [CSV to Markdown Table Generator — Donat Studios](https://donatstudios.com/CsvToMarkdownTable)
+- [Easy scheduling | Doodle](http://doodle.com/)
+- [Straw Poll - Instant, Real-Time Polls](http://www.strawpoll.me/)
+- 取色器
+  - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)
+  - [RGB颜色对照表](http://tool.oschina.net/commons?type=3)
+  - [RGB颜色查询对照表_颜色代码表_颜色的英文名称大全](http://rgb.phpddt.com/)
+- 词云
+  - [器·在线文字云生成工具-Data Visualization](http://datavisual.lofter.com/post/40cf3a_2b31e94)
+  - [关键词效果图片生成器？ - 知乎](https://www.zhihu.com/question/21128950)
+- 做海报：[在线设计工具,简单,快速,轻松完成在线设计,2016最好的在线设计网站-创客贴](https://www.chuangkit.com/dc.html)
+
+### 高阶效率工具
+
+- [Dropzone 3-Dropzone is a productivity app for the Mac that makes it faster and easier to move and copy files, launch applications, upload to many different services, and more](https://aptonic.com/)
+- [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)
+- [IFTTT - Learn how IFTTT works](https://ifttt.com/)
+
 ## CHANGELOG 
 
+- 161120 闪闪增补常用服务版块
 - 161023 闪闪创建
 

@@ -32,7 +32,7 @@
 
 ####【职位描述】
 
-统筹技术类（编程、数据科学、VR 等）课程前后所有事宜，包括策划课程、对接讲师、筹备课程内容等。持续优化已有课程、充实开智学堂课程体系。
+统筹技术类（编程、数据科学、深度学习、知识图谱、VR 等）课程前后所有事宜，包括策划课程、对接讲师、筹备课程内容等。持续优化已有课程、充实开智学堂课程体系。
 
 未来技术类课程都你说了算~
 
@@ -70,7 +70,7 @@
 
 ####【职位描述】
 
-负责开智学堂 SNS 平台内容的组稿、采写、编辑和运营。
+负责协助开智学堂 SNS 平台内容的组稿、采写、编辑和运营。
 
 ####【职位需求】
 
@@ -84,7 +84,7 @@
 
 ####【职位描述】
 
-辅助[开智部落](http://mp.weixin.qq.com/s?src=3&timestamp=1476263371&ver=1&signature=NJLBPm8J85d3h63ZFTAfyVVp4BskNaiZrgNPbhsWxG*uuE68PYE0qfSamtnuzyi2dM4ZCS4CAn5SEyCHQpMXnHzo2ieZdxWaysPRn5wsb38tQQCnX1LYeYO6s79GvNvU3C25Qgj-Z0ubFhgLmGZ6pFwiUDX6Lzn6d0zqrOOMoY4=)运营，推动部落成员探索更多玩法。
+辅助[开智部落](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504446102&idx=1&sn=8f1275d1e6e8d4439352e4b2275ea63c&chksm=0bcf7a8e3cb8f398453bcb43296ae2b136fbbd0c297a19a0246640df2376cb474fa666d5698a&scene=0#rd)运营，推动部落成员探索更多玩法。
 
 ####【职位需求】
 
@@ -93,11 +93,11 @@
 - 发起或深度参与过社区/品牌建设
 - 善于和人打交道，同理心强
 
-当然，一切皆有特例，动机最重要。实习体验见 [来开智实习，养成受益一生的工作习惯](http://mp.weixin.qq.com/s?timestamp=1476690741&src=3&ver=1&signature=oiv38vVC*DApAbiyZ8B405dJLToijJFVbWE88tpGH49jQINDC1jXo2trnKGKzUcWzoIB2mSvssGUZhAPAvkmsiQpkolzJG6ChmfAugbN0ClqUSImXFnPTW9GUu7739f6ONoIuknC9fLpuwFPo5T6PZINFktTDz9hPeeC6FjHvV0=)。
+当然，一切皆有特例，动机最重要。实习体验见 [来开智实习，养成受益一生的工作习惯](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651929795&idx=1&sn=abafb872871a262aafb223b2b12c1b21&chksm=8bcf7adbbcb8f3cd44eb72e85ced31822cd178b6752c3638441d43d17d0a82198115c772b809#rd)。
 
 ## 产品开发组
 
-目前在招算法、前端工程师，详见 [加入开智学堂工程师团队，一起追时间！](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=1&srcid=0810fSd2N6FXPI1M6WauTxmT&key=cf237d7ae24775e8270be66024422692503e967028b30af90a163de1c0dbe2fba9db6132d549c6d3e0b448d0b4b75fc0&ascene=0&uin=MzY0NjA1NjU%3D&devicetype=iMac+MacBook8%2C1+OSX+OSX+10.11.6+build(15G31)&version=11020201&pass_ticket=3C4u8X4w7MbygW6zOsBJHskzT3XuP4RdmQ7155aIPzg%3D)
+目前在招算法、前端工程师，详见 [加入开智学堂工程师团队，一起追时间！](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=0#rd)
 
 
 --

@@ -32,7 +32,7 @@
 
 ####【职位描述】
 
-统筹技术类（编程、数据科学、VR 等）课程前后所有事宜，包括策划课程、对接讲师、筹备课程内容等。持续优化已有课程、充实开智学堂课程体系。
+统筹技术类（编程、数据科学、深度学习、知识图谱、VR 等）课程前后所有事宜，包括策划课程、对接讲师、筹备课程内容等。持续优化已有课程、充实开智学堂课程体系。
 
 未来技术类课程都你说了算~
 
@@ -70,7 +70,7 @@
 
 ####【职位描述】
 
-负责开智学堂 SNS 平台内容的组稿、采写、编辑和运营。
+负责协助开智学堂 SNS 平台内容的组稿、采写、编辑和运营。
 
 ####【职位需求】
 
@@ -84,7 +84,7 @@
 
 ####【职位描述】
 
-辅助[开智部落](http://mp.weixin.qq.com/s?src=3&timestamp=1476263371&ver=1&signature=NJLBPm8J85d3h63ZFTAfyVVp4BskNaiZrgNPbhsWxG*uuE68PYE0qfSamtnuzyi2dM4ZCS4CAn5SEyCHQpMXnHzo2ieZdxWaysPRn5wsb38tQQCnX1LYeYO6s79GvNvU3C25Qgj-Z0ubFhgLmGZ6pFwiUDX6Lzn6d0zqrOOMoY4=)运营，推动部落成员探索更多玩法。
+辅助[开智部落](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504446102&idx=1&sn=8f1275d1e6e8d4439352e4b2275ea63c&chksm=0bcf7a8e3cb8f398453bcb43296ae2b136fbbd0c297a19a0246640df2376cb474fa666d5698a&scene=0#rd)运营，推动部落成员探索更多玩法。
 
 ####【职位需求】
 
@@ -93,14 +93,14 @@
 - 发起或深度参与过社区/品牌建设
 - 善于和人打交道，同理心强
 
-当然，一切皆有特例，动机最重要。实习体验见 [来开智实习，养成受益一生的工作习惯](http://mp.weixin.qq.com/s?timestamp=1476690741&src=3&ver=1&signature=oiv38vVC*DApAbiyZ8B405dJLToijJFVbWE88tpGH49jQINDC1jXo2trnKGKzUcWzoIB2mSvssGUZhAPAvkmsiQpkolzJG6ChmfAugbN0ClqUSImXFnPTW9GUu7739f6ONoIuknC9fLpuwFPo5T6PZINFktTDz9hPeeC6FjHvV0=)。
+当然，一切皆有特例，动机最重要。实习体验见 [来开智实习，养成受益一生的工作习惯](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651929795&idx=1&sn=abafb872871a262aafb223b2b12c1b21&chksm=8bcf7adbbcb8f3cd44eb72e85ced31822cd178b6752c3638441d43d17d0a82198115c772b809#rd)。
 
 ## 产品开发组
 
-详见 [加入开智学堂工程师团队，一起追时间！](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=1&srcid=0810fSd2N6FXPI1M6WauTxmT&key=cf237d7ae24775e8270be66024422692503e967028b30af90a163de1c0dbe2fba9db6132d549c6d3e0b448d0b4b75fc0&ascene=0&uin=MzY0NjA1NjU%3D&devicetype=iMac+MacBook8%2C1+OSX+OSX+10.11.6+build(15G31)&version=11020201&pass_ticket=3C4u8X4w7MbygW6zOsBJHskzT3XuP4RdmQ7155aIPzg%3D)
+目前在招算法、前端工程师，详见 [加入开智学堂工程师团队，一起追时间！](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=0#rd)
 
 
----
+--
 
 
 嗯哼，各职位除了以上招聘需求，如果再以下满足至少 2 项就更好啦：
@@ -127,21 +127,40 @@
 
 开智学堂课程主要集中在黑客（编程、数据科学）、创作（写作、创客教育）与心智（认知科学、神经科学与心理科学）三大创新教育主题，由一线大牛主讲、人工智能设备助阵，以「输出增益输入」及「同侪激励」为课程特色，服务付费学员逾千人次。
 
-工作地点：北京中关村五道口
-实习薪资：80~120 元/天
-全职薪资：因职位而异，面谈
+* 工作地点：北京中关村五道口
+* 实习薪资：80~120 元/天
+* 全职薪资：因职位而异，面谈
+* 入职所需准备：如果你打算加入开智团队一起共事，快提升 [这些协作基础技能](IdxCooperateBasicSkill) 哟
 
 最后，附赠公司创始人阳志平《工作谈》重磅好文，供你了解来开智工作有助于养成哪些气质和习惯：
 
-- [《<工作谈> 工作基础技能系列》](http://www.yangzhiping.com/files/worksmarter.pdf)
-- [《<工作谈> 价值观系列》](http://mp.weixin.qq.com/mp/homepage?__biz=MzA3MzM0MjUyMQ==&hid=5&sn=f486d51c89521b6287e334f04ed5e4f3#wechat_redirect)
+- [《<工作谈> 工作基础素质系列》](http://www.yangzhiping.com/files/worksmarter.pdf)
+- [《<工作谈> 高阶思维系列》](http://mp.weixin.qq.com/mp/homepage?__biz=MzA3MzM0MjUyMQ==&hid=5&sn=f486d51c89521b6287e334f04ed5e4f3#wechat_redirect)
 
 
 
 心动了？简历+作品+任何你觉得加分的东西 直投 hr@openmindclub.com，快！
 
+
+## 哦对，兄弟公司爱贝睿也在招聘！
+
+如果你对儿童教育感兴趣，欢迎加入[开智的兄弟公司爱贝睿](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504446162&idx=1&sn=989b640058d06cf0137800a51a6377ad&chksm=0bcf7aca3cb8f3dce101decbc0627a26953637a9bfba3fce3d34f8d7c04abf3ea24ed7096c3f&scene=0#rd)哦。爱贝睿不久前拿下千万 Pre-A 轮融资，目前在招 前端工程师、算法工程师、盒子设计师、内容编辑。坐标依然是中关村五道口，详见 [欢迎你来！爱贝睿招聘啦](http://mp.weixin.qq.com/s?__biz=MzAwNzUyODQxOQ==&mid=403004361&idx=1&sn=4aa3fe95ac079b6bfb9d96ea9c216eae&scene=18#wechat_redirect) 。
+
+
+> 爱贝睿，儿童大脑专家。以脑科学与人工智能为基础的儿童教育产品提供商，面向儿童及其家庭，独家推出以家庭为单位，结合大脑科技的儿童教育2.0课程与产品体系，科学养育，与宝宝一起成长！
+
+> 你将与来自香港、台湾、美国、英国、中国内地等世界顶级高校的儿童教育专家一起，为了宝宝的未来而努力。
+
+
+
+
+> 基于最新脑科学、认知科学、教育学等前沿研究，建造全新的儿童教育体系。给孩子的，给父母的，总有一样你能行。
+
+
+
 ## CHANGELOG 
 
+- 161026 闪闪增补爱贝睿招聘信息
 - 161011 闪闪增补社群运营实习生职位
 - 160930 闪闪增加技术类课程经理招聘详情
 - 160830 闪闪创建

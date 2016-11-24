@@ -58,6 +58,7 @@
   - [免费图片 - Pixabay](https://pixabay.com/)
   - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
   - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
+  - 使用图片尽量不侵犯别人的知识产权[10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
 
 
 
@@ -87,6 +88,7 @@
 
 ## CHANGELOG 
 
+- 161124 珊珊增补图片
 - 161120 闪闪增补常用服务版块
 - 161023 闪闪创建
 

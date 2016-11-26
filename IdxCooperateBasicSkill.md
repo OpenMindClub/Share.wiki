@@ -22,6 +22,7 @@
 	- [Mac效率手册 - 阳志平的网志](http://www.yangzhiping.com/tech/mac.html)
 - 科学上网（**必备技能**），科学上网方式有很多，你先检索一下？建议优先选择付费的服务
 - [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.qiniudn.com/share/TipsGoogleSearch.jpg)
+- 用 [WOOP Goal-setting](https://characterlab.org/goal-setting#) 增强自己的行动力
 - [GitBook](http://help.gitbook.com/) 基础使用（非必须掌握）
 	- GitHub 内容发布为 GitBook 形式
 	- 给 GitBook 添加评论插件

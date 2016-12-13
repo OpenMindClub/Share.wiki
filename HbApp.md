@@ -7,7 +7,7 @@
 ### 安装 App 
 
 - iOS 用户在 App Store 中搜索「开智学堂」即可下载安装
-- Android 用户安装地址： http://fir.im/9l5s
+- Android 用户请在 腾讯应用宝 搜索「开智学堂」即可下载安装
 
 ### 登录 App
 

@@ -56,7 +56,7 @@
 更多信息详见 [懂技术还善统筹？你过来一下 | 开智招聘](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651929635&idx=2&sn=b5b9df1193ca1714e5280e56458ef158&chksm=8bcf7a3bbcb8f32dab0a949fb2743869e3de2d58b559ddb62beadf5dd17e14412f204435b67e&scene=0#rd)。
 
 
-### 课程经理（偏通识课程方向）
+### 课程经理（偏心智类课程方向）
 
 ####【职位描述】
 
@@ -124,6 +124,9 @@
 - 善于和人打交道，同理心强
 
 当然，一切皆有特例，动机最重要。实习体验见 [来开智实习，养成受益一生的工作习惯](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651929795&idx=1&sn=abafb872871a262aafb223b2b12c1b21&chksm=8bcf7adbbcb8f3cd44eb72e85ced31822cd178b6752c3638441d43d17d0a82198115c772b809#rd)。
+
+
+
 
 ## 产品开发组
 

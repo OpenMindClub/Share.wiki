@@ -51,6 +51,7 @@
 + `Gen` ~ 梗 ，那种有 meme 性能的短剧情
 + `Del` ~ Delete 删除
 + `upd` ~ update 更新
++ `c` ~ chapter 章
 + `w` ~ week 周
 + `d` ~ day 天
 + `4` ~ for

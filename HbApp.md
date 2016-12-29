@@ -111,7 +111,7 @@
 
 ### 其它问题
 
-更多问题或遇到 Bug，请移步填写 [开智学堂 App 反馈表单](https://openmindclub.mikecrm.com/JFNd28p) 报告。
+更多问题或遇到 Bug，请移步填写 [开智学堂 App 反馈表单](http://openmindclub.mikecrm.com/JFNd28) 报告。
 
 
 ## CHANGELOG 

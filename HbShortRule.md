@@ -39,7 +39,7 @@
 
 + `Docs` ~ Google Docs 谷歌在线共享文档
 + `OBS` ~ Open Broadcaster Software 开源直播录像软件
-+ `CLI` ~ command-line interface 命令行界面
++ `CLI` ~ Command Line Interface 命令行界面
 + `GUI` ~ Graphical User Interface 图形用户界面
 + `wt` ~ worktile 
 + `OM`/`OMC` ~ `OpenMind`/`OpenMindClub`  开智学堂

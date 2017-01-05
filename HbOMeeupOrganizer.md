@@ -148,6 +148,10 @@
 
 PS.本指南不定期增补更新，建议以链接方式查看。
 
+### 3. 活动前身
+
+本活动前身为 https://github.com/OpenMindClub/PRD/wiki/EventC2T2
+
 ## CHANGELOG 
 
 - 161127 闪闪修订为不局限于某课程的通用版本

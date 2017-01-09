@@ -20,7 +20,7 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 
 ## GitBook 简单配置教程  
 
-以开智学堂「认知写作学」课程为例，为大家演示如何配置自己的 GitBook。  
+以开智学堂「认知写作学」课程为例，为大家演示如何把 GitHub 仓库的内容以 GitBook 的方式发布。 网络好的话，5 分钟不到你就能配置好。 
 
 ### 第一步：Fork 课程仓库
 
@@ -36,26 +36,28 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 ![](http://i4.piimg.com/567571/37767ecb7b4b689c.png)    
 
 ### 第三步：创建 GitBook 
-1. 添加你的第一本书，点击`Create or import your first book`。    
 
-2. 选择第 `GitHub`，并点击`Link to your GitHub`  
+点击 `+New` 新建一本书，在类型里选择 GitHub ，然后选择你要关联的仓库（一般为 Fork 之后生成的个人仓库），然后点击 `create book`。
 
-	![](http://i4.piimg.com/567571/1b80b32ae18e32a6.png)  
+![](http://openmindclub.qiniudn.com/share/HbGitBookSettingViaGitHub.png)
+  
 
-3. 点击后可能会跳转到上一步添加书籍的页面，重新点击 `Create or import your first book`，选择 `GitHub`。注意，因为课程仓库为 `Private` 属性, 所以 Fork 后的个人仓库也是 `Private`，因此需要点击 `Grant permissions to private repositories` 获取权限。  
-	![](http://i4.piimg.com/567571/5fb007e113e530f4.png)    
+就这样配置成功啦！	现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。
 
-4. 获取权限之后，在列表中就可以找到之前 Fork 的课程仓库了。      
+你还可以点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。   
 
-	![](http://i4.piimg.com/567571/743db2c8b8d8416d.png)  
+### 如何把私有库用 GitBook 发布？
 
-5. 选好仓库之后，可以自行修改 Title。最后点击下方`Create Book`。  
-	![](http://i4.piimg.com/567571/4b9984907b0a3f7f.png)
+课程仓库一般为 私有库，你 Fork 后生成的个人仓库也是私有库。
 
-6. 就这样配置成功啦！你可以点击 `Edit` 来自由编辑内容，点击 `Read` 可以看到图书网页版，点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。   
-	![](http://i4.piimg.com/567571/43b765958b1fff01.png)
-	
-现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。
+如果想把私有库用 GitBook 发布，需要你授权， GitBook 才可以查找你希望关联的私有库。
+
+处理方式如下：
+
+GitBook Account Setting > GitHub > With access to private repositories ，然后按着提示授权就好：
+
+![](http://openmindclub.qiniudn.com/share/HbGitBookSettingPrivateRepo.png)
+
 
 ### 如何添加新内容？    
 
@@ -118,6 +120,7 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 
 ## CHANGLOG  
 
+- 170109 闪闪根据新版 GitBook 更改配置说明
 - 160815 闪闪修订措辞
 - 160803 李长宸创建
 

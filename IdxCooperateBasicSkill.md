@@ -1,0 +1,95 @@
+# 开智协作基础技能清单
+
+开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。
+
+## 协作基础技能
+
+以下为开智协作基础技能，开始协作前的这段时间，希望你能尽快自学上手：
+
+1. Markdown 写作（**必须掌握**）
+	- 用 MarkDown 写作的好处见 [Markdown写作浅谈 - 阳志平的网志](http://www.yangzhiping.com/tech/r-markdown-knitr.html)
+	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
+	- MarkDown 编辑器推荐使用 [Atom](https://atom.io/) / [TextMate](http://macromates.com/) / [MWeb](http://zh.mweb.im/) (MarkDown 编辑器有很多，推荐不免带个人喜好，你选自己用得顺手的就好)
+- [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）
+	- [通过客户端提交 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
+	- 查看文件修订记录
+	- [使用 Issues 进行讨论](https://guides.github.com/features/issues/)
+	- [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
+	- 避免[业余协作姿势](http://ishanshan.top/community/HbGitHubCooperate.html)
+- Mac 的基础使用，可参看
+	- [如何提高创作型任务的效率？（Mac版） - 阳志平的网志](http://www.yangzhiping.com/psy/mac.html)
+	- [Mac入门笔记（1）：开机ABC - 阳志平的网志](http://www.yangzhiping.com/tech/mac1.html)
+	- [Mac效率手册 - 阳志平的网志](http://www.yangzhiping.com/tech/mac.html)
+- 科学上网（**必备技能**），科学上网方式有很多，你先检索一下？建议优先选择付费的服务
+- [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.qiniudn.com/share/TipsGoogleSearch.jpg)
+- 用 [WOOP Goal-setting](https://characterlab.org/goal-setting#) 增强自己的行动力
+- [GitBook](http://help.gitbook.com/) 基础使用（非必须掌握）
+	- GitHub 内容发布为 GitBook 形式
+	- 给 GitBook 添加评论插件
+	- 将 GitBook 内容导出为 PDF 文档
+
+
+## 常用服务
+
+以下是助你高效工作的一些服务，开始协作前越早玩转，正式协作后认知负荷越小。
+
+所列服务大多有很多供应商，所提具体服务不免带个人喜好，仅作参考。你选择解决自己问题的就好。
+
+特别提醒：请尊重知识产权，支持正版。 #少吃两顿大餐就能买下大部分了啊喂！
+
+### 必备服务
+
+- MarkDown 本地编辑器：[Atom](https://atom.io/) / [TextMate](http://macromates.com/) / [MWeb](http://zh.mweb.im/) 
+- 快速复制网页标题及链接：
+	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
+	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
+- 渲染网页输入框的内容为 MarkDown 样式：[Markdown Here](http://markdown-here.com/)
+- 图床：[七牛云](https://www.qiniu.com/)
+- 全网页截图：[Awesome screenshot](https://www.awesomescreenshot.com/)
+- Text Expansion App for Mac：[aText - Typing accelerator - Text macro utility for Mac.](https://www.trankynam.com/atext/)
+- 管理窗口：
+  - [Magnet – Window manager for Mac](http://magnet.crowdcafe.com/)
+  - [Moom - help you spend less time moving and zooming windows](https://manytricks.com/moom/)
+- 邮箱客户端：[YoMail 邮箱客户端_收发最快速的邮箱客户端](http://www.yomail.com/)
+- 语音转写：[讯飞听见 – 高效,准确的语音转写服务平台](http://www.iflyrec.com/)
+- 减缓眼疲劳：[f.lux: software to make your life better](https://justgetflux.com/)
+- 免费高清图片网站
+  - [Free stock photos · Pexels](https://www.pexels.com/)
+  - [Free Stock Photos · Search 40+ sites with LibreStock](http://librestock.com/)
+  - [免费图片 - Pixabay](https://pixabay.com/)
+  - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
+  - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
+  - 使用图片注意不要侵犯别人的知识产权[10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
+
+
+
+### 常用小工具
+
+- WorkFlowy ：[WorkFlowy - organize your brain](https://chrome.google.com/webstore/detail/workflowy/koegeopamaoljbmhnfjbclbocehhgmkm?utm_source=chrome-ntp-icon)
+- GitHub 客户端：
+  - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
+  - [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
+- [CSV to Markdown Table Generator — Donat Studios](https://donatstudios.com/CsvToMarkdownTable)
+- [Easy scheduling | Doodle](http://doodle.com/)
+- [Straw Poll - Instant, Real-Time Polls](http://www.strawpoll.me/)
+- 取色器
+  - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)
+  - [RGB颜色对照表](http://tool.oschina.net/commons?type=3)
+  - [RGB颜色查询对照表_颜色代码表_颜色的英文名称大全](http://rgb.phpddt.com/)
+- 词云
+  - [器·在线文字云生成工具-Data Visualization](http://datavisual.lofter.com/post/40cf3a_2b31e94)
+  - [关键词效果图片生成器？ - 知乎](https://www.zhihu.com/question/21128950)
+- 做简单海报：[在线设计工具,简单,快速,轻松完成在线设计,2016最好的在线设计网站-创客贴](https://www.chuangkit.com/dc.html)
+
+### 高阶效率工具
+
+- [Dropzone 3-Dropzone is a productivity app for the Mac that makes it faster and easier to move and copy files, launch applications, upload to many different services, and more](https://aptonic.com/)
+- [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)
+- [IFTTT - Learn how IFTTT works](https://ifttt.com/)
+
+## CHANGELOG 
+
+- 161124 珊珊增补图片
+- 161120 闪闪增补常用服务版块
+- 161023 闪闪创建
+

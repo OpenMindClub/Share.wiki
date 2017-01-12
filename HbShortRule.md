@@ -11,7 +11,7 @@
 
 
 + `Hb` ~ Handbook 操作手册，通常为某一项任务的执行清单
-+ `Log` ~ 某次会议纪要
++ `Log` ~ 沟通纪要、更新记录等日志
 + `Idx` ~ Index 索引，表现形式为同一主题链接汇总
 + `Info` ~ Infomation 资料(注意和索引类文档性质上的区别)
 + `Ol` ~ Outline 大纲/提纲
@@ -39,7 +39,7 @@
 
 + `Docs` ~ Google Docs 谷歌在线共享文档
 + `OBS` ~ Open Broadcaster Software 开源直播录像软件
-+ `CLI` ~ command-line interface 命令行界面
++ `CLI` ~ Command Line Interface 命令行界面
 + `GUI` ~ Graphical User Interface 图形用户界面
 + `wt` ~ worktile 
 + `OM`/`OMC` ~ `OpenMind`/`OpenMindClub`  开智学堂
@@ -51,6 +51,7 @@
 + `Gen` ~ 梗 ，那种有 meme 性能的短剧情
 + `Del` ~ Delete 删除
 + `upd` ~ update 更新
++ `ch` ~ chapter 章
 + `w` ~ week 周
 + `d` ~ day 天
 + `4` ~ for
@@ -71,9 +72,9 @@
 - 时间的表述最短为 `.5h` ~ 半小时
 - 以固定的项目起点为中心点，以课程举例，假设 151010 开课
     + 开课前,为负数
-        * `-4wd3` 为 10.10前四周第三天,即 150916
+        * `-4wd3` 为 151010 前四周第三天,即 150916
     + 开课后,为正数
-        * `0wd3` 为 10.10当周第三天,即 151014
+        * `0wd3` 为 151010 当周第三天,即 151014
 
 
 
@@ -101,9 +102,16 @@
 
 若不分阶，则只用三位数字代表期数，比如 `Writer001` ，为开智学堂认知写作学第一期。
 
+## 开智部落专用代号
+
+
+* PM~产品部落
+* Gen~通识部落
+* Writer~作家部落
 
 ## CHANGELOG 
 
+- 161101 闪闪增补开智部落代号
 - 160413 闪闪对常见缩写区分组块
 - 160219 闪闪创建
 

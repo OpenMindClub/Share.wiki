@@ -1,14 +1,14 @@
-# 认知写作学学员互助活动指南 | 开智学堂
+# 学友互助活动指南 | 开智学堂
 
 
-认知写作学二期课程鼓励各地学员自行发起学员互助活动，每周快速写作完成当周作业、相互点评反馈、交流结课大作业 BP 进展。特此起草学员互助活动指南，供各地学员互助活动组织者参考。
+开智学堂鼓励各地学友自行发起互助活动，交流进展、相互点评反馈、互助激励。特此起草学员互助活动指南，供各地学友互助活动组织者参考。
 
 ## 互助活动概览
 
 ### 活动目的
 
 - 同侪激励，增益学习效果
-- 增进了解，顺利组队完成结课大作业
+- 增进了解，顺利组队完成课程挑战任务
 
 
 ### 现场流程建议
@@ -20,9 +20,9 @@
 此方案适用于成员普遍能按时完成作业的情况：
 
 - `10mins` 自我介绍/本周进度更新
-- `50mins` 现场快速写作
+- `50mins` 现场快速写作/编程演示
 - `40mins` 互评
-- `15mins` 自由交流 BP 进展
+- `15mins` 自由交流大作业进展
 - `5mins`  发起人小结+合影
 
 #### 方案二
@@ -45,7 +45,7 @@
 以活动当天为 `0d` ，活动前后需要发起人牵头做以下准备：
 
 - `-6d` ，确认活动时间地点
-- `-5d` ，在 writer002 仓库发布活动报名 Issue，并通知所在地区成员
+- `-5d` ，在课程/部落仓库发布活动报名 Issue，并通知所在地区成员
 - `-1d` ，提醒报名同学留意明日活动时间地点
 - `0d` ，张罗现场活动
 - `2d` ，将活动小结、照片等材料发布到报名 Issue 中，并通知活动对接人 (@shanzibnu) 查收
@@ -57,14 +57,14 @@
 ### 活动前
 
 1. 发起人尽量在活动开始前 6 天确认场地，场地选址可参考开智之前简单整理的[各地活动场地资源列表](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)。欢迎你增补所在城市适合学员互助活动的场地。
-2. 活动开始前 5 天，发起人需在 [Issues · OpenMindClub/Writer002](https://github.com/OpenMindClub/Writer002/issues) 发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 规约](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)。
+2. 活动开始前 5 天，发起人需在课程/部落仓库发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 规约](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)。
 3. 活动所用水牌见 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8），打开 psd 或 ppt 文件，插入有本地特色的图片作为背景，类似下图，就可以做出本地活动的水牌啦。请提前打印好带到活动现场。
 ![](http://openmindclub.qiniudn.com/share/OMeetupPost)
 
 
 ### 活动现场
 
-1. 具体参考[现场流程建议](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#%E7%8E%B0%E5%9C%BA%E6%B5%81%E7%A8%8B%E5%BB%BA%E8%AE%AE)，欢迎发挥你的创意弄出更多有意思的玩法。
+1. 具体参考[现场流程建议](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#%E7%8E%B0%E5%9C%BA%E6%B5%81%E7%A8%8B%E5%BB%BA%E8%AE%AE)，欢迎发挥你的创意折腾出更多有意思的玩法。
 2. 现场别忘了抓拍精彩瞬间哦！
 3. 如果是线上活动，别忘了截图;-)
 
@@ -92,7 +92,7 @@
 
 ### 其它
 
-若有疑问或交流活动组织经验，优先在 [Issues · OpenMindClub/Share](https://github.com/OpenMindClub/Share/issues) 进行。若有封闭性问题想确认，联系活动对接人 @余姗 就好：）
+若有疑问或交流活动组织经验，优先在 [Issues · OpenMindClub/Share](https://github.com/OpenMindClub/Share/issues) 进行。若有封闭性问题想确认，联系活动对接人 @shanzibnu 就好：）
 
 ## 附：
 
@@ -148,8 +148,13 @@
 
 PS.本指南不定期增补更新，建议以链接方式查看。
 
+### 3. 活动前身
+
+本活动前身为 https://github.com/OpenMindClub/PRD/wiki/EventC2T2
+
 ## CHANGELOG 
 
+- 161127 闪闪修订为不局限于某课程的通用版本
 - 160709 闪闪修订活动对接人
 - 160509 闪闪根据 [【深圳线下见面会】](https://github.com/OpenMindClub/Writer002/issues/159) 优秀实践增补现场流程方案二
 - 160306 闪闪重构并发布在 Share 仓库

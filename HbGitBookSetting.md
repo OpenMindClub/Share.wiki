@@ -1,3 +1,4 @@
+
 # 配置 GitBook 简易指南  
 
 本指南适用于开智学堂的课程学员，用 GitBook 发布写在 GitHub 仓库里的笔记和作业。
@@ -7,11 +8,20 @@
 - [ ] 已注册 GitHub 账号，熟悉 GitHub 的基本操作（比如修订 GitHub 仓库文件内容并同步）。
 - [ ] 已进入你所参加课程的 GitHub 仓库。  
 	
-本指南大纲：
+完成上述两步后，一般来说你只需要不到 5 分钟，就能把 GitHub 的内容已 GitBook 的形式发布，快来看下如何配置：
  
-- 为什么要用 GitBook？
-- GitBook 简单配置教程
-- 其它
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [为什么要用 GitBook？](#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E7%94%A8-gitbook%EF%BC%9F)
+- [GitBook 简单配置教程](#gitbook-%E7%AE%80%E5%8D%95%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)
+- [给 GitBook 添加评论功能](#%E7%BB%99-gitbook-%E6%B7%BB%E5%8A%A0%E8%AF%84%E8%AE%BA%E5%8A%9F%E8%83%BD)
+- [更多内容](#%E6%9B%B4%E5%A4%9A%E5%86%85%E5%AE%B9)
+- [CHANGELOG](#changelog)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
  
 ## 为什么要用 GitBook？  
@@ -120,8 +130,9 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 
 
 
-## CHANGLOG  
+## CHANGELOG  
 
+- 170113 闪闪增补目录
 - 170109 闪闪根据新版 GitBook 更改配置说明
 - 160815 闪闪修订措辞
 - 160803 李长宸创建

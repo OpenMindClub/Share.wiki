@@ -1,7 +1,29 @@
+
+
 # 学友互助活动指南 | 开智学堂
 
 
-开智学堂鼓励各地学友自行发起互助活动，交流进展、相互点评反馈、互助激励。特此起草学员互助活动指南，供各地学友互助活动组织者参考。
+开智学堂鼓励各地学友自行发起互助活动，交流进展、相互点评反馈、互助激励。特此起草学员互助活动指南，供各地学友互助活动组织者参考：
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+  - [互助活动概览](#%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%A6%82%E8%A7%88)
+    - [活动目的](#%E6%B4%BB%E5%8A%A8%E7%9B%AE%E7%9A%84)
+    - [现场流程建议](#%E7%8E%B0%E5%9C%BA%E6%B5%81%E7%A8%8B%E5%BB%BA%E8%AE%AE)
+    - [筹备流程建议](#%E7%AD%B9%E5%A4%87%E6%B5%81%E7%A8%8B%E5%BB%BA%E8%AE%AE)
+  - [各筹备环节说明](#%E5%90%84%E7%AD%B9%E5%A4%87%E7%8E%AF%E8%8A%82%E8%AF%B4%E6%98%8E)
+    - [活动前](#%E6%B4%BB%E5%8A%A8%E5%89%8D)
+    - [活动现场](#%E6%B4%BB%E5%8A%A8%E7%8E%B0%E5%9C%BA)
+    - [活动后](#%E6%B4%BB%E5%8A%A8%E5%90%8E)
+    - [其它](#%E5%85%B6%E5%AE%83)
+  - [附：](#%E9%99%84%EF%BC%9A)
+    - [1. 互助活动报名 issue 发布规约](#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)
+    - [2. 提及资源汇总](#2-%E6%8F%90%E5%8F%8A%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB)
+    - [3. 活动前身](#3-%E6%B4%BB%E5%8A%A8%E5%89%8D%E8%BA%AB)
+  - [CHANGELOG](#changelog)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## 互助活动概览
 
@@ -154,6 +176,8 @@ PS.本指南不定期增补更新，建议以链接方式查看。
 
 ## CHANGELOG 
 
+- 170113 闪闪增补目录
+- 170105 闪闪增补活动前身链接
 - 161127 闪闪修订为不局限于某课程的通用版本
 - 160709 闪闪修订活动对接人
 - 160509 闪闪根据 [【深圳线下见面会】](https://github.com/OpenMindClub/Writer002/issues/159) 优秀实践增补现场流程方案二

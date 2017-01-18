@@ -92,7 +92,9 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 2. 进入 settting ->[notification center](https://github.com/settings/notifications)，勾选 Participating 和 Watching 选项如图示：
 ![](http://openmindclub.qiniudn.com/share/GitHubNotification2.png)
 
-好，这下只收到和自己紧密相关的 email 通知，但能在 GitHub notification 看到所有自己 `watching` 仓库的动态了。
+好，这下只收到和自己紧密相关的 email 通知，但能在 https://github.com/notifications 看到所有自己 `watching` 仓库的动态了。
+
+PS. 如果是你自己个人的仓库，这样设置之后，即使没有 watching 也会接收到邮件提醒的~
 
 #### 二、 配置收信规则过滤邮件
 
@@ -138,6 +140,7 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 ## CHANGELOG 
 
+- 170118 闪闪增补 watching 提示
 - 170113 闪闪增补目录
 - 160310 闪闪创建
 

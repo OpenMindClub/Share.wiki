@@ -16,7 +16,7 @@
 
 目前大部分同事都是往期学员，课程上着上着，彼此认可就一起共事折腾更多好玩的事情了;-)
 
-以下是目前空缺职位，主要为 运营和开发 职务，有全职也有实习，期待你也来玩儿！
+2017 年会有更多好玩的新项目，以下是目前空缺职位，主要为 运营和开发 职务，也期待视觉设计师加盟，有全职也有实习，期待你也来玩儿！
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -96,7 +96,7 @@
 
 优化[开智部落](http://mp.weixin.qq.com/s/wA4J5LQCql4WYzEIHx4g8Q)玩法及用户体验，让部落成员有更多、更优质的输出。
 
-包括但不限于推进部落各类直播活动、跟进城市合伙人计划、协调大师访谈项目。
+包括但不限于推进部落各类分享交流活动、跟进城市合伙人计划、协调大师访谈项目等。
 
 ####【职位需求】
 

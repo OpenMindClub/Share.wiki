@@ -87,16 +87,17 @@ GitBook Account Setting > GitHub > With access to private repositories ，然后
 Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法：  
 
 1. 首先在 [disqus.com](http://disqus.com/) 中注册一个账号，登入之后在[此页面](https://disqus.com/profile/signup/?next=/admin/create/)注册一个Disqus页面，记住 `.disqus.com` 之前空白处填写的用户名（shortName）。  
-2. 修改你 GitHub 仓库中的 book.json 文件（如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件）。你只需要把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名。
+2. 修改你 GitHub 仓库中的 book.json 文件（如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件，以 `.josn` 结尾）。然后把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名，保存到 book.json 文件里就可以啦。
 
 	```json
 	{
-    "plugins": ["disqus"],
-    "pluginsConfig": {
-        "disqus": {
-            "shortName": "your_short_name"
-        }
-    }
+	    "plugins": ["disqus"],
+	    "pluginsConfig": {
+	        "disqus": {
+	            "shortName": "your_short_name"
+	        }
+	    }
+	}
 	```  
 	
 	配置完成后，回到你的 GitBook，每个内容页下方就会出现 Disqus 评论区。  
@@ -132,6 +133,7 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 
 ## CHANGELOG  
 
+- 170124 闪闪更新 DISQUS 配置说明
 - 170118 闪闪增补评论插件配置说明
 - 170113 闪闪增补目录
 - 170109 闪闪根据新版 GitBook 更改配置说明

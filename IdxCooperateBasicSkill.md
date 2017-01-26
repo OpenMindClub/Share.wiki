@@ -1,6 +1,21 @@
+
+
 # 开智协作基础技能清单
 
-开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。
+开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。特整理一些协作基础技能及常用服务供你参考：
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+
+  - [协作基础技能](#%E5%8D%8F%E4%BD%9C%E5%9F%BA%E7%A1%80%E6%8A%80%E8%83%BD)
+  - [常用服务](#%E5%B8%B8%E7%94%A8%E6%9C%8D%E5%8A%A1)
+    - [必备服务](#%E5%BF%85%E5%A4%87%E6%9C%8D%E5%8A%A1)
+    - [常用小工具](#%E5%B8%B8%E7%94%A8%E5%B0%8F%E5%B7%A5%E5%85%B7)
+    - [高阶效率工具](#%E9%AB%98%E9%98%B6%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## 协作基础技能
 
@@ -89,6 +104,7 @@
 
 ## CHANGELOG 
 
+- 170126 闪闪增补目录
 - 170112 闪闪替换、增补一些软件
 - 161124 珊珊增补图片
 - 161120 闪闪增补常用服务版块

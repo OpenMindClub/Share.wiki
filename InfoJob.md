@@ -38,7 +38,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-如果你有合适的朋友也欢迎帮忙牵线，全职入职成功送 Kindle Oasis 聊表谢意 ：D
+如果你有合适的朋友也欢迎帮忙牵线，全职入职成功送 Kindle 聊表谢意 ：D
 
 ## 运营组
 

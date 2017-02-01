@@ -1,6 +1,20 @@
+
+
 # 公司新人居住指南
 
-不时有外地同事入职，特整理一份居住指南，助安居顺利~
+不时有外地同事入职，特整理一份居住指南，助安居顺利：
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+  - [租房建议](#%E7%A7%9F%E6%88%BF%E5%BB%BA%E8%AE%AE)
+  - [餐饮建议](#%E9%A4%90%E9%A5%AE%E5%BB%BA%E8%AE%AE)
+  - [购物渠道建议](#%E8%B4%AD%E7%89%A9%E6%B8%A0%E9%81%93%E5%BB%BA%E8%AE%AE)
+  - [CHANGELOG](#changelog)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 ## 租房建议
 
@@ -39,15 +53,16 @@
 
 ## 购物渠道建议
 
-- 日用采购：京东到家、美团外卖、天猫超市、京东超市
-- 购药：药给力、叮当送药等通常一小时送到
+- 日用采购：京东到家（一小时送达）、美团外卖（一小时送达）、天猫超市（当日或隔日达）、京东超市（当日或隔日达）
+- 购药：快方送药、叮当送药等通常一小时送达
 - 其它：
-  - 周围商场不少，线下能买到大部分物品了
+  - 周围商场不少，线下能买到大部分物品
   - 亚马逊、京东一般当日或隔日达，天猫淘宝一般3天到
 
-PS：如果初到北京，建议尽快准备空气净化器和加湿器。
+PS：北京空气较干，时有雾霾，如果初到，建议尽快准备空气净化器和加湿器。
 
 ## CHANGELOG 
 
+- 170201 闪闪增补目录
 - 170131 闪闪创建
 

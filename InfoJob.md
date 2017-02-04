@@ -193,7 +193,7 @@
 最后，附赠公司创始人阳志平《工作谈》重磅好文，供你了解来开智工作有助于养成哪些气质和习惯：
 
 - [《<工作谈> 工作基础素质系列》](http://www.yangzhiping.com/files/worksmarter.pdf)
-- [《<工作谈> 高阶思维系列》](http://mp.weixin.qq.com/mp/homepage?__biz=MzA3MzM0MjUyMQ==&hid=18&sn=8f63973073adb32db68ca8cf62fc6648#wechat_redirect)
+- - [工作谈：高阶模型 - 阳志平的网志](http://www.yangzhiping.com/worksmarter/README)
 
 
 

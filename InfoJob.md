@@ -96,9 +96,11 @@
 
 ####【职位描述】
 
-优化[开智部落](http://mp.weixin.qq.com/s/wA4J5LQCql4WYzEIHx4g8Q)玩法及用户体验，让部落成员有更多、更优质的输出。
+优化[开智部落](http://mp.weixin.qq.com/s/wA4J5LQCql4WYzEIHx4g8Q)玩法及用户体验，让部落成员有更多、更优质的输出，在 2017 年有[更多突破](http://mp.weixin.qq.com/s/6sPaXshh-S99H8o4pgWSSg)。
 
 包括但不限于推进部落各类分享交流活动、跟进城市合伙人计划、协调大师访谈项目等。
+
+
 
 ####【职位需求】
 

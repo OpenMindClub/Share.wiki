@@ -36,7 +36,7 @@
   - [通过客户端提交 MarkDown 文件](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
 
 
-课程信息含量非常大，建议你预留每周至少 10h 空闲时间，开始养成固定的阅读、写作习惯，以便顺利进入学习状态哦~
+课程信息含量非常大，建议你每周至少预留 10h 空闲时间，并开始养成固定的阅读、写作习惯，以便顺利进入学习状态哦~
 
 
 ## CHANGELOG

@@ -32,8 +32,7 @@
 - 用 Markdown 写作
 	- 用 MarkDown 写作的好处见 [Markdown写作浅谈 - 阳志平的网志](http://www.yangzhiping.com/tech/r-markdown-knitr.html)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
-- [GitHub](https://github.com/)（非必须掌握，若期待参与课程志愿工作可提前学习）
-  - [通过客户端提交 MarkDown 文件](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
+- [GitHub](https://github.com/)：非必须掌握，如果你期待在课程中参与更多事务，比如整理每周答疑、协助阳老师编辑书稿等，可提前学习 [通过 GitHub 客户端提交 MarkDown 文件](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
 
 
 课程信息含量非常大，建议你每周至少预留 10h 空闲时间，并开始养成固定的阅读、写作习惯，以便顺利进入学习状态哦~
@@ -44,3 +43,4 @@
 
 - 170220 雪莹修订
 - 160703 闪闪创建
+

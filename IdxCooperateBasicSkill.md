@@ -54,12 +54,12 @@
 
 ### 必备服务
 
-- MarkDown 本地编辑器：[Atom](https://atom.io/) / [TextMate](http://macromates.com/) / [MWeb](http://zh.mweb.im/) 
+- MarkDown 本地编辑器：[Atom](https://atom.io/) / [TextMate](http://macromates.com/) / [MWeb](http://zh.mweb.im/)
 - 快速复制网页标题及链接：
 	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
 	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
 - 渲染网页输入框的内容为 MarkDown 样式：[Markdown Here](http://markdown-here.com/)
-- 图床：[七牛云](https://www.qiniu.com/)
+- 图床：[七牛云](https://www.qiniu.com/) / [图床神器 iPic | Toolinbox](https://toolinbox.net/iPic/)
 - 全网页截图：[Awesome screenshot](https://www.awesomescreenshot.com/)
 - Text Expansion App for Mac：[aText - Typing accelerator - Text macro utility for Mac.](https://www.trankynam.com/atext/)
 - 管理窗口：
@@ -102,11 +102,10 @@
 - [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)
 - [IFTTT - Learn how IFTTT works](https://ifttt.com/)
 
-## CHANGELOG 
+## CHANGELOG
 
 - 170126 闪闪增补目录
 - 170112 闪闪替换、增补一些软件
 - 161124 珊珊增补图片
 - 161120 闪闪增补常用服务版块
 - 161023 闪闪创建
-

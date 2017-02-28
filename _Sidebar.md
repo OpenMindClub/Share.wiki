@@ -9,12 +9,12 @@
 - 开智学堂课程资料
 	- [认知写作学预习建议](SuggestionWriterCoursePreview)
 	- 课程简介 & 预约
+		- [「认知写作学」简介](IntroWriter) / [预约](http://form.mikecrm.com/AUNOix)
 		- [像黑客一样创作](http://openmind.mikecrm.com/sVE4SL)
 		- [Python 基础班](http://openmind.mikecrm.com/QKYQZB)
 		- [数据科学基础班](http://openmind.mikecrm.com/krZc0G)
 		- [数据科学进阶班](http://openmind.mikecrm.com/ytu8VA)
 		- [基于深度学习的自然语言处理](http://openmind.mikecrm.com/7H2vih)
-		- [认知写作学](IntroWriter)
 
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)

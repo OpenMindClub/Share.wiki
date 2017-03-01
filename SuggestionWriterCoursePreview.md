@@ -1,6 +1,6 @@
 # 认知写作学课程预习建议 | 开智学堂
 
-认知写作学课程是一段充满挑战与惊喜的旅程，预约课程请点：http://openmind.mikecrm.com/AUNOix
+认知写作学课程是一段充满挑战与惊喜的旅程，预约课程请点：http://openmind.mikecrm.com/oPflvJ
 
 为了你能从容出发，强烈建议你现在就开始：  
 

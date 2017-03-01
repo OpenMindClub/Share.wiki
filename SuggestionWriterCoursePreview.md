@@ -33,9 +33,15 @@
 - 用 Markdown 写作
 	- 用 MarkDown 写作的好处见 [Markdown写作浅谈 - 阳志平的网志](http://www.yangzhiping.com/tech/r-markdown-knitr.html)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
-- [GitHub](https://github.com/)（非必须掌握，若期待参与课程志愿工作可提前学习）
+- [GitHub](https://github.com/)（**会网页版或客户端常用操作即可**， Git 命令非必需）		
   - [通过客户端提交 MarkDown 文件](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
-
+  - 查看文件修订记录	
+  - [使用 Issue 进行讨论](https://guides.github.com/features/issues/)
+  - [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
+- [GitBook](http://help.gitbook.com/) （非必须掌握）
+  - GitHub 内容发布为 GitBook 形式
+  - 给 GitBook 添加评论插件		
+ 
 
 课程信息含量非常大，建议你每周至少预留 10h 空闲时间，并开始养成固定的阅读、写作习惯，以便顺利进入学习状态哦~
 

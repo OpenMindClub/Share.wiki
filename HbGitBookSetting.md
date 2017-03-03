@@ -1,3 +1,4 @@
+
 # 配置 GitBook 简易指南  
 
 本指南适用于开智学堂的课程学员，用 GitBook 发布写在 GitHub 仓库里的笔记和作业。
@@ -7,11 +8,20 @@
 - [ ] 已注册 GitHub 账号，熟悉 GitHub 的基本操作（比如修订 GitHub 仓库文件内容并同步）。
 - [ ] 已进入你所参加课程的 GitHub 仓库。  
 	
-本指南大纲：
+完成上述两步后，一般来说你只需要不到 5 分钟，就能把 GitHub 的内容已 GitBook 的形式发布，快来看下如何配置：
  
-- 为什么要用 GitBook？
-- GitBook 简单配置教程
-- 其它
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [为什么要用 GitBook？](#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E7%94%A8-gitbook%EF%BC%9F)
+- [GitBook 简单配置教程](#gitbook-%E7%AE%80%E5%8D%95%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)
+- [给 GitBook 添加评论功能](#%E7%BB%99-gitbook-%E6%B7%BB%E5%8A%A0%E8%AF%84%E8%AE%BA%E5%8A%9F%E8%83%BD)
+- [更多内容](#%E6%9B%B4%E5%A4%9A%E5%86%85%E5%AE%B9)
+- [CHANGELOG](#changelog)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
  
 ## 为什么要用 GitBook？  
@@ -77,16 +87,17 @@ GitBook Account Setting > GitHub > With access to private repositories ，然后
 Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法：  
 
 1. 首先在 [disqus.com](http://disqus.com/) 中注册一个账号，登入之后在[此页面](https://disqus.com/profile/signup/?next=/admin/create/)注册一个Disqus页面，记住 `.disqus.com` 之前空白处填写的用户名（shortName）。  
-2. 修改你 GitHub 仓库中的 book.json 文件。你只需要把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名。
+2. 修改你 GitHub 仓库中的 book.json 文件（如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件，命名为 book.json 即可）。然后把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名，保存到 book.json 文件里就可以啦。
 
 	```json
 	{
-    "plugins": ["disqus"],
-    "pluginsConfig": {
-        "disqus": {
-            "shortName": "your_short_name"
-        }
-    }
+	    "plugins": ["disqus"],
+	    "pluginsConfig": {
+	        "disqus": {
+	            "shortName": "your_short_name"
+	        }
+	    }
+	}
 	```  
 	
 	配置完成后，回到你的 GitBook，每个内容页下方就会出现 Disqus 评论区。  
@@ -96,7 +107,7 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 多说的好处是速度较快，但没有 Disqus 美观稳定。  
 
 1. 登陆[多说 - 社会化评论系统](http://duoshuo.com/)，点击首页的 “我要安装”，创建一个站点。  
-2. 修改仓库文件 book.json 
+2. 修改仓库文件 book.json （如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件）：
 
 	```json
 	{
@@ -120,8 +131,12 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 
 
 
-## CHANGLOG  
+## CHANGELOG  
 
+- 170212 闪闪修订文字错误
+- 170124 闪闪更新 DISQUS 配置说明
+- 170118 闪闪增补评论插件配置说明
+- 170113 闪闪增补目录
 - 170109 闪闪根据新版 GitBook 更改配置说明
 - 160815 闪闪修订措辞
 - 160803 李长宸创建

@@ -34,10 +34,11 @@
 
 
 1. **上传你的任务成果&笔记**：上传到你的 GitHub 仓库
-	- **Fork 本仓库**，生成一个名为 `[Your GitHub Username]/DeepLearning101` 的个人仓库（即 [SelfRepo](InfoMap4Issue)）
-	- 将任务成果和笔记提交到这个 Fork 后的个人仓库 `../DeepLearning101/ch*/project` and `../DeepLearning101/ch*/note` 目录下
+	- **Fork 本仓库**，生成一个名为 `[Your GitHub Username]/Course Name` 的个人仓库
+	- 将任务成果和笔记提交到这个 Fork 后的个人仓库相应路径下
+		- 具体路径见各课程任务提交说明
 		- 如何提交，可以参看 [HbAssignmentHandup · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
-2. **发布你的任务成果&笔记**：回复 ch* 任务提交 Issue ，提交你的任务成果&笔记地址链接，同时加上一些简要感想、艾特 @AIMinder/DeepLearning101stu 。类似： [[2w]学员任务 提交处 · Issue #49 · OpenMindClub/OMOOC2py](https://github.com/OpenMindClub/OMOOC2py/issues/49)
+2. **发布你的任务成果&笔记**：回复 ch* 任务提交 Issue ，提交你的任务成果&笔记地址链接，同时加上一些简要感想、艾特课程学员 team 。类似： [[2w]学员任务 提交处 · Issue #49 · OpenMindClub/OMOOC2py](https://github.com/OpenMindClub/OMOOC2py/issues/49)
 
 
 
@@ -61,18 +62,18 @@
 
 	![](http://p1.bqimg.com/567571/875d1026bf62f228.png)
 
-4. 如果他们有 GitBook/DISQUS ，可以订阅他们的 GitBook/DISQUS
-	- [Following other users | DISQUS](https://help.disqus.com/customer/portal/articles/708520-following-other-users)
+4. 如果他们有 GitBook/DISQUS ，可以订阅他们的 GitBook/DISQUS（ [Following other users | DISQUS](https://help.disqus.com/customer/portal/articles/708520-following-other-users)）
 
 
 
 ## 注意事项
 
-1. 请注意将你的任务成果和笔记上传到 **Fork 本仓库**后生成的个人仓库中，仓库地址一般为 `Your GitHub Username/DeepLearning101` 。只有这样， App 里的 GitHub 提交行数，才能有你的数据。
+1. 请注意将你的任务成果和笔记上传到 **Fork 本仓库**后生成的个人仓库中，仓库地址一般为 `Your GitHub Username/Course Name` 。只有这样， App 里的 GitHub 提交行数，才能有你的数据。
 2. 用 GitBook 发布教程非必须，你直接写在 GitHub 仓库也是 OK 的，先完成每章核心的课程任务才是关键;-)
 
 
 ## CHANGELOG 
 
-- 170306 云嫱迁移 Py 仓库创建
+- 170303 闪闪修订细节为通用版本
+- 170306 云嫱迁移自 Py 仓库创建
 

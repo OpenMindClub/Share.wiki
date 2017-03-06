@@ -1,7 +1,9 @@
 - **[开智在招职位](InfoJob)**`持续更新`
 - 开智学堂学员参与指南
 	- [安装使用开智学堂 App ](HbApp)
-	- [提交&互评作业/笔记](HbAssignmentHandup)
+	- 提交&互评作业/笔记
+		- [视频版](HbAssignmentHandup)
+		- [图文版](HbAssignmentHandUpAndReview)
 	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
 	- [配置 GitBook ](HbGitBookSetting)
 	- [发起学员互助活动](HbOMeeupOrganizer)
@@ -15,7 +17,6 @@
 		- [数据科学基础班](http://openmind.mikecrm.com/krZc0G)
 		- [数据科学进阶班](http://openmind.mikecrm.com/ytu8VA)
 		- [基于深度学习的自然语言处理](http://openmind.mikecrm.com/7H2vih)
-
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
 	+ [文章编辑检查清单](HbEditorChecklist)

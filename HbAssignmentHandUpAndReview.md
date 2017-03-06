@@ -1,6 +1,6 @@
-#  每章任务成果&笔记 提交及相互反馈 操作指南
+#  课程任务&笔记 提交及相互反馈 操作指南（图文版）
 
-课程任务成果&笔记提交，遵循一定的规则，才方便追踪和相互 review 。
+课程任务&笔记提交，遵循一定的规则，才方便大家追踪和相互 review 。
 
 目前规则暂定如下：
 
@@ -14,7 +14,7 @@
 		* 对具体笔记或教程
 			* 通过网页评论功能（比如 GitBook/DISQUS etc.）进行反馈
 			* 如果没有，则在学友个人仓库新建 Issue 提供反馈
-		* 对具体代码，要评注的话到 commit log 中对具体代码行进行增补，e.g: [Add files via upload · serenechen/Py103-1@a5defbb](https://github.com/serenechen/Py103-1/commit/a5defbbf7b313fb7cb08ad6c7ad6c6f01c64fd92)
+		* 对具体代码/文字，要评注的话到 commit log 中对具体代码行进行增补，e.g: [Add files via upload · serenechen/Py103-1@a5defbb](https://github.com/serenechen/Py103-1/commit/a5defbbf7b313fb7cb08ad6c7ad6c6f01c64fd92)
 
 具体操作动作，你可以通过下文详细了解：
 

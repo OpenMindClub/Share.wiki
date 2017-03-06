@@ -58,7 +58,7 @@
 除了在任务提交 Issue 中查看学友输出，你还可以通过以下方式了解学友输出动态：
 
 3. watching 你感兴趣的学友仓库，选择你舒适的方式接收他们的动态：[Managing notification delivery methods - User Documentation](https://help.github.com/articles/managing-notification-delivery-methods/)
-3. 从 [Dashboard-AIMinder](https://github.com/orgs/AIMinder/dashboard) 的信息流中查看，比如
+3. 从 Dashboard (地址一般为 https://github.com/orgs/Your org/dashboard) 的信息流中查看，比如
 
 	![](http://p1.bqimg.com/567571/875d1026bf62f228.png)
 

@@ -39,7 +39,7 @@
 
 + `Docs` ~ Google Docs 谷歌在线共享文档
 + `OBS` ~ Open Broadcaster Software 开源直播录像软件
-+ `CLI` ~ command-line interface 命令行界面
++ `CLI` ~ Command Line Interface 命令行界面
 + `GUI` ~ Graphical User Interface 图形用户界面
 + `wt` ~ worktile 
 + `OM`/`OMC` ~ `OpenMind`/`OpenMindClub`  开智学堂
@@ -51,6 +51,7 @@
 + `Gen` ~ 梗 ，那种有 meme 性能的短剧情
 + `Del` ~ Delete 删除
 + `upd` ~ update 更新
++ `ch` ~ chapter 章
 + `w` ~ week 周
 + `d` ~ day 天
 + `4` ~ for
@@ -71,9 +72,9 @@
 - 时间的表述最短为 `.5h` ~ 半小时
 - 以固定的项目起点为中心点，以课程举例，假设 151010 开课
     + 开课前,为负数
-        * `-4wd3` 为 10.10前四周第三天,即 150916
+        * `-4wd3` 为 151010 前四周第三天,即 150916
     + 开课后,为正数
-        * `0wd3` 为 10.10当周第三天,即 151014
+        * `0wd3` 为 151010 当周第三天,即 151014
 
 
 

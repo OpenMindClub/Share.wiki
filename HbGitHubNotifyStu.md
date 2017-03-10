@@ -1,3 +1,5 @@
+
+
 # GitHub 邮件提醒配置指南 | 开智学堂
 
 
@@ -14,7 +16,23 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 >GitHub 作为全球最大的程序员协作平台，必然有优雅高效的消息提醒机制。但你收件箱不断收到 GitHub Writer002 仓库的消息，白花花一片心烦意乱。为什么你收到的消息提醒方式如此不优雅？
 
-其实只要连问自己 3 个为什么，一般都能找到解决思路。
+其实只要连问自己 3 个为什么，一般都能找到解决思路：
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+  - [分析](#%E5%88%86%E6%9E%90)
+  - [推荐方案](#%E6%8E%A8%E8%8D%90%E6%96%B9%E6%A1%88)
+    - [效果：](#%E6%95%88%E6%9E%9C%EF%BC%9A)
+    - [所需条件](#%E6%89%80%E9%9C%80%E6%9D%A1%E4%BB%B6)
+    - [配置步骤](#%E9%85%8D%E7%BD%AE%E6%AD%A5%E9%AA%A4)
+      - [一、watching 仓库，但 email 只接收 participating 的通知](#%E4%B8%80%E3%80%81watching-%E4%BB%93%E5%BA%93%EF%BC%8C%E4%BD%86-email-%E5%8F%AA%E6%8E%A5%E6%94%B6-participating-%E7%9A%84%E9%80%9A%E7%9F%A5)
+      - [二、 配置收信规则过滤邮件](#%E4%BA%8C%E3%80%81-%E9%85%8D%E7%BD%AE%E6%94%B6%E4%BF%A1%E8%A7%84%E5%88%99%E8%BF%87%E6%BB%A4%E9%82%AE%E4%BB%B6)
+      - [三、将收件方式设为会话模式](#%E4%B8%89%E3%80%81%E5%B0%86%E6%94%B6%E4%BB%B6%E6%96%B9%E5%BC%8F%E8%AE%BE%E4%B8%BA%E4%BC%9A%E8%AF%9D%E6%A8%A1%E5%BC%8F)
+  - [注意](#%E6%B3%A8%E6%84%8F)
+  - [CHANGELOG](#changelog)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## 分析
 
@@ -74,7 +92,9 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 2. 进入 settting ->[notification center](https://github.com/settings/notifications)，勾选 Participating 和 Watching 选项如图示：
 ![](http://openmindclub.qiniudn.com/share/GitHubNotification2.png)
 
-好，这下只收到和自己紧密相关的 email 通知，但能在 GitHub notification 看到所有自己 `watching` 仓库的动态了。
+好，这下只收到和自己紧密相关的 email 通知，但能在 https://github.com/notifications 看到所有自己 `watching` 仓库的动态了。
+
+PS. 如果是你自己个人的仓库，这样设置之后，即使没有 watching 也会接收到邮件提醒的~
 
 #### 二、 配置收信规则过滤邮件
 
@@ -120,6 +140,8 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 ## CHANGELOG 
 
+- 170118 闪闪增补 watching 提示
+- 170113 闪闪增补目录
 - 160310 闪闪创建
 
 

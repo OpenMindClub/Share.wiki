@@ -1,6 +1,21 @@
+
+
 # 开智协作基础技能清单
 
-开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。
+开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。特整理一些协作基础技能及常用服务供你参考：
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+
+  - [协作基础技能](#%E5%8D%8F%E4%BD%9C%E5%9F%BA%E7%A1%80%E6%8A%80%E8%83%BD)
+  - [常用服务](#%E5%B8%B8%E7%94%A8%E6%9C%8D%E5%8A%A1)
+    - [必备服务](#%E5%BF%85%E5%A4%87%E6%9C%8D%E5%8A%A1)
+    - [常用小工具](#%E5%B8%B8%E7%94%A8%E5%B0%8F%E5%B7%A5%E5%85%B7)
+    - [高阶效率工具](#%E9%AB%98%E9%98%B6%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## 协作基础技能
 
@@ -24,7 +39,7 @@
 - [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.qiniudn.com/share/TipsGoogleSearch.jpg)
 - 用 [WOOP Goal-setting](https://characterlab.org/goal-setting#) 增强自己的行动力
 - [GitBook](http://help.gitbook.com/) 基础使用（非必须掌握）
-	- GitHub 内容发布为 GitBook 形式
+	- GitHub 仓库内容发布为 GitBook 形式
 	- 给 GitBook 添加评论插件
 	- 将 GitBook 内容导出为 PDF 文档
 
@@ -39,28 +54,28 @@
 
 ### 必备服务
 
-- MarkDown 本地编辑器：[Atom](https://atom.io/) / [TextMate](http://macromates.com/) / [MWeb](http://zh.mweb.im/) 
+- MarkDown 本地编辑器：[Atom](https://atom.io/) / [TextMate](http://macromates.com/) / [MWeb](http://zh.mweb.im/)
 - 快速复制网页标题及链接：
 	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
 	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
 - 渲染网页输入框的内容为 MarkDown 样式：[Markdown Here](http://markdown-here.com/)
-- 图床：[七牛云](https://www.qiniu.com/)
+- 图床：[七牛云](https://www.qiniu.com/) / [图床神器 iPic | Toolinbox](https://toolinbox.net/iPic/)
 - 全网页截图：[Awesome screenshot](https://www.awesomescreenshot.com/)
 - Text Expansion App for Mac：[aText - Typing accelerator - Text macro utility for Mac.](https://www.trankynam.com/atext/)
 - 管理窗口：
-  - [Magnet – Window manager for Mac](http://magnet.crowdcafe.com/)
+  - [Spectacle](https://www.spectacleapp.com/)
   - [Moom - help you spend less time moving and zooming windows](https://manytricks.com/moom/)
 - 邮箱客户端：[YoMail 邮箱客户端_收发最快速的邮箱客户端](http://www.yomail.com/)
 - 语音转写：[讯飞听见 – 高效,准确的语音转写服务平台](http://www.iflyrec.com/)
 - 减缓眼疲劳：[f.lux: software to make your life better](https://justgetflux.com/)
-- 免费高清图片网站
+- 免费高清图片网站，使用图片注意不要侵犯别人的知识产权
   - [Free stock photos · Pexels](https://www.pexels.com/)
   - [Free Stock Photos · Search 40+ sites with LibreStock](http://librestock.com/)
   - [免费图片 - Pixabay](https://pixabay.com/)
   - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
   - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
-  - 使用图片尽量不侵犯别人的知识产权[10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
-
+  - [10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
+- 在桌面录制 gif ：[Cockos Incorporated | LICEcap](http://www.cockos.com/licecap/)
 
 
 ### 常用小工具
@@ -87,9 +102,10 @@
 - [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)
 - [IFTTT - Learn how IFTTT works](https://ifttt.com/)
 
-## CHANGELOG 
+## CHANGELOG
 
+- 170126 闪闪增补目录
+- 170112 闪闪替换、增补一些软件
 - 161124 珊珊增补图片
 - 161120 闪闪增补常用服务版块
 - 161023 闪闪创建
-

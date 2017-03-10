@@ -1,15 +1,27 @@
+
 # 配置 GitBook 简易指南  
 
-本指南适用于开智学堂的课程学员，用 GitBook 输出课程相关笔记和作业。配置 GitBook 之前，你需要：   
+本指南适用于开智学堂的课程学员，用 GitBook 发布写在 GitHub 仓库里的笔记和作业。
+
+用 GitBook 发布之前，你需要：   
  
 - [ ] 已注册 GitHub 账号，熟悉 GitHub 的基本操作（比如修订 GitHub 仓库文件内容并同步）。
 - [ ] 已进入你所参加课程的 GitHub 仓库。  
 	
-本指南大纲：
+完成上述两步后，一般来说你只需要不到 5 分钟，就能把 GitHub 的内容已 GitBook 的形式发布，快来看下如何配置：
  
-- 为什么要用 GitBook？
-- GitBook 简单配置教程
-- 其它
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [为什么要用 GitBook？](#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E7%94%A8-gitbook%EF%BC%9F)
+- [GitBook 简单配置教程](#gitbook-%E7%AE%80%E5%8D%95%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)
+- [给 GitBook 添加评论功能](#%E7%BB%99-gitbook-%E6%B7%BB%E5%8A%A0%E8%AF%84%E8%AE%BA%E5%8A%9F%E8%83%BD)
+- [更多内容](#%E6%9B%B4%E5%A4%9A%E5%86%85%E5%AE%B9)
+- [CHANGELOG](#changelog)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
  
 ## 为什么要用 GitBook？  
@@ -20,7 +32,7 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 
 ## GitBook 简单配置教程  
 
-以开智学堂「认知写作学」课程为例，为大家演示如何配置自己的 GitBook。  
+以开智学堂「认知写作学」课程为例，为大家演示如何把 GitHub 仓库的内容以 GitBook 的方式发布。 网络好的话，5 分钟不到你就能配置好。 
 
 ### 第一步：Fork 课程仓库
 
@@ -36,26 +48,28 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 ![](http://i4.piimg.com/567571/37767ecb7b4b689c.png)    
 
 ### 第三步：创建 GitBook 
-1. 添加你的第一本书，点击`Create or import your first book`。    
 
-2. 选择第 `GitHub`，并点击`Link to your GitHub`  
+点击 `+New` 新建一本书，在类型里选择 GitHub ，然后选择你要关联的仓库（一般为 Fork 之后生成的个人仓库），然后点击 `create book`。
 
-	![](http://i4.piimg.com/567571/1b80b32ae18e32a6.png)  
+![](http://openmindclub.qiniudn.com/share/HbGitBookSettingViaGitHub.png)
+  
 
-3. 点击后可能会跳转到上一步添加书籍的页面，重新点击 `Create or import your first book`，选择 `GitHub`。注意，因为课程仓库为 `Private` 属性, 所以 Fork 后的个人仓库也是 `Private`，因此需要点击 `Grant permissions to private repositories` 获取权限。  
-	![](http://i4.piimg.com/567571/5fb007e113e530f4.png)    
+就这样配置成功啦！	现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。
 
-4. 获取权限之后，在列表中就可以找到之前 Fork 的课程仓库了。      
+你还可以点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。   
 
-	![](http://i4.piimg.com/567571/743db2c8b8d8416d.png)  
+### 如何把私有库用 GitBook 发布？
 
-5. 选好仓库之后，可以自行修改 Title。最后点击下方`Create Book`。  
-	![](http://i4.piimg.com/567571/4b9984907b0a3f7f.png)
+课程仓库一般为 私有库，你 Fork 后生成的个人仓库也是私有库。
 
-6. 就这样配置成功啦！你可以点击 `Edit` 来自由编辑内容，点击 `Read` 可以看到图书网页版，点击 `PDF/ePub/Mobi` 则可以下载相应格式到本地。   
-	![](http://i4.piimg.com/567571/43b765958b1fff01.png)
-	
-现在，你可以在 GitHub 网页/客户端更新你的个人仓库， GitBook 会同时更新。若你在 GitBook 网页端更新你的笔记或作业, GitHub 仓库也会同时更新。
+如果想把私有库用 GitBook 发布，需要你授权， GitBook 才可以查找你希望关联的私有库。
+
+处理方式如下：
+
+GitBook Account Setting > GitHub > With access to private repositories ，然后按着提示授权就好：
+
+![](http://openmindclub.qiniudn.com/share/HbGitBookSettingPrivateRepo.png)
+
 
 ### 如何添加新内容？    
 
@@ -73,16 +87,17 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法：  
 
 1. 首先在 [disqus.com](http://disqus.com/) 中注册一个账号，登入之后在[此页面](https://disqus.com/profile/signup/?next=/admin/create/)注册一个Disqus页面，记住 `.disqus.com` 之前空白处填写的用户名（shortName）。  
-2. 修改你 GitHub 仓库中的 book.json 文件。你只需要把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名。
+2. 修改你 GitHub 仓库中的 book.json 文件（如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件，命名为 book.json 即可）。然后把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名，保存到 book.json 文件里就可以啦。
 
 	```json
 	{
-    "plugins": ["disqus"],
-    "pluginsConfig": {
-        "disqus": {
-            "shortName": "your_short_name"
-        }
-    }
+	    "plugins": ["disqus"],
+	    "pluginsConfig": {
+	        "disqus": {
+	            "shortName": "your_short_name"
+	        }
+	    }
+	}
 	```  
 	
 	配置完成后，回到你的 GitBook，每个内容页下方就会出现 Disqus 评论区。  
@@ -92,7 +107,7 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 多说的好处是速度较快，但没有 Disqus 美观稳定。  
 
 1. 登陆[多说 - 社会化评论系统](http://duoshuo.com/)，点击首页的 “我要安装”，创建一个站点。  
-2. 修改仓库文件 book.json 
+2. 修改仓库文件 book.json （如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件）：
 
 	```json
 	{
@@ -116,8 +131,13 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 
 
 
-## CHANGLOG  
+## CHANGELOG  
 
+- 170212 闪闪修订文字错误
+- 170124 闪闪更新 DISQUS 配置说明
+- 170118 闪闪增补评论插件配置说明
+- 170113 闪闪增补目录
+- 170109 闪闪根据新版 GitBook 更改配置说明
 - 160815 闪闪修订措辞
 - 160803 李长宸创建
 

@@ -4,7 +4,9 @@
 	- [提交&互评作业/笔记](HbAssignmentHandup)
 	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
 	- [配置 GitBook ](HbGitBookSetting)
+- 线下活动指引
 	- [发起学员互助活动](HbOMeeupOrganizer)
+	- [活动摄影操作指南](HbPhotoChecklist)
 	- [各地活动空间清单](IdxOfflineSpace)`欢迎一起增补`
 - 开智学堂课程资料
 	- [认知写作学预习建议](SuggestionWriterCoursePreview)

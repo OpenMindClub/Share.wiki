@@ -6,7 +6,7 @@
 
 ### 安装 App 
 
-- iOS 用户在 [App Store](https://itunes.apple.com/us/app/%E5%BC%80%E6%99%BA%E5%AD%A6%E5%A0%82/id1090387756?mt=8) 中搜索 `开智学堂` 即可下载安装
+- iOS 用户在 [App Store](http://t.cn/RiBJmfa) 中搜索 `开智学堂` 即可下载安装
 - Android 用户请在 [腾讯应用宝](http://t.cn/RIUOWYq) 搜索 `开智学堂` 即可下载安装
 
 ### 登录 App

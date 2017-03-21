@@ -16,14 +16,13 @@
 - 平台：GitHub  
 - 协作地址：[学员仓库 wiki](https://github.com/AIWriter/Writer004/wiki)
 - 协作流程
-  - 周日 18:00 @雪莹 在学员仓库新建 wiki 页面并发布速记稿件以及相关资源，线上线下答疑稿件命名为 chXOnlineQA，chXOfflineQA作业点评文件命名为 chXAssignmentReview 
+  - 周日 18:00 @雪莹 在学员仓库新建 wiki 页面并发布速记稿件以及相关资源，线上线下答疑稿件命名为 chXOnlineQA，chXOfflineQA作业点评文件命名为 chXReview 
   - 周二 20:00 前志愿者在相应的 wiki 页面针对各自负责部分独立整理并于 20:00 提交至群内，由答疑小助手协助整合组块并跟进修改
-  - 周三 12:00 前答疑小助手将涉及已有组块的内容更新到相应文档当中并交付最终稿件至 @余姗
-	    -  [学习建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
+  - 周三 12:00 前答疑小助手将涉及已有组块的内容更新到相应文档当中并交付最终稿件至 @雪莹
+	    - [学习建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
 	    - [写作建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
 	    - 根据内容完整度划分出独立的小组块，如 [写作清单编制建议](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)   
-   - 周三 18:00 @余姗 将审定过后的内容发布至学员仓库以及微信群内 
-   
+   - 周三 18:00 @雪莹 将审定过后的内容发布至学员仓库以及微信群内 
 - 协作规约
   - 文档命名：最终交付文档命名为 chXQA，各自建立的页面命名为 chXQAPart1/2/3
   - 修订记录修订记录增补在单个 wiki page 底部，中 CHANGLOG 部分，便于了解彼此改动点
@@ -42,12 +41,12 @@
 	  - 口头用语删去
 	  - 无信息含量句子删去
 	  - 同义句式合并精简
-  - 用[写匠](http://aiwriter.cn/)优化文章
+  - 用[写匠](http://aiwriter.cn/)优化表达
 - 内容修订：
 	- 检查错别字错别字进行修订
 	- 部分内容（书籍、论文等）增加出处，如 [1w 线上答疑修订前后版本对比](https://github.com/OpenMindClub/Writer003/wiki/1wOnlineQA/_compare/1506d6704a397d0246ce988d486b6b37ede99351...d258ac67cd6d00727e706bf88ca4bfc47f42bf70)
-- 建议格式：
- 主题为上，不拘泥于答题顺序及解答。 最终目的是为了进行知识沉淀
+	- 阳志平老师已经自己整理，发布群组卡片的内容可以不必再整理，标记出来即可。
+- 建议格式：主题为上，不拘泥于答题顺序及解答。最终目的是为了进行知识沉淀。可以思考，如果这个答疑内容以课程卡片的形式存在，
  
 	```
 	# chX QA（此处为标题）
@@ -67,8 +66,9 @@
 	
 	### 主题 3
 	
-	                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Q：
+	Q：
 	A：
+	                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
 	
 	```
 

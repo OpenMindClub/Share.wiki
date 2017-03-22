@@ -1,8 +1,6 @@
 # 活动摄影操作指南
 
-
-~链接：https://github.com/OpenMindClub/blog.openmindclub.com/wiki/HbPhotoChecklist
-
+如何给线下活动留下好的记忆，有很多要点可循。此为相关
 
 ## 使用说明
 

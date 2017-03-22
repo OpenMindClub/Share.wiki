@@ -40,11 +40,11 @@
 - **收藏**：如果你想标记某张卡片，可以点击卡片右上角 `心形` 图标收藏。要集中查看你标记的卡片，可以进入「个人中心」 `我的收藏` 。
 - **评价内容难度**：对每张卡片的使用评价，你可以点击卡片背面的评分反馈。课程组会根据收集到的评分调整卡片内容。
 
-![](http://i1.buimg.com/573081/89c199e80720c40f.jpg?imageView2/0/h/200)
+![](http://i1.buimg.com/573081/89c199e80720c40f.jpg?imageView2/0/h/300)
 
 除了刷卡片，你可以在「视频区」缓存已解锁视频、在「排行榜」查看学员排行、卡片收藏榜、作业排行榜。
 
-![ranking](http://i4.buimg.com/573081/0b3b9c557eb156e0.jpg?imageView2/0/h/200)
+![ranking](http://i4.buimg.com/573081/0b3b9c557eb156e0.jpg?imageView2/0/h/300)
 
 ## 参与部落直播
 
@@ -54,7 +54,7 @@
 
 每次直播之后，你将在第一时间「开智世界」及所属部落卡包看到回放视频卡片。
 
-![](http://oax0nr6r7.bkt.clouddn.com/video2voice.jpg?imageView2/0/h/200)
+![](http://oax0nr6r7.bkt.clouddn.com/video2voice.jpg?imageView2/0/h/300)
 
 ## 创建笔记卡片
 
@@ -62,7 +62,7 @@
 
 登录 App 后，进入部落中的任一群组，点击底部功能框的加号按钮，选择「创建笔记」进入卡片创建页面。
 
-![](http://cardstatic.openmindclub.com/creatcard.jpg?imageView2/0/h/200)
+![](http://cardstatic.openmindclub.com/creatcard.jpg?imageView2/0/h/300)
 
 ### 2. 添加图片
 
@@ -70,19 +70,19 @@
 
 从相片图库中选择一张和卡片主题相关的图片，对所选图片进行简单裁剪，留下和卡片主题相关的部分。（图片为非必填项，系统可以随机添加默认图片）
 
-![](http://cardstatic.openmindclub.com/addpicture.jpg?imageView2/0/h/200)
+![](http://cardstatic.openmindclub.com/addpicture.jpg?imageView2/0/h/300)
 
 ### 3. 输入标题及正文
 
 写一个简单明了的标题，然后在正文区域撰写笔记。卡片创建支持 markdown 语法，请尽情享用。笔记在发送后以缩略卡的形式显示在群聊页面。
 
-![](http://cardstatic.openmindclub.com/editcard01.jpg?imageView2/0/h/200)
+![](http://cardstatic.openmindclub.com/editcard01.jpg?imageView2/0/h/300)
 
 ### 4. 查看卡片
 
 你创建的卡片将会在两个地方被同学们看到。一个是群聊界面，以缩略卡的样式显示，点开即可看到卡片详情内容；另一个地方是和群组对应卡包，请前往 App 「卡包」区域查找。
 
-![](http://cardstatic.openmindclub.com/viewcard02.jpg?imageView2/0/h/200)
+![](http://cardstatic.openmindclub.com/viewcard02.jpg?imageView2/0/h/300)
 
 ## 你可能会遇到的问题
 
@@ -99,7 +99,7 @@
 
 2. 如果版本为最新版，可以在 「我 - 设置」中，开启「使用备用播放器」功能。详情参考下图：
 
-	![](http://cardstatic.openmindclub.com/videoplayer.jpg?imageView2/0/h/200)
+	![](http://cardstatic.openmindclub.com/videoplayer.jpg?imageView2/0/h//300200)
 
 3. 试用移动流量测试打开视频能否播放，如果能，有可能是 WiFi 的问题，可以尝试重新连接 WiFi 。
 

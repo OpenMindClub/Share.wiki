@@ -44,11 +44,9 @@
 
 ### 运营总监
 
-
 ####【职位描述】
 
 统筹开智内容及社群运营，配套开智课程、[心智学徒计划](http://mp.weixin.qq.com/s?timestamp=1476255926&src=3&ver=1&signature=lEjU4Cmm1rtG3bvC8bRfI2vo-qys0rVi68tRZxHPhsEoKs1ZChUxzHNxOhPTItSSPj*UxpUuMyruvI*ytmqYHGWWDr2Mb1on8LTYU4eWhnQoeHF9Hatv-mx2We3D5485NG6wWoKFgbjdi21yODuaJrTeiXvVLYuOnoHjWJtnMpg=) 建立由浅到深的认知技能培养体系。持续吸引终身学习者，带着大伙儿玩起来。
-
 
 
 ####【职位需求】

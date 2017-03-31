@@ -6,8 +6,8 @@
 
 ### 安装 App 
 
-- iOS 用户在 App Store 中搜索「开智学堂」即可下载安装
-- Android 用户请在 腾讯应用宝 搜索「开智学堂」即可下载安装
+- iOS 用户在 [App Store](http://t.cn/RiBJmfa) 中搜索 `开智学堂` 即可下载安装
+- Android 用户请在 [腾讯应用宝](http://t.cn/RIUOWYq) 搜索 `开智学堂` 即可下载安装
 
 ### 登录 App
 
@@ -40,12 +40,11 @@
 - **收藏**：如果你想标记某张卡片，可以点击卡片右上角 `心形` 图标收藏。要集中查看你标记的卡片，可以进入「个人中心」 `我的收藏` 。
 - **评价内容难度**：对每张卡片的使用评价，你可以点击卡片背面的评分反馈。课程组会根据收集到的评分调整卡片内容。
 
-![](http://i1.buimg.com/573081/89c199e80720c40f.jpg)
+![](http://i1.buimg.com/573081/89c199e80720c40f.jpg?imageView2/0/h/300)
 
 除了刷卡片，你可以在「视频区」缓存已解锁视频、在「排行榜」查看学员排行、卡片收藏榜、作业排行榜。
 
-![ranking](http://i4.buimg.com/573081/0b3b9c557eb156e0.jpg)
-
+![ranking](http://i4.buimg.com/573081/0b3b9c557eb156e0.jpg?imageView2/0/h/300)
 
 ## 参与部落直播
 
@@ -55,7 +54,7 @@
 
 每次直播之后，你将在第一时间「开智世界」及所属部落卡包看到回放视频卡片。
 
-![](http://oax0nr6r7.bkt.clouddn.com/video2voice.jpg)
+![](http://oax0nr6r7.bkt.clouddn.com/video2voice.jpg?imageView2/0/h/300)
 
 ## 创建笔记卡片
 
@@ -63,31 +62,27 @@
 
 登录 App 后，进入部落中的任一群组，点击底部功能框的加号按钮，选择「创建笔记」进入卡片创建页面。
 
-![](http://cardstatic.openmindclub.com/creatcard.jpg)
+![](http://cardstatic.openmindclub.com/creatcard.jpg?imageView2/0/h/300)
 
 ### 2. 添加图片
 
 创建卡片分为三个步骤：**添加图片，输入标题，撰写正文**，请依次添加相应内容。
 
-<<<<<<< HEAD
-在「设置」页面，你可以把视频观看模式设为 `仅WiFi观看` ，以免耗用你的移动数据流量。你也可以调整 `缓存清晰度` `清除所有缓存` ，并对开智学堂APP提供反馈建议。
-=======
-从相片图库中选择一张和卡片主题相关的图片，对所选图片进行简单裁剪，留下和卡片主题相关的部分。（图片为非必填项，系统会随机添加默认图片）
+从相片图库中选择一张和卡片主题相关的图片，对所选图片进行简单裁剪，留下和卡片主题相关的部分。（图片为非必填项，系统可以随机添加默认图片）
 
-![](http://cardstatic.openmindclub.com/addpicture.jpg)
->>>>>>> origin/master
+![](http://cardstatic.openmindclub.com/addpicture.jpg?imageView2/0/h/300)
 
 ### 3. 输入标题及正文
 
 写一个简单明了的标题，然后在正文区域撰写笔记。卡片创建支持 markdown 语法，请尽情享用。笔记在发送后以缩略卡的形式显示在群聊页面。
 
-![](http://cardstatic.openmindclub.com/editcard01.jpg)
+![](http://cardstatic.openmindclub.com/editcard01.jpg?imageView2/0/h/300)
 
 ### 4. 查看卡片
 
 你创建的卡片将会在两个地方被同学们看到。一个是群聊界面，以缩略卡的样式显示，点开即可看到卡片详情内容；另一个地方是和群组对应卡包，请前往 App 「卡包」区域查找。
 
-![](http://cardstatic.openmindclub.com/viewcard02.jpg)
+![](http://cardstatic.openmindclub.com/viewcard02.jpg?imageView2/0/h/300)
 
 ## 你可能会遇到的问题
 
@@ -97,23 +92,50 @@
 
 ### 视频无法查看
 
-建议尝试以下几个操作：
+
+如果你的 IP 地址在国内，建议尝试以下几个操作：
 
 1. 请先检查 App 是否为最新版，视频无法查看有可能是使用旧版本的原因，App 已在 AppStore 发布最新版，搜索「开智学堂」即可下载更新。
 
-2. 试用移动流量测试打开视频能否播放，如果能，有可能是 WiFi 的问题，可以尝试重新连接 WiFi 。
+2. 如果版本为最新版，可以在 「我 - 设置」中，开启「使用备用播放器」功能。详情参考下图：
 
-3. 上述方法行不通，退出重新登录 App。假如视频还是打不开，删掉 App 后重新下载安装。
+	![](http://cardstatic.openmindclub.com/videoplayer.jpg?imageView2/0/h//300200)
 
-4. 以上方法都行不通，请等待 App 新版发布，此前可以登录 www.openmindclub.com 观看视频。
+3. 试用移动流量测试打开视频能否播放，如果能，有可能是 WiFi 的问题，可以尝试重新连接 WiFi 。
 
-### 视频没有声音
+4. 如果第一个方法行不通，退出重新登录 App。假如视频还是打不开，删掉 App 后重新下载安装。
 
-如果 iOS 版中视频外放没有声音，请先确认「iPhone 外壳左上角实体静音按键」是否关闭了静音功能。
+6. 以上方法都行不通，请等待 App 新版发布，此前可以登录 www.OpenMindClub.com 观看视频。
+
+
+如果你的 IP 地址在国外，由于视频服务器在国内，暂未优化国外登录，请使用国内 IP 地址访问 App ，方式如下：
+
+1. 请检查是否使用VPN并处于全局模式下，关闭全局状态即可流畅观看视频。
+2. 如果你是在国外，请尝试以下方法查看视频：
+	- 在 chrome 网上应用商店中下载插件[Unblock Youku ](https://chrome.google.com/webstore/detail/unblock-youku/pdnfnkhpgegpcingjbfihlkjeighnddk/related)，即可打开网页版（www.OpenMindClub.com）视频
+	- 如果你使用手机查看视频，请一次进入「设置=》WiFi=》HTTP代理=》 自动=》输入Pac地址」，iPhone及安卓手机具体可参考[如何在手机上使用Unblock Youku](https://www.seavia.com/share/unblock-youku-for-iphone-and-ipad.html)。
+		- Pac地址备选
+			- http://pac.uku.im/pac.pac
+			- http://yo.uku.im/proxy.pac
+			- http://pac.unblockcn.com
+	- 网页版无法打开，一方面可检查VPN状态，另外可尝试清除缓存再次登录。
+	- 以上方法未见效，建议删除应用重新安装，安卓手机清除系统垃圾后重新安装。
+
+
+
+### iPhone 看视频没有声音
+
+请检查 iPhone 左上角的静音键是否处于关闭状态，如果是，请关闭静音模式，测试能否听到视频的声音
 
 ### 登录时一直停留在欢迎页面或弹出「未知错误」提醒
 
- iOS 无法登陆有可能是关闭了「使用无线局域网与蜂窝移动的应用」权限，请从 设置>蜂窝移动网络>使用无线局域网与蜂窝移动的应用>找到「开智学堂」>勾选「无线局域网与蜂窝移动数据」。
+无法登陆有可能是关闭了「使用无线局域网与蜂窝移动的应用」权限，请按照下图流程设置手机网络：
+
+![](http://odiukkcti.bkt.clouddn.com/App-open-WiFi.jpg)
+
+### 海外用户没有11位手机号
+
+请提交 [开智学堂 App 反馈表单](http://openmindclub.mikecrm.com/JFNd28)申请开通虚拟手机号账户，运营人员将在一个工作日内发送你的专属账号。
 
 ### 其它问题
 
@@ -122,10 +144,13 @@
 
 ## CHANGELOG 
 
+- 170322 闪闪更新视频无法查看解决方案
+- 170314 轩铭增补新问题及细节
 - 161213 闪闪更新安卓下载地址
 - 161209 闪闪修正细节
 - 161207 轩铭更新直播、卡片创建、自检问题等
 - 160827 闪闪调整组块和措辞并发布在 share 仓库
 - 160826 轩铭更新
 - 160720 轩铭创建
+
 

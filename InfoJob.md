@@ -151,8 +151,9 @@
 ### 社群运营实习生
 
 ####【职位描述】
-工作内容就是辅助运营开智部落，策划执行开智部落各类活动，推动部落成员探索更多玩法。
-[开智部落](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504446102&idx=1&sn=8f1275d1e6e8d4439352e4b2275ea63c&chksm=0bcf7a8e3cb8f398453bcb43296ae2b136fbbd0c297a19a0246640df2376cb474fa666d5698a&scene=0#rd)
+
+工作内容就是辅助运营[开智部落](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504446102&idx=1&sn=8f1275d1e6e8d4439352e4b2275ea63c&chksm=0bcf7a8e3cb8f398453bcb43296ae2b136fbbd0c297a19a0246640df2376cb474fa666d5698a&scene=0#rd)
+，策划执行开智部落各类活动，推动部落成员探索更多玩法。
 
 ####【职位需求】
 

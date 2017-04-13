@@ -2,7 +2,8 @@
 
 以下是往期学员优秀实践。
 
-## 优秀个人教程
+## om103py
+### 优秀个人教程
 
 - [小赖的 Python 学习笔记](https://www.gitbook.com/read/book/wp-lai/learn-python) by wp-lai
 - [开智 Python 二期学习笔记](https://www.gitbook.com/read/book/liangpeili/omooc2py) by liangpeili
@@ -15,7 +16,7 @@
 - [OMOOC2py · GitBook](https://www.gitbook.com/book/faketooth/omooc2py/details) by faketooth
 
 
-## 优秀结业作品
+### 优秀结业作品
 
 - 小小书童
 	- 能够将群内分享的书，在公众号随手查询，并标记为想读；从 TED 等网站抓取大牛的名字等数据，结合豆瓣展示其作品。
@@ -29,6 +30,12 @@
   - ［Octocat／章鱼猫］是Github吉祥物，而［OctoPuppy／章鱼狗］通过其灵敏的嗅觉，追踪开智班成员的章鱼猫 commits，汇总于章鱼狗平台。
   - [路演视频](http://v.youku.com/v_show/id_XMTQyNjQ3NTA4MA==.html) 
   - [@GitHub 仓库](https://github.com/OctoPuppy/Octodog) 
+
+## om102py
+[IndexStudents · OpenMindClub/2.OMOOC.py Wiki](https://github.com/OpenMindClub/2.OMOOC.py/wiki/IndexStudents)
+
+## om101py
+[Home · OpenMindClub/OMOOC.py Wiki](https://github.com/OpenMindClub/OMOOC.py/wiki)
 
 
 

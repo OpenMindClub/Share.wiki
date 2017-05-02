@@ -20,18 +20,19 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [运营组](#%E8%BF%90%E8%90%A5%E7%BB%84)
+- [实习招聘](#%E5%AE%9E%E4%B9%A0%E6%8B%9B%E8%81%98)
+  - [内容实习生（ 2 名 ）](#%E5%86%85%E5%AE%B9%E5%AE%9E%E4%B9%A0%E7%94%9F-2-%E5%90%8D-)
+  - [社群运营实习生（ 2 名 ）](#%E7%A4%BE%E7%BE%A4%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F-2-%E5%90%8D-)
+  - [课程运营实习生（ 2 名 ）](#%E8%AF%BE%E7%A8%8B%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F-2-%E5%90%8D-)
+- [全职招聘](#%E5%85%A8%E8%81%8C%E6%8B%9B%E8%81%98)
   - [运营总监](#%E8%BF%90%E8%90%A5%E6%80%BB%E7%9B%91)
-  - [课程经理/主管（偏技术类课程方向，中高级职位）](#%E8%AF%BE%E7%A8%8B%E7%BB%8F%E7%90%86%E4%B8%BB%E7%AE%A1%EF%BC%88%E5%81%8F%E6%8A%80%E6%9C%AF%E7%B1%BB%E8%AF%BE%E7%A8%8B%E6%96%B9%E5%90%91%EF%BC%8C%E4%B8%AD%E9%AB%98%E7%BA%A7%E8%81%8C%E4%BD%8D%EF%BC%89)
-  - [课程经理（偏心智类课程方向）](#%E8%AF%BE%E7%A8%8B%E7%BB%8F%E7%90%86%EF%BC%88%E5%81%8F%E5%BF%83%E6%99%BA%E7%B1%BB%E8%AF%BE%E7%A8%8B%E6%96%B9%E5%90%91%EF%BC%89)
+  - [课程经理/主管（偏技术类课程方向，中高级职位）](#%E8%AF%BE%E7%A8%8B%E7%BB%8F%E7%90%86%E4%B8%BB%E7%AE%A1%E5%81%8F%E6%8A%80%E6%9C%AF%E7%B1%BB%E8%AF%BE%E7%A8%8B%E6%96%B9%E5%90%91%E4%B8%AD%E9%AB%98%E7%BA%A7%E8%81%8C%E4%BD%8D)
+  - [课程经理（偏心智类课程方向）](#%E8%AF%BE%E7%A8%8B%E7%BB%8F%E7%90%86%E5%81%8F%E5%BF%83%E6%99%BA%E7%B1%BB%E8%AF%BE%E7%A8%8B%E6%96%B9%E5%90%91)
   - [内容运营经理](#%E5%86%85%E5%AE%B9%E8%BF%90%E8%90%A5%E7%BB%8F%E7%90%86)
-  - [课程运营实习生](#%E8%AF%BE%E7%A8%8B%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F)
-  - [内容实习生](#%E5%86%85%E5%AE%B9%E5%AE%9E%E4%B9%A0%E7%94%9F)
-  - [社群运营实习生](#%E7%A4%BE%E7%BE%A4%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F)
-- [产品开发组](#%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91%E7%BB%84)
+  - [产品开发组](#%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91%E7%BB%84)
 - [入职福利](#%E5%85%A5%E8%81%8C%E7%A6%8F%E5%88%A9)
 - [关于开智学堂](#%E5%85%B3%E4%BA%8E%E5%BC%80%E6%99%BA%E5%AD%A6%E5%A0%82)
-- [哦对，兄弟公司爱贝睿也在招聘！](#%E5%93%A6%E5%AF%B9%EF%BC%8C%E5%85%84%E5%BC%9F%E5%85%AC%E5%8F%B8%E7%88%B1%E8%B4%9D%E7%9D%BF%E4%B9%9F%E5%9C%A8%E6%8B%9B%E8%81%98%EF%BC%81)
+- [哦对，兄弟公司爱贝睿也在招聘！](#%E5%93%A6%E5%AF%B9%E5%85%84%E5%BC%9F%E5%85%AC%E5%8F%B8%E7%88%B1%E8%B4%9D%E7%9D%BF%E4%B9%9F%E5%9C%A8%E6%8B%9B%E8%81%98)
 - [CHANGELOG](#changelog)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -175,9 +176,9 @@
 
 
 
-## 产品开发组
+### 产品开发组
 
-目前在招算法、前端工程师，详见 [加入开智学堂工程师团队，一起追时间！](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=0#rd)
+目前在招算法、前端工程师和产品经理，详见 [加入开智学堂工程师团队，一起追时间！](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=0#rd)
 
 
 

@@ -17,7 +17,7 @@
 		- [认知写作学](http://form.mikecrm.com/oPflvJ)
 		- [像黑客一样创作](http://openmind.mikecrm.com/sVE4SL)
 		- [Python 基础班](http://openmind.mikecrm.com/QKYQZB)
-		- [基于深度学习的自然语言处理](http://openmind.mikecrm.com/7H2vih)
+		- [深度学习基础班](http://openmind.mikecrm.com/7H2vih)
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
 	+ [文章编辑检查清单](HbEditorChecklist)

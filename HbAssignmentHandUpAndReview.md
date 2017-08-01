@@ -1,20 +1,15 @@
 #  课程任务&笔记 提交及相互反馈 操作指南（图文版）
 
-课程任务&笔记提交，遵循一定的规则，才方便大家追踪和相互 review 。
+课程任务&笔记提交，遵循一定的约定，才方便大家追踪和相互 review 。
 
-目前规则暂定如下：
+目前暂行约定如下：
 
-
-+ 你完成任务后，回复到对应任务提交 Issue 中，e.g: [[2w]学员任务 提交处 · Issue #49 · OpenMindClub/OMOOC2py](https://github.com/OpenMindClub/OMOOC2py/issues/49)
++ 你完成任务后，回复到对应任务提交 Issue 中
 + 如果有心有力，可以追查其他学友的任务成果
 	+ 在 Issue 中给出心情 icon
 		* :+1: 点赞
 		* :heart: 喜欢
 	* 像教练一样和学友互动反馈
-		* 对具体笔记或教程
-			* 通过网页评论功能（比如 GitBook/DISQUS etc.）进行反馈
-			* 如果没有，则在学友个人仓库新建 Issue 提供反馈
-		* 对具体代码/文字，要评注的话到 commit log 中对具体代码行进行增补，e.g: [Add files via upload · serenechen/Py103-1@a5defbb](https://github.com/serenechen/Py103-1/commit/a5defbbf7b313fb7cb08ad6c7ad6c6f01c64fd92)
 
 具体操作动作，你可以通过下文详细了解：
 
@@ -32,15 +27,39 @@
 
 ## 如何提交 任务成果&笔记
 
+GitHub 是一个优雅的版本管理工具，开智学堂常用 GitHub 作为课程主题讨论、提交&互评作业平台。
 
-1. **上传你的任务成果&笔记**：上传到你的 GitHub 仓库
-	- **Fork 本仓库**，生成一个名为 `[Your GitHub Username]/Course Name` 的个人仓库
-	- 将任务成果和笔记提交到这个 Fork 后的个人仓库相应路径下
-		- 具体路径见各课程任务提交说明
-		- 如何提交，可以参看 [HbAssignmentHandup · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
-2. **发布你的任务成果&笔记**：回复 ch* 任务提交 Issue ，提交你的任务成果&笔记地址链接，同时加上一些简要感想、艾特课程学员 team 。类似： [[2w]学员任务 提交处 · Issue #49 · OpenMindClub/OMOOC2py](https://github.com/OpenMindClub/OMOOC2py/issues/49)
+你可以通过网页版、客户端、Git 命令将文件提交到 GitHub 仓库。
 
+以下介绍**最易上手的网页版提交方式**，供参考。学有余力的同学，建议你使用客户端、Git 命令行管理 GitHub 仓库。后两者方式提交文档，效率更高。
 
+Step 1. 点击「右上角」，选择「创建新仓库」：
+
+![image](https://user-images.githubusercontent.com/24438878/28781771-c01e38ec-763d-11e7-96be-c6dc978577d2.png)
+
+Step 2. 根据提示填写仓库名称，创建新仓库：
+
+![image](https://user-images.githubusercontent.com/24438878/28781781-c83b9b96-763d-11e7-8698-2562d041f3d1.png)
+
+成功后会显示：
+
+![image](https://user-images.githubusercontent.com/24438878/28782467-bc7dfdba-763f-11e7-9ced-f443ab9d47ea.png)
+
+Step 3. 点击 README ： 
+
+![image](https://user-images.githubusercontent.com/24438878/28782607-3dbc35c2-7640-11e7-9d52-daf913622343.png)
+
+Step 4. 拉到页面最后，填写「修改说明」后，创建 Readme.md 文档：
+
+![image](https://user-images.githubusercontent.com/24438878/28782653-5b449472-7640-11e7-8fdd-65789742c136.png)
+
+Step 5. 成功后，刷新页面，可以看到：
+
+![image](https://user-images.githubusercontent.com/24438878/28782696-8457d838-7640-11e7-8d6c-a065196f19db.png)
+
+Step 6. 再点击「upload files」（上传文件），上传你的任务成果。
+
+Step 7. 最后，复制此页面链接地址到[入学任务仓库](https://github.com/AIHackers/PythonStartUp/issues)，新建 Issue 发布自己的任务成果。
 
 ## 如何相互反馈
 
@@ -48,32 +67,20 @@
 
 欢迎你自主发起活动互助交流，发起指南详见：[HbOMeeupOrganizer · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer)。
 
-**有余力的同学**可把 GitHub 仓库里的笔记以 GitBook 形式发布，甚至装上评论插件，方便相互反馈。参见
-
-- [HbGitBookSetting · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbGitBookSetting)
-- [GitbookIO/plugin-disqus: Disqus comments on your books](https://github.com/GitbookIO/plugin-disqus)
-
 ## 如何了解学友输出和反馈动态
 
 除了在任务提交 Issue 中查看学友输出，你还可以通过以下方式了解学友输出动态：
 
-3. watching 你感兴趣的学友仓库，选择你舒适的方式接收他们的动态：[Managing notification delivery methods - User Documentation](https://help.github.com/articles/managing-notification-delivery-methods/)
-3. 从 Dashboard (地址一般为 https://github.com/orgs/Your org/dashboard) 的信息流中查看，比如
+1. watching 你感兴趣的学友仓库，选择你舒适的方式接收他们的动态：[Managing notification delivery methods - User Documentation](https://help.github.com/articles/managing-notification-delivery-methods/)
+2. 从 Dashboard (地址一般为 https://github.com/orgs/Your org/dashboard) 的信息流中查看，比如
 
 	![](http://p1.bqimg.com/567571/875d1026bf62f228.png)
 
-4. 如果他们有 GitBook/DISQUS ，可以订阅他们的 GitBook/DISQUS（ [Following other users | DISQUS](https://help.disqus.com/customer/portal/articles/708520-following-other-users)）
-
-
-
-## 注意事项
-
-1. 请注意将你的任务成果和笔记上传到 **Fork 本仓库**后生成的个人仓库中，仓库地址一般为 `Your GitHub Username/Course Name` 。只有这样， App 里的 GitHub 提交行数，才能有你的数据。
-2. 用 GitBook 发布教程非必须，你直接写在 GitHub 仓库也是 OK 的，先完成每章核心的课程任务才是关键;-)
 
 
 ## CHANGELOG 
 
+- 170801 卓璇修订
 - 170303 闪闪修订细节为通用版本
 - 170306 云嫱迁移自 Py 仓库创建
 

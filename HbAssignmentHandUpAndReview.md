@@ -53,6 +53,8 @@ Step 4. 拉到页面最后，填写「修改说明」后，创建 Readme.md 文�
 
 ![image](https://user-images.githubusercontent.com/24438878/28782653-5b449472-7640-11e7-8fdd-65789742c136.png)
 
+`注：`此处填写只是初步演示，Commit log 编写具有一定规范，一般使用英文简短说明本次主要修订的内容，具体可参考 [Commit message 和 Change log 编写指南 - 阮一峰的网络日志](http://www.ruanyifeng.com/blog/2016/01/commit_message_change_log.html)。
+
 Step 5. 成功后，刷新页面，可以看到：
 
 ![image](https://user-images.githubusercontent.com/24438878/28782696-8457d838-7640-11e7-8d6c-a065196f19db.png)

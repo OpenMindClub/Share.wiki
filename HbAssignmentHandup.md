@@ -4,7 +4,7 @@
 开智学堂常用 GitHub 作为课程主题讨论、提交&互评作业平台，若是非技术类课程（编程、数据科学）学员，你就把它当做一个 Web 在线写作网站使用即可，不必掌握 Git 命令。为方便学员快速上手，往期优秀学员 [@Scott Ming](https://github.com/scottming) 和开智同事 [@Azeril](https://github.com/Azeril) 录了视频教程说明常用操作和注意事项，供参考。
 
 以下操作建立在你已 Fork 课程主库或其他仓库（比如 [OpenMindClub/tacofancy](https://github.com/OpenMindClub/tacofancy) ) 的前提下，如果你未 Fork，需先 Fork，参考下图，点击仓库页面右上角红框中的 `Fork` 图标：
-![](http://7xjuve.com1.z0.glb.clouddn.com/160301-how_to_fork.png?imageView2/2/w/800)
+![](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
 
 如果 Fork 了某仓库后不想要了，可进入 Fork 下来的这个仓库 setting 页面拉到最底下，选择 `Delete this repository` 后按提示操作。
 

@@ -13,7 +13,7 @@
 
 - 用户名：手机号码
 - 密码：
-	- 新学员（第一次使用该 App）：自行注册登录
+	- 新学员（第一次使用该 App）：默认密码 `openmind`
 	- 老学员（曾登录使用过 App）：你之前登陆用的密码
 
 如果密码不正确，请在 App 登录界面直接点击重置密码。
@@ -40,11 +40,11 @@
 - **收藏**：如果你想标记某张卡片，可以点击卡片右上角 `心形` 图标收藏。要集中查看你标记的卡片，可以进入「个人中心」 `我的收藏` 。
 - **评价内容难度**：对每张卡片的使用评价，你可以点击卡片背面的评分反馈。课程组会根据收集到的评分调整卡片内容。
 
-![](http://i1.buimg.com/573081/89c199e80720c40f.jpg?imageView2/0/h/300)
+![](http://cardstatic.openmindclub.com/app-flip_favor_rate.png?imageView2/0/h/300)
 
 除了刷卡片，你可以在「视频区」缓存已解锁视频、在「排行榜」查看学员排行、卡片收藏榜、作业排行榜。
 
-![ranking](http://i4.buimg.com/573081/0b3b9c557eb156e0.jpg?imageView2/0/h/300)
+![ranking](http://cardstatic.openmindclub.com/app-flip_favor_rate.png?imageView2/0/h/300)
 
 ## 参与部落直播
 
@@ -99,7 +99,7 @@
 
 2. 如果版本为最新版，可以在 「我 - 设置」中，开启「使用备用播放器」功能。详情参考下图：
 
-	![](http://cardstatic.openmindclub.com/videoplayer.jpg?imageView2/0/h//300200)
+	![](http://cardstatic.openmindclub.com/videoplayer.jpg?imageView2/0/h/300)
 
 3. 试用移动流量测试打开视频能否播放，如果能，有可能是 WiFi 的问题，可以尝试重新连接 WiFi 。
 
@@ -131,7 +131,7 @@
 
 无法登陆有可能是关闭了「使用无线局域网与蜂窝移动的应用」权限，请按照下图流程设置手机网络：
 
-![](http://odiukkcti.bkt.clouddn.com/App-open-WiFi.jpg)
+![](http://cardstatic.openmindclub.com/app-open-WiFi.jpg)
 
 ### 海外用户没有11位手机号
 

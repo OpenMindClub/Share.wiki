@@ -12,14 +12,17 @@
 	- [报道写作手册-志愿者](https://github.com/OpenMindClub/Share/wiki/HbActivityReport4Volunteer)
 	- [各地活动空间清单](IdxOfflineSpace)`欢迎一起增补`
 - 开智学堂课程资料
-	- [认知写作学预习建议](SuggestionWriterCoursePreview)
-	- [Python 基础班预习建议](SuggestionPy101Preview)
-	- [深度学习基础班预习建议](SuggestionDeepLearning101Preview)
-	- 课程简介 & 预约
-		- [认知写作学](http://form.mikecrm.com/oPflvJ)
-		- [像黑客一样创作](http://openmind.mikecrm.com/sVE4SL)
-		- [Python 基础班](http://openmind.mikecrm.com/9CwckQ3)
-		- [深度学习基础班](http://openmind.mikecrm.com/7H2vih)
+	- 认知写作学
+		- [预习建议](SuggestionWriterCoursePreview)
+		- 	[预约表](http://form.mikecrm.com/oPflvJ)
+	- Python 基础班
+		- [预习建议](SuggestionPy101Preview)
+		- [预约表](http://openmind.mikecrm.com/9CwckQ3)
+		- [往期优秀实践](IdxGoodPracticePyCourse)
+	- 深度学习基础班
+		- [预习建议](SuggestionDeepLearning101Preview)
+		- [预约表](http://openmind.mikecrm.com/7H2vih)
+	- [像黑客一样创作预约表](http://openmind.mikecrm.com/sVE4SL)
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
 	+ [文章编辑检查清单](HbEditorChecklist)

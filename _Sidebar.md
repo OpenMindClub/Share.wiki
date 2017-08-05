@@ -13,6 +13,7 @@
 	- [各地活动空间清单](IdxOfflineSpace)`欢迎一起增补`
 - 开智学堂课程资料
 	- [认知写作学预习建议](SuggestionWriterCoursePreview)
+	- [深度学习基础班预习建议](SuggestionDeepLearningBasicCoursePreview)
 	- 课程简介 & 预约
 		- [认知写作学](http://form.mikecrm.com/oPflvJ)
 		- [像黑客一样创作](http://openmind.mikecrm.com/sVE4SL)

@@ -44,7 +44,7 @@
 
 除了刷卡片，你可以在「视频区」缓存已解锁视频、在「排行榜」查看学员排行、卡片收藏榜、作业排行榜。
 
-![ranking](http://cardstatic.openmindclub.com/app-flip_favor_rate.png?imageView2/0/h/300)
+![ranking](http://cardstatic.openmindclub.com/app-video_ranking.png?imageView2/0/h/300)
 
 ## 参与部落直播
 

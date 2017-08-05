@@ -13,11 +13,12 @@
 	- [各地活动空间清单](IdxOfflineSpace)`欢迎一起增补`
 - 开智学堂课程资料
 	- [认知写作学预习建议](SuggestionWriterCoursePreview)
-	- [深度学习基础班预习建议](SuggestionDeepLearningBasicCoursePreview)
+	- [Python 基础班预习建议](SuggestionPy101Preview)
+	- [深度学习基础班预习建议](SuggestionDeepLearning101Preview)
 	- 课程简介 & 预约
 		- [认知写作学](http://form.mikecrm.com/oPflvJ)
 		- [像黑客一样创作](http://openmind.mikecrm.com/sVE4SL)
-		- [Python 基础班](http://openmind.mikecrm.com/QKYQZB)
+		- [Python 基础班](http://openmind.mikecrm.com/9CwckQ3)
 		- [深度学习基础班](http://openmind.mikecrm.com/7H2vih)
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)

@@ -24,7 +24,7 @@ Fork 成功后，来看视频吧——
 
 2. 提交改动 commit 时，Summary 处尽量用`英文`概括总结改动内容。
 
-3. 命令行操作依赖终端，Mac 推荐用终端仿真器 iTerm 2，Windows 推荐 GitBash 。视频录制者 @Scott 强烈推荐使用命令行（CLI）提交作业。
+3. 命令行操作依赖终端，Mac 推荐用终端仿真器 iTerm 2，Windows 推荐 cmder / GitBash 。视频录制者 @Scott 强烈推荐使用命令行（CLI）提交作业。
 
 	> 使用电脑时一会儿动动鼠标或触摸板、一会儿敲敲键盘，这是大多数人习以为常的场景。
 

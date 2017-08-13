@@ -104,12 +104,13 @@
 
 ### 高阶效率工具
 
-- [Dropzone 3-Dropzone is a productivity app for the Mac that makes it faster and easier to move and copy files, launch applications, upload to many different services, and more](https://aptonic.com/)
-- [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)
+- [Dropzone 3-Dropzone is a productivity app for the Mac that makes it faster and easier to move and copy files, launch applications, upload to many different services, and more](https://aptonic.com/)（搭配 [适用于 Dropzone 3的七牛上传工具 | Kyleduo's blog!](https://blog.kyleduo.com/2017/02/27/qiniu-upload-for-dropzone/) ，上传图片贼爽）
+- [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)，常用 [Alfred Workflows - Extend Alfred and Boost Your Productivity](https://www.alfredapp.com/workflows/)
 - [IFTTT - Learn how IFTTT works](https://ifttt.com/)
 
 ## CHANGELOG
 
+- 170813 闪闪增补七牛上传工具、Alfred Workflows
 - 170705 闪闪增补浏览器快捷键插件、修订 MarkDown 编辑器选择建议
 - 170319 闪闪增补常用小工具 Reeder、DOCTOC 和 Marp
 - 170126 闪闪增补目录

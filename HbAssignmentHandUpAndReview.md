@@ -4,7 +4,8 @@
 
 目前暂行约定如下：
 
-+ 你完成任务后，回复到对应任务提交 Issue 中
++ 你完成任务后，回复成果到对应任务提交 Issue 中
++ 提交任务时，点评上一位同学的成果
 + 如果有心有力，可以追查其他学友的任务成果
 	+ 在 Issue 中给出心情 icon
 		* :+1: 点赞
@@ -31,7 +32,7 @@ GitHub 是一个优雅的版本管理工具，开智学堂常用 GitHub 作为�
 
 你可以通过网页版、客户端、Git 命令将文件提交到 GitHub 仓库，各种方式的操作指南视频见 [HbAssignmentHandup](HbAssignmentHandup)。
 
-各种方式中网页版提交任务最易掌握，接下来图文讲解一下，供来不及探索 GitHub 使用的同学参考。如有时间，还是更建议你使用客户端、Git 命令行管理 GitHub 仓库。后两者方式管理仓库，效率更高也更易体会 GitHub 使用机制的精妙，给你思维习惯带来的影响更深远。
+如有时间，建议你使用客户端、Git 命令行管理 GitHub 仓库。这样效率更高也更易体会 GitHub 使用机制的精妙，给你思维习惯带来的影响更深远。如果实在来不及探索 GitHub ，可参考下文讲解提交每周成果。网页版提交最简单。
 
 
 
@@ -67,7 +68,33 @@ Step 7. 最后，复制此页面链接地址到你要提交任务的仓库，新
 
 ## 如何相互反馈
 
-相互反馈的方式，除了开头提到的几种，还有即时交流，比如当面/视频交流。
+
+就着 [自评维度清单](https://github.com/AIHackers/Py101-004/wiki/HbHackerStyle) 给同伴反馈，能让你更快熟悉这些要点。在 Python 基础班提交每章任务时，请你就着 [自评维度清单](https://github.com/AIHackers/Py101-004/wiki/HbHackerStyle) 给上一位提交的同学反馈哦。反馈方式如下：
+
++ 反馈维度：参考 [Python 基础班自评/互评维度]()
+	+ 点出 1-3 个亮点
+	+ 给出 1-3 个改进建议
++ 反馈方式
+	+ 对具体代码/文字，到 commit log 中对具体代码行进行增补、评注，比如 [update verify_number · Vwan/Py101-004@0718652](https://github.com/Vwan/Py101-004/commit/07186529bce9124065b597d7bd5b12a56aeb42d7)。
+	+ 操作步骤
+		+ 方式一：
+			1. 点击同学仓库具体文件（比如代码、教程等）的右上角 `history` 按钮：
+			![reviewsample3.png](http://cardstatic.openmindclub.com/share/reviewsample3.png)
+		
+			2. 进入该文件历史改动页面，点击你想查看的 commit 信息：
+			![reviewsample4.png](http://cardstatic.openmindclub.com/share/reviewsample4.png)
+		
+			3. 即可进入文件改动页面进行评注：
+			![reviewsample5.png](http://cardstatic.openmindclub.com/share/reviewsample5.png)
+		+ 方式二：
+			1. 点击同学仓库首页 `commit` 按钮：
+			![reviewsample1.png](http://cardstatic.openmindclub.com/share/reviewsample1.png)
+		
+			2. 进入该仓库历史改动页面，点击你想查看的 commit 信息，即可进入文件改动页面进行评注：
+			![reviewsample2.png](http://cardstatic.openmindclub.com/share/reviewsample2.png)
+	
+
+除了相互反馈的方式，还有即时交流，比如当面/视频交流。
 
 欢迎你自主发起活动互助交流，发起指南详见：[HbOMeeupOrganizer · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer)。
 
@@ -76,7 +103,7 @@ Step 7. 最后，复制此页面链接地址到你要提交任务的仓库，新
 除了在任务提交 Issue 中查看学友输出，你还可以通过以下方式了解学友输出动态：
 
 1. watching 你感兴趣的学友仓库，选择你舒适的方式接收他们的动态：[Managing notification delivery methods - User Documentation](https://help.github.com/articles/managing-notification-delivery-methods/)
-2. 从 Dashboard (地址一般为 https://github.com/orgs/Your org/dashboard) 的信息流中查看，比如
+2. 从 Dashboard (地址一般为 https://github.com/orgs/YourOrg/dashboard) 的信息流中查看，比如
 
 	![](http://p1.bqimg.com/567571/875d1026bf62f228.png)
 
@@ -84,6 +111,7 @@ Step 7. 最后，复制此页面链接地址到你要提交任务的仓库，新
 
 ## CHANGELOG 
 
+- 170814 闪闪增补如何给同学代码评注
 - 170803 闪闪修订细节
 - 170801 卓璇修订
 - 170303 闪闪修订细节为通用版本

@@ -108,7 +108,7 @@ Step 7. 最后，复制此页面链接地址到你要提交任务的仓库，新
 	
 	2. 进入该仓库历史改动页面，点击你想查看的 commit 信息：
 	
-		![reviewsample2.png](http://cardstatic.openmindclub.com/share/reviewsample2.png)
+		![](http://cardstatic.openmindclub.com/share/reviewsample2.png)
 	
 	3. 即可进入文件改动页面进行评注：
 		![reviewsample5.png](http://cardstatic.openmindclub.com/share/reviewsample5.png)

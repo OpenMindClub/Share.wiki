@@ -81,7 +81,10 @@ Step 7. 最后，复制此页面链接地址到你要提交任务的仓库，新
 ### 反馈方式
 
 + 对具体代码/文字，到 commit log 中对具体代码行进行增补、评注，比如 [update verify_number · Vwan/Py101-004@0718652](https://github.com/Vwan/Py101-004/commit/07186529bce9124065b597d7bd5b12a56aeb42d7)。
-+ 然后将主要的评注链接附到你提交作业 issue 中，以便你楼上同学知道
++ 然后将 commit history 页面（如下图）链接附到你提交作业 issue 中，以便你楼上同学知道：
+	![reviewsample1.png](http://cardstatic.openmindclub.com/share/reviewsample1.png)
+	点击 commit 即可进入  commit history 页面：
+	![](http://openmindclub.qiniudn.com/ReviewSample6.png)
 
 当然此处提醒一下：如果你不想错过同学给你的反馈，请一定开通邮件接收 GitHub 消息。配置方式详见：[HbGitHubNotifyStu](HbGitHubNotifyStu)。
 
@@ -124,6 +127,7 @@ Step 7. 最后，复制此页面链接地址到你要提交任务的仓库，新
 
 ## CHANGELOG 
 
+- 170816 闪闪增补 commit history 页面
 - 170814 闪闪增补如何给同学代码评注
 - 170803 闪闪修订细节
 - 170801 卓璇修订

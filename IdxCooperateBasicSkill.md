@@ -85,6 +85,7 @@
   - 你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
 - 在网页上便捷查看 GitHub repo ：[buunguyen/octotree: Code tree for GitHub](https://github.com/buunguyen/octotree)
 - RSS 阅读器 [Reeder 3 for Mac](http://reederapp.com/mac/)
+- 离线查看技术文档：[Dash for macOS - API Documentation Browser, Snippet Manager - Kapeli](https://kapeli.com/dash)
 - MarkDown 周边
 	- 渲染网页输入框的内容为 MarkDown 样式：[Markdown Here](http://markdown-here.com/)
 	- 把 CSS 样式的文本转化为 MarkDown 格式：[Typora — a minimal markdown reading & writing app](https://typora.io/)
@@ -113,7 +114,7 @@
 
 ## CHANGELOG
 
-- 170819 闪闪增补 Typora & octotree
+- 170819 闪闪增补 Typora, octotree & Dash
 - 170813 闪闪增补七牛上传工具、Alfred Workflows
 - 170705 闪闪增补浏览器快捷键插件、修订 MarkDown 编辑器选择建议
 - 170319 闪闪增补常用小工具 Reeder、DOCTOC 和 Marp

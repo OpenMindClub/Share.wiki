@@ -1,3 +1,4 @@
+- 开智官网：http://openmindclub.com/
 - **[开智在招职位](InfoJob)**`持续更新`
 - 开智学堂学员参与指南
 	- [安装使用开智学堂 App ](HbApp)

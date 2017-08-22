@@ -21,8 +21,8 @@
 
 
 - [实习招聘](#%E5%AE%9E%E4%B9%A0%E6%8B%9B%E8%81%98)
-  - [内容实习生](#%E5%86%85%E5%AE%B9%E5%AE%9E%E4%B9%A0%E7%94%9F)
   - [课程运营实习生](#%E8%AF%BE%E7%A8%8B%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F)
+  - [内容实习生](#%E5%86%85%E5%AE%B9%E5%AE%9E%E4%B9%A0%E7%94%9F)
   - [社群运营实习生](#%E7%A4%BE%E7%BE%A4%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F)
 - [全职招聘](#%E5%85%A8%E8%81%8C%E6%8B%9B%E8%81%98)
   - [课程总监](#%E8%AF%BE%E7%A8%8B%E6%80%BB%E7%9B%91)
@@ -54,27 +54,6 @@
 
 欢迎 [来开智实习，养成受益一生的工作习惯](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651929795&idx=1&sn=abafb872871a262aafb223b2b12c1b21&chksm=8bcf7adbbcb8f3cd44eb72e85ced31822cd178b6752c3638441d43d17d0a82198115c772b809#rd) ~
 
-### 内容实习生
-
-#### 【职位描述】
-
-负责协助开智学堂新媒体平台内容的选题策划、翻译编写、编辑运营、数据统计等。
-
-可习得开智编辑排版机制、内部写作清单、写作技巧、协作规范等，比如
-
-- [工作谈025：如何21天写一本书（4）](https://mp.weixin.qq.com/s/r3fxBFNu-TPnXBXlhdGRRQ)
-- [文心书话](http://www.yangzhiping.com/psy/wenxin.html)
-- [开智协作新人基础技能清单](https://github.com/OpenMindClub/Share/wiki/IdxCooperateBasicSkill)
-
-
-
-#### 【职位需求】
-
-
-- 有写作输出习惯，有公众号或博客，文笔流畅；
-- 成长型心智，学习能力强，善总结；
-- 上过[认知写作学课程](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651931148&idx=1&sn=65afe1111142b0449caca8c782072f75&chksm=8bcf0414bcb88d0216f90b8e612d0c61241ccec2029a84a7a38ee24bdaea927d31f902e771ec#rd)或[作家部落](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651931336&idx=1&sn=a8e717de5816ce4c0a2e0ec587eb2c7b&chksm=8bcf04d0bcb88dc6bff3137a8fc471bb845a66b8113f70a721bc4ffde43766d711b4c66299fe#rd)优先。
-
 ### 课程运营实习生
 
 #### 【职位描述】
@@ -96,6 +75,29 @@
 	- 幻灯功力上乘（请附上作品说话）
 
 
+
+
+
+### 内容实习生
+
+#### 【职位描述】
+
+负责协助开智学堂新媒体平台内容的选题策划、翻译编写、编辑运营、数据统计等。
+
+可习得开智编辑排版机制、内部写作清单、写作技巧、协作规范等，比如
+
+- [工作谈025：如何21天写一本书（4）](https://mp.weixin.qq.com/s/r3fxBFNu-TPnXBXlhdGRRQ)
+- [文心书话](http://www.yangzhiping.com/psy/wenxin.html)
+- [开智协作新人基础技能清单](https://github.com/OpenMindClub/Share/wiki/IdxCooperateBasicSkill)
+
+
+
+#### 【职位需求】
+
+
+- 有写作输出习惯，有公众号或博客，文笔流畅；
+- 成长型心智，学习能力强，善总结；
+- 上过[认知写作学课程](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651931148&idx=1&sn=65afe1111142b0449caca8c782072f75&chksm=8bcf0414bcb88d0216f90b8e612d0c61241ccec2029a84a7a38ee24bdaea927d31f902e771ec#rd)或[作家部落](https://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=2651931336&idx=1&sn=a8e717de5816ce4c0a2e0ec587eb2c7b&chksm=8bcf04d0bcb88dc6bff3137a8fc471bb845a66b8113f70a721bc4ffde43766d711b4c66299fe#rd)优先。
 
 
 

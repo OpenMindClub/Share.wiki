@@ -16,10 +16,11 @@
 
 ## 其它建议：
 
-1. 深度学习较难，如果你想顺利参与课程，建议课前补充一些机器学习等相关知识：
+1. [Deep Learning | Coursera](https://www.coursera.org/specializations/deep-learning) 的 1-3 门课偏理论，和本课程是很好的互补，建议你在课程开始前，或至少和课程同步学习。
+2. 深度学习较难，如果你想顺利参与课程，建议课前补充一些机器学习等相关知识：
 	1. 翻阅[《机器学习》（周志华 著）](https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/MLbook2016.htm)前 2 章，了解机器学习的基本概念；翻阅 [《数学之美》 (吴军 著)](https://book.douban.com/subject/10750155/) 第 2-5 章，了解自然语言处理的重要概念；
 	2. 阅读 [Docker--从入门到实践](https://www.gitbook.com/book/yeasy/docker_practice/details) 前 3 章、 [Install Docker | Docker Documentation](https://docs.docker.com/engine/installation/)，提前了解并安装 Docker。  
-2. 过往表现优秀、学有所成的同学具有以下共性，供你参考：    
+3. 过往表现优秀、学有所成的同学具有以下共性，供你参考：    
 	* 课前完成上述预习准备；
 	* 英文阅读水平不错，乐意耐心查阅英文文档；
 	* 课程期间每周投入 18+ 小时。
@@ -30,5 +31,6 @@
 
 ## CHANGELOG 
 
+- 170919 闪闪增补 Deep Learning | Coursera 课程。
 - 170712 李晴创建
 

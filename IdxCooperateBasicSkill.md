@@ -22,7 +22,7 @@
 以下为开智协作基础技能，开始协作前的这段时间，希望你能尽快自学上手：
 
 1. Markdown 写作（**必须掌握**）
-	- 用 MarkDown 写作的好处见 [Markdown写作浅谈 - 阳志平的网志](http://www.yangzhiping.com/tech/r-markdown-knitr.html)
+	- 用 MarkDown 写作的好处见 [Markdown写作浅谈 - 阳志平的网志](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
 	- MarkDown 编辑器推荐使用 [Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/) (MarkDown 编辑器有很多，建议优先使用前两个，或其它支持 GitHub 渲染样式且你用得顺手的)
 - [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）

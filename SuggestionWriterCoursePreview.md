@@ -28,7 +28,7 @@
 好工具是好思想的容器；好工具也会蕴含好知识，如专家的内隐模式。在认知写作学课程，希望你放下 Word 等过往文字编辑工具，上手更[高效优雅的写作工具](http://mp.weixin.qq.com/s?src=3&timestamp=1466828130&ver=1&signature=4bIKouMp*7CAXBxw2IwCJbwNeH6EBV5Yr*WYLvIbcoPq7EBdBkSLwXbHGSX4*t0oP34ZUuIRqyM*d0A*LpQK7Qg49DJ8J1Sr*-M4bBoC5AlMVdVI8WqJLlWTWmNglUUL4XtbTlagK3jS46pE9mR2OIcpq5hhPt7TXcpMNfGz0SU=)：
 
 - Markdown 写作
-	- 用 MarkDown 写作的好处见 [Markdown写作浅谈 - 阳志平的网志](http://www.yangzhiping.com/tech/r-markdown-knitr.html)
+	- 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
 - [GitHub](https://github.com/)（**会网页版和[客户端](https://desktop.github.com/)常用操作即可**， Git 命令非必需）
 	- [通过客户端提交 MarkDown 文件](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)

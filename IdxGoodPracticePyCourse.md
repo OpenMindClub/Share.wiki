@@ -9,6 +9,7 @@
 
 - [小赖的 Python 学习笔记](https://www.gitbook.com/read/book/wp-lai/learn-python) by wp-lai
 - [Zoe 的 Python 星际之旅](https://www.gitbook.com/read/book/zoejane/omooc2py) by zoejane
+- [教6个月前的自己编程 · 纯小白的Python教程](https://yinajiang.gitbooks.io/-python/content/note/%E5%89%8D%E8%A8%80%20%E6%95%996%E4%B8%AA%E6%9C%88%E5%89%8D%E7%9A%84%E8%87%AA%E5%B7%B1%E7%BC%96%E7%A8%8B.html) by yinajiang
 - [沈浪的寻蟒之旅 · GitBook](https://www.gitbook.com/book/xpgeng/omooc2py/details) by xpgeng
 - [Miss Python and the Holy Geeks](https://www.gitbook.com/read/book/ajiea/miss-python-and-the-holy-geeks) by aJiea
 - [How to Learn Python for Frank Hu? · GitBook](https://www.gitbook.com/book/frank-the-obscure/pythoncamp0/details) by Frank Hu
@@ -45,6 +46,7 @@
 
 ## CHANGELOG
 
+- 171012 闪闪增补 yina 的 GitBook 
 - 170805 闪闪增补内容
 - 170606 闪闪修订组块
 - 170412 大妈迁移到 share 仓库

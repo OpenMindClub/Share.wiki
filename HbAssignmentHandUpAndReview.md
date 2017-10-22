@@ -36,35 +36,18 @@ GitHub 是一个优雅的版本管理工具，开智学堂常用 GitHub 作为�
 
 
 
-Step 1. 点击「右上角」，选择「创建新仓库」：
+Step 1. Fork 课程仓库：
 
-![image](https://user-images.githubusercontent.com/24438878/28781771-c01e38ec-763d-11e7-96be-c6dc978577d2.png)
 
-Step 2. 根据提示填写仓库名称，创建新仓库：
-
-![image](https://user-images.githubusercontent.com/24438878/28781781-c83b9b96-763d-11e7-8698-2562d041f3d1.png)
-
-成功后会显示：
-
-![image](https://user-images.githubusercontent.com/24438878/28782467-bc7dfdba-763f-11e7-9ced-f443ab9d47ea.png)
-
-Step 3. 点击 README ： 
-
-![image](https://user-images.githubusercontent.com/24438878/28782607-3dbc35c2-7640-11e7-9d52-daf913622343.png)
-
-Step 4. 拉到页面最后，填写「修改说明」后，创建 Readme.md 文档：
-
-![image](https://user-images.githubusercontent.com/24438878/28782653-5b449472-7640-11e7-8fdd-65789742c136.png)
-
-`注：`此处填写只是初步演示，Commit log 编写具有一定规范，一般使用英文简短说明本次主要修订的内容，具体可参考 [Commit message 和 Change log 编写指南 - 阮一峰的网络日志](http://www.ruanyifeng.com/blog/2016/01/commit_message_change_log.html)。
-
-Step 5. 成功后，刷新页面，可以看到：
+Step 2.  成功后，刷新页面，可以看到：
 
 ![image](https://user-images.githubusercontent.com/24438878/28782696-8457d838-7640-11e7-8d6c-a065196f19db.png)
 
-Step 6. 再点击「upload files」（上传文件），上传你的任务成果。
+Step 3. 如果有指定提交路径，点击你要提交的路径，找到对应文件，点击编辑，然后保存即可。
 
-Step 7. 最后，复制此页面链接地址到你要提交任务的仓库，新建 Issue 发布自己的任务成果。
+如果没有指定提交路径，可直接点击「upload files」（上传文件），上传你的任务成果。
+
+Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新建 Issue 发布自己的任务成果。
 
 ## 如何相互反馈
 

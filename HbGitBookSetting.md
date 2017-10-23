@@ -80,9 +80,7 @@ GitBook Account Setting > GitHub > With access to private repositories ，然后
 
 ## 给 GitBook 添加评论功能  
 
-如果想要获取他人对自己书籍的反馈，那么你可以选择添加评论功能。有两种实现方法：  
-
-### 1. Disqus  
+如果想要获取他人对自己书籍的反馈，那么你可以选择添加评论功能。比如 Disqus：
 
 Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法：  
 
@@ -102,26 +100,7 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 	
 	配置完成后，回到你的 GitBook，每个内容页下方就会出现 Disqus 评论区。  
 	
-### 2.多说 
-   
-多说的好处是速度较快，但没有 Disqus 美观稳定。  
 
-1. 登陆[多说 - 社会化评论系统](http://duoshuo.com/)，点击首页的 “我要安装”，创建一个站点。  
-2. 修改仓库文件 book.json （如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件）：
-
-	```json
-	{
-		"plugins": [
-      "duoshuo"
-	  ],
-	  "pluginsConfig": {
-      "duoshuo": {
-          "short_name": "用户名",
-          "theme": "default"
-       }
-	  }
-	}
-	```  
 
 ## 更多内容  
 
@@ -133,6 +112,7 @@ Disqus 较为稳定且美观，但必须科学上网才能使用。使用方法�
 
 ## CHANGELOG  
 
+- 171023 闪闪删除 多说 配置说明
 - 170212 闪闪修订文字错误
 - 170124 闪闪更新 DISQUS 配置说明
 - 170118 闪闪增补评论插件配置说明

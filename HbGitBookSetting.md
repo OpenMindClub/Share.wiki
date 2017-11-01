@@ -75,7 +75,7 @@ GitBook Account Setting > GitHub > With access to private repositories ，然后
 
 如果你在 GitHub 上添加了新的 MarkDown 文档，需要在 `SUMMARY.md` 中添加新加入文档的路径，这样才能建立目录和新内容的链接，GitBook 的书籍目录才会显示新内容。例如，你在 chapter01 新添加 `new.md` 文档，此时 GitBook 的目录中并不能看到这篇文档。按下图修改 `SUMMARY.md` 之后，就可以了。`SUMMARY.md` 是整本书的目录，增删书籍内容时，不要忘记修改这个文档。    
  
-![22](https://cloud.GitHubusercontent.com/assets/14840170/13889970/2f2fff48-ed84-11e5-9d11-9a0696e3395c.png)
+![gitbookcontentsummary.png](http://cardstatic.openmindclub.com/share/gitbookcontentsummary.png)
 
 
 ## 给 GitBook 添加评论功能  

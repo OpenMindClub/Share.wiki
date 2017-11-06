@@ -256,7 +256,7 @@
 
 ### 产品开发组
 
-目前在招算法、前端工程师和产品经理，详见 [加入开智学堂工程师团队，一起追时间！](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=0#rd)
+目前在招算法、前端工程师、后端工程师和产品经理，详见 [加入开智学堂工程师团队，一起追时间！](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=504444496&idx=1&sn=4196b0033d5427ea366879dcba3ac546&scene=0#rd)
 
 
 

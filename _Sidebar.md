@@ -15,14 +15,14 @@
 - 开智学堂课程资料
 	- 认知写作学
 		- [预习建议](SuggestionWriterCoursePreview)
-		- 	[预约表](http://form.mikecrm.com/oPflvJ)
+		- 	[预约表](http://openmind.mikecrm.com/jiNem7u)
 	- Python 基础班
 		- [预习建议](SuggestionPy101Preview)
 		- [预约表](http://openmind.mikecrm.com/9CwckQ3)
 		- [往期优秀实践](IdxGoodPracticePyCourse)
 	- 深度学习基础班
 		- [预习建议](SuggestionDeepLearning101Preview)
-		- [预约表](http://openmind.mikecrm.com/7H2vih)
+		- [预约表](http://openmind.mikecrm.com/TlVZ3XB)
 	- [像黑客一样创作预约表](http://openmind.mikecrm.com/sVE4SL)
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)

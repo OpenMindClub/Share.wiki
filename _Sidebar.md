@@ -7,6 +7,7 @@
 		- [图文版](HbAssignmentHandUpAndReview)
 	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
 	- [配置 GitBook ](HbGitBookSetting)
+	- [结业项目仓库 wiki 初始化&优雅使用](HbCollaborateWikiandCode)
 - 线下活动指引
 	- [发起学员互助活动](HbOMeeupOrganizer)
 	- [活动摄影操作指南](HbPhotoChecklist)
@@ -26,12 +27,12 @@
 	- [像黑客一样创作预约表](http://openmind.mikecrm.com/sVE4SL)
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
-	+ [文章编辑检查清单](HbEditorChecklist)
-	- [缩写规约](HbShortRule)
+	- [文章编辑检查清单](HbEditorChecklist)
 	- [文档撰写指南](HbDoc)
+	- [文档命名规约](http://ishanshan.top/community/HbDocName.html)
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
-
+	- [缩写规约](HbShortRule)
 
 
 [![hacker](http://www.catb.org/hacker-emblem/hacker.png)](http://www.catb.org/hacker-emblem/)

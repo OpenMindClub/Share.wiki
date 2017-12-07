@@ -1,6 +1,6 @@
 # 项目仓库 wiki 初始化&优雅使用指南
 
-GitHub  wiki 适合积累需复用、持续改动的文字成果**，加之有 sidebar ，非常适合非技术类项目共创。不过最好同步到本地来编辑。
+GitHub  wiki 适合积累需复用、持续改动的文字成果，加之有 sidebar ，非常适合非技术类项目共创。不过最好同步到本地来编辑。
 
 本文档供你了解优雅初始化及使用 wiki 。wiki 初始化一般不超过 2 分钟，跟着下图操作，相信你很快也能搞定。
 
@@ -53,6 +53,8 @@ GitHub  wiki 适合积累需复用、持续改动的文字成果**，加之有 s
 
 
 当然，如果你实在不想用 wiki， 用 code 来承载这些内容也 OK 。操作方式类似 wiki ，欢迎你探索后一起增补本指南哦。
+
+想在 GitHub 共创更畅快，还可查看 [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html) 避免一些平添烦恼的协作姿势。
 
 ## CHANGELOG 
 

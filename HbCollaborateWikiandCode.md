@@ -4,6 +4,8 @@ GitHub  wiki 适合积累需复用、持续改动的文字成果，加之有 sid
 
 本文档供你了解优雅初始化及使用 wiki 。wiki 初始化一般不超过 2 分钟，跟着下图操作，相信你很快也能搞定。
 
+注意：如果文中图片无法显示，可刷新页面耐心等待，或点击图片右键选择`在新标签打开`来查看。
+
 ## 初始化 wiki
 
 1. 进入仓库 wiki 界面，创建 wiki home page（如下图）。如果菜单栏没有 wiki 选项，需先到[菜单栏最右的 setting 处，勾选 wiki ](http://cardstatic.openmindclub.com/share/githubsettingadvice.png)。
@@ -45,6 +47,8 @@ GitHub  wiki 适合积累需复用、持续改动的文字成果，加之有 sid
 
 	![wikisamplesidebar1.png](http://cardstatic.openmindclub.com/share/wikisamplesidebar1.png)
 
+
+	如看不清上述图片，可点击图片右键选择`在新标签打开`，查看大图。
 
 	注意：如果你的文档名是中文，那就没办法使用文档名做相对链接了，只能用绝对链接（其页面地址）。
 

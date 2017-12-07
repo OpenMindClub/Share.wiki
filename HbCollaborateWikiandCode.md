@@ -31,13 +31,13 @@ GitHub  wiki 适合积累需复用、持续改动的文字成果**，加之有 s
 
 	点击后 `clone in desktop` 后的操作方法，类似把 code 内容同步到本地编辑。详见 [HbAssignmentHandup · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup) 的 1.1 & 1.2 视频。
 
-2. wiki 同步到本地后，在其路径下创建你项目文档，比如下述举例。还没内容也无妨，可先创建空文档，把整个项目框架搭起来。
+2. wiki 同步到本地后，在其路径下创建你项目文档，比如下述举例。[文档名称最好用英文](http://ishanshan.top/community/HbDocName.html)。即使还没内容也无妨，可先创建空文档，把整个项目框架搭起来，以便同伴知晓要共创哪些东西。
 
 
 		HbCollaborate.md                  InfoShow.md                       LogMeeting171226PrepareforShow.md
 		Home.md                           InfoShowQA.md                     ReviewFinalProject_Serena333.md
 		IndexReference.md                 InfoVedio.md                      ReviewFinalProject_ishanshan.md
-		InfoOverLost.md                   LogMeeting171205BrandName.md      ReviewFinalProject_yixiu.md
+		InfoLost.md                       LogMeeting171205BrandName.md      ReviewFinalProject_yixiu.md
 		InfoProjectIdea.md                LogMeeting171213VedioIdea.md      _Sidebar.md
 
 

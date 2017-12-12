@@ -61,7 +61,7 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 
 此时需要先去授权 GitBook 读写 GitHub：
 
-![gitbookinstalgithub.png](http://cardstatic.openmindclub.com/share/gitbookinstalgithub.png?imageView2/2/w/400)
+![gitbookinstalgithub.png](http://cardstatic.openmindclub.com/share/gitbookinstalgithub.png?imageView2/2/w/450)
 
 授权成功后，便可选择你要关联的仓库（一般为 Fork 之后生成的个人仓库），然后点击 `create book`：
 
@@ -97,7 +97,7 @@ GitBook Account Setting > GitHub > With access to private repositories ，然后
 
 GitBook 自带逐行评论功能，读者点击 GitBook 页面文本，即可在右侧看到「+」按钮，增加评注。
 
-你可以选择添加页面评论工具，以便读者全篇留言。评论工具推荐 Disqus：较为稳定且美观，不过必须科学上网才能使用。使用方法：  
+你也可以选择添加页面评论工具，以便读者全篇留言。评论工具推荐 Disqus：较为稳定且美观，不过必须科学上网才能使用。使用方法：  
 
 1. 首先在 [disqus.com](http://disqus.com/) 中注册一个账号，登入之后在[此页面](https://disqus.com/profile/signup/?next=/admin/create/)注册一个Disqus页面，记住 `.disqus.com` 之前空白处填写的用户名（shortName）。  
 2. 修改你 GitHub 仓库中的 book.json 文件（如果没有，请自行用 Atom/ sublime text 等全能编辑器创建该文件，命名为 book.json 即可）。然后把下面的 `your_short_name` 替换成之前注册 Disqus 页面时 `.disqus.com` 前的用户名，保存到 book.json 文件里就可以啦。

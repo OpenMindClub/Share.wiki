@@ -21,7 +21,7 @@
   - [第三步：创建 GitBook](#%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E5%88%9B%E5%BB%BA-gitbook)
   - [如何把私有库用 GitBook 发布？](#%E5%A6%82%E4%BD%95%E6%8A%8A%E7%A7%81%E6%9C%89%E5%BA%93%E7%94%A8-gitbook-%E5%8F%91%E5%B8%83%EF%BC%9F)
   - [如何添加新内容？](#%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%86%85%E5%AE%B9%EF%BC%9F)
-- [给 GitBook 添加评论功能](#%E7%BB%99-gitbook-%E6%B7%BB%E5%8A%A0%E8%AF%84%E8%AE%BA%E5%8A%9F%E8%83%BD)
+- [给 GitBook 添加全篇评论工具](#%E7%BB%99-gitbook-%E6%B7%BB%E5%8A%A0%E5%85%A8%E7%AF%87%E8%AF%84%E8%AE%BA%E5%B7%A5%E5%85%B7)
 - [更多设置](#%E6%9B%B4%E5%A4%9A%E8%AE%BE%E7%BD%AE)
 - [CHANGELOG](#changelog)
 
@@ -61,7 +61,7 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 
 此时需要先去授权 GitBook 读写 GitHub：
 
-![gitbookinstalgithub.png](http://cardstatic.openmindclub.com/share/gitbookinstalgithub.png)
+![gitbookinstalgithub.png](http://cardstatic.openmindclub.com/share/gitbookinstalgithub.png?imageView2/2/w/400)
 
 授权成功后，便可选择你要关联的仓库（一般为 Fork 之后生成的个人仓库），然后点击 `create book`：
 
@@ -93,7 +93,7 @@ GitBook Account Setting > GitHub > With access to private repositories ，然后
 ![gitbookcontentsummary.png](http://cardstatic.openmindclub.com/share/gitbookcontentsummary.png)
 
 
-## 给 GitBook 添加评论功能  
+## 给 GitBook 添加全篇评论工具 
 
 GitBook 自带逐行评论功能，读者点击 GitBook 页面文本，即可在右侧看到「+」按钮，增加评注。
 

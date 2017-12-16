@@ -81,6 +81,7 @@
 - 身份证丢了，可以在京补办，见 [申请异地补领《居民身份证》](http://www.bjgaj.gov.cn/web/detail_getWsgsInfo_436600_col1348.html)。有什么疑问，请一定查询官网或打他们电话咨询，搜索二手信息（比如北京本地宝）多不准确，容易耽误办事。常用资料见：
 	- [咨询办公时间、地点](http://www.bjgaj.gov.cn/web/detail_getWsgsInfo_36869_col1344.html)、 [海淀分局便民服务电话](https://mp.weixin.qq.com/s/KrFRw9FMsd1C76rdzgrzHg)
 	- [办理临时《居民身份证》](http://www.bjgaj.gov.cn/web/detail_getWsgsInfo_36917_col1348.html)
+	- 更多资料，还可以从北京市公安局官方微信「平安北京」查询。
 - 建议到京后尽快办理暂住登记，以便半年后可以申领《北京市居住证》。这样万一身份证丢了或其它意外，处理起来都比较方便。详见 [办理暂住登记和申领《北京市居住证》](http://www.bjgaj.gov.cn/web/detail_getWsgsInfo_36953_col1351.html)。
 
 ## CHANGELOG 

@@ -87,6 +87,7 @@
   - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
   - 你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
 - 在网页上便捷浏览 GitHub repo ：[buunguyen/octotree: Code tree for GitHub](https://github.com/buunguyen/octotree)
+- CLI : [Downloads - iTerm2 - Mac OS Terminal Replacement](http://www.iterm2.com/downloads.html) ，建议按这里配置主题 ：[iTerm2 + Oh My Zsh + Solarized color scheme + Meslo powerline font + [Powerlevel9k] - (macOS)](https://gist.github.com/kevin-smets/8568070)
 - RSS 阅读器 [Reeder 3 for Mac](http://reederapp.com/mac/)
 - 离线查看技术文档：[Dash for macOS - API Documentation Browser, Snippet Manager - Kapeli](https://kapeli.com/dash)
 - MarkDown 周边
@@ -118,7 +119,7 @@
 
 ## CHANGELOG
 
-- 171231 闪闪增补 zotero 教程，亿方云 & video speed control
+- 171231 闪闪增补 zotero 教程，亿方云， video speed control & iTerm2
 - 171224 闪闪增补 zotero, jumpcut 
 - 170819 闪闪增补 Typora, octotree & Dash
 - 170813 闪闪增补七牛上传工具、Alfred Workflows

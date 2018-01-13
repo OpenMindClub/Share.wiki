@@ -33,7 +33,7 @@
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 	- [缩写规约](HbShortRule)
-
+- [公司新人安居指南](HbLivingOMC)
 
 [![hacker](http://www.catb.org/hacker-emblem/hacker.png)](http://www.catb.org/hacker-emblem/)
 

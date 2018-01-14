@@ -1,5 +1,6 @@
 - 开智官网：http://openmindclub.com/
 - **[开智在招职位](InfoJob)**`持续更新`
+	- [公司新人安居指南](HbLivingOMC)
 - 开智学堂学员参与指南
 	- [安装使用开智学堂 App ](HbApp)
 	- 提交&互评作业/笔记
@@ -33,7 +34,7 @@
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 	- [缩写规约](HbShortRule)
-- [公司新人安居指南](HbLivingOMC)
+
 
 [![hacker](http://www.catb.org/hacker-emblem/hacker.png)](http://www.catb.org/hacker-emblem/)
 

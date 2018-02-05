@@ -37,9 +37,9 @@
 	- [Mac效率手册 - 阳志平的网志](http://www.yangzhiping.com/tech/mac.html)
 - 科学上网（**必备技能**），科学上网方式有很多，你先检索一下？建议优先选择付费的服务
 - [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.qiniudn.com/share/TipsGoogleSearch.jpg)
-- 使用 [Zotero | Home](https://www.zotero.org/) 收集、阅读、共享论文&网页&PDF 等研究资料：
+- 使用 [Zotero ](https://www.zotero.org/) 收集、阅读、共享论文&网页&PDF 等研究资料：
 	- 常用操作见 [Zotero文献管理 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero)
-	- 新手尤其注意按 [Zotero（1）：文献管理软件Zotero基础及进阶示范 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero1.html) 设置 Dropbox 保存文档，要不你的存储空间会很快满的……
+	- 新手尤其注意按 [Zotero（1）：文献管理软件Zotero基础及进阶示范 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero1.html) 设置 Dropbox 保存文档，或参考 [sync [Zotero Documentation]](https://www.zotero.org/support/sync) 最后一个组块的建议，设置第三方云盘保存文档，要不你的存储空间会很快满的……
 - 用 [WOOP Goal-setting](https://characterlab.org/goal-setting#) 增强自己的行动力
 - [GitBook](http://help.gitbook.com/) 基础使用（非必须掌握）
 	- GitHub 仓库内容发布为 GitBook 形式
@@ -119,6 +119,7 @@
 
 ## CHANGELOG
 
+- 180205 闪闪增补 zotero 第三方存储方案建议
 - 171231 闪闪增补 zotero 教程，亿方云， video speed control & iTerm2
 - 171224 闪闪增补 zotero, jumpcut 
 - 170819 闪闪增补 Typora, octotree & Dash

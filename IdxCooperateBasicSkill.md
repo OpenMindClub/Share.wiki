@@ -82,11 +82,13 @@
 
 ### 常用小工具
 
-- WorkFlowy ：[WorkFlowy - organize your brain](https://chrome.google.com/webstore/detail/workflowy/koegeopamaoljbmhnfjbclbocehhgmkm?utm_source=chrome-ntp-icon)
-- GitHub 客户端：
-  - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
-  - 你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
-- 在网页上便捷浏览 GitHub repo ：[buunguyen/octotree: Code tree for GitHub](https://github.com/buunguyen/octotree)
+- WorkFlowy ：[WorkFlowy - organize your brain](https://chrome.google.com/webstore/detail/workflowy/koegeopamaoljbmhnfjbclbocehhgmkm?utm_source=chrome-ntp-icon)，使用技巧见 [卡片助力输入输出，工具我选 WorkFlowy | ishanshan's blog](http://ishanshan.top/selfedu/HbOutputOwetoWorkFlowy.html) 
+- GitHub 周边
+	- GitHub 客户端：
+	  - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
+	  - 你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
+	- 在网页上便捷浏览 GitHub repo ：[buunguyen/octotree: Code tree for GitHub](https://github.com/buunguyen/octotree)
+	- 及时知晓多个仓库动态：[Where work happens | Slack](https://slack.com/)
 - CLI : [Downloads - iTerm2 - Mac OS Terminal Replacement](http://www.iterm2.com/downloads.html) ，建议按这里配置主题 ：[iTerm2 + Oh My Zsh + Solarized color scheme + Meslo powerline font + [Powerlevel9k] - (macOS)](https://gist.github.com/kevin-smets/8568070)
 - RSS 阅读器 [Reeder 3 for Mac](http://reederapp.com/mac/)
 - 离线查看技术文档：[Dash for macOS - API Documentation Browser, Snippet Manager - Kapeli](https://kapeli.com/dash)
@@ -98,6 +100,7 @@
 	- 把表格转化为 MarkDown 格式：[CSV to Markdown Table Generator — Donat Studios](https://donatstudios.com/CsvToMarkdownTable)
 - 积累、调用过往剪贴信息：[Jumpcut: Minimalist Clipboard Buffering for OS X](http://jumpcut.sourceforge.net/)
 - 约会议时间：[Easy scheduling | Doodle](http://doodle.com/)，或者直接在微信小程序里搜腾讯投票
+- 开视频会议：[Video Conferencing, Web Conferencing, Webinars, Screen Sharing - Zoom](https://zoom.us/)
 - 浏览器快捷键插件：
 	- chrome：[Vimium - Chrome Web Store](https://chrome.google.com/webstore/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en-US)
 	- Firefox ：[VimFx :: Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/addon/vimfx/)
@@ -119,6 +122,7 @@
 
 ## CHANGELOG
 
+- 180210 闪闪增补 WorkFlowy 使用技巧、 zoom & slack
 - 171231 闪闪增补 zotero 教程，亿方云， video speed control & iTerm2
 - 171224 闪闪增补 zotero, jumpcut 
 - 170819 闪闪增补 Typora, octotree & Dash

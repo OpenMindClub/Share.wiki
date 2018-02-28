@@ -1,8 +1,8 @@
 
 
-# 开智协作基础技能清单
+# 安人集团协作基础技能清单
 
-开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。特整理一些协作基础技能及常用服务供你参考：
+安人集团工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。特整理一些协作基础技能及常用服务供你参考：
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -136,3 +136,5 @@
 - 161124 珊珊增补图片
 - 161120 闪闪增补常用服务版块
 - 161023 闪闪创建
+
+

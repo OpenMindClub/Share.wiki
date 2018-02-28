@@ -19,7 +19,7 @@
 
 ## 协作基础技能
 
-以下为开智协作基础技能，开始协作前的这段时间，希望你能尽快自学上手：
+以下为协作基础技能，开始协作前的这段时间，希望你能尽快自学上手：
 
 - Markdown 写作（**必须掌握**）
 	- 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)

@@ -118,7 +118,7 @@
   
 
 
-更多详情，请看阳志平先生《工作谈》系列：
+更多提升自己成长速度的素养，请看阳志平先生《工作谈》系列：
 
 - [《<工作谈> 工作基础素质系列》](http://www.yangzhiping.com/files/worksmarter.pdf)
 - [工作谈：高阶模型 - 阳志平的网志](http://www.yangzhiping.com/worksmarter/README)

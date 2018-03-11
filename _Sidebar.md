@@ -33,6 +33,8 @@
 
 ## 安人团队共创指南
 
+> 修己以安人。
+
 - 素养
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
 	- [职场基础素养](HbWorkStyleBasic)

@@ -57,13 +57,13 @@
 - **MarkDown 编辑器**：推荐使用 [Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/) (MarkDown 编辑器有很多，建议优先使用前两个，或其它支持 GitHub 渲染样式且你用得顺手的)
 - **GitHub 客户端**：
   - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
-  - 安装不了，你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)，或直接用 git 
+  - 安装不了，你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)，或直接用 git ，实在不行先用网页版凑合也成 
 - **科学上网工具**：工作常需使用 google 产品，这需科学上网才能使用，建议优先选择付费的科学上网服务
 	- 付费的比如 [CloudSS](https://en.cloudss.me/cart.php?gid=1)，推荐季度套餐，如果自己用得不多可以 2 人合买
-	- 无法付费前可以先用一些免费的付费先凑合，比如 [VPN Plus on the Mac App Store](https://itunes.apple.com/us/app/vpn-plus/id1202726435?mt=12)
+	- 无法付费前可以先用一些免费的服务先凑合，比如 [VPN Plus on the Mac App Store](https://itunes.apple.com/us/app/vpn-plus/id1202726435?mt=12)
 - **内部云盘**：
-	- 内部用亿方云共享多媒体文件，请安装[ V2 版本客户端](https://www.fangcloud.com/home/download)
-	- 并把常用文件夹同步到本地，以便及时更新共享文件给队友
+	- 内部用亿方云共享多媒体文件，请安装 [亿方云 V2 版本客户端](https://www.fangcloud.com/home/download)
+	- 待对接同事邀请你加入团队后，尽快把常用文件夹同步到本地，以便及时更新共享文件给队友
 
 
 ## 常用服务

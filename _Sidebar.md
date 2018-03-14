@@ -1,6 +1,6 @@
 - 开智官网：http://openmindclub.com/
 - **[开智在招职位](InfoJob)**`持续更新`
-	- [公司新人安居指南](HbLivingOMC)
+	- [公司新人安居指南](HbLivingCompany)
 
 
 ## 开智用户指南

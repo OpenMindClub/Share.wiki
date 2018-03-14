@@ -27,7 +27,8 @@
 建议优先选择离公司近、可以步行上下班的小区，最好不要过成府路往北，免去不必要的交通烦恼，简单生活。建议小区：东升园、华清嘉园（偏贵）、展春园、五道口嘉园、水清木华园等，位置如图：
 
 
-![](http://openmindclub.qiniudn.com/share/TipsHouseSettleWDK.png)
+![tipshousesettlewdk.png](http://cardstatic.openmindclub.com/share/tipshousesettlewdk.png?imageView2/2/w/1000/format/jpg)
+
 
 还可以选择 燕归园、西王庄、城建四社区、矿大家属区、北语家属区、王庄路 18 号院等小区。更远的学院路尤其是林大北路、农大那边的房子比五道口要便宜 500-800 CNY 左右。也可考虑。
 
@@ -86,6 +87,7 @@
 
 ## CHANGELOG 
 
+- 180313 闪闪更改 wiki name
 - 171216 闪闪增补身份证补办建议
 - 170903 闪闪增补旧衣旧书处理建议
 - 170902 闪闪增补就医建议及相关链接

@@ -82,7 +82,7 @@
 - 快速复制网页标题及链接：
 	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
 	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
-- 图床：[七牛云](https://www.qiniu.com/) / [图床神器 iPic | Toolinbox](https://toolinbox.net/iPic/)
+- 图床：[七牛云](https://www.qiniu.com/) / [适用于 Dropzone 3的七牛上传工具 | Kyleduo's blog!](https://blog.kyleduo.com/2017/02/27/qiniu-upload-for-dropzone/) / [图床神器 iPic | Toolinbox](https://toolinbox.net/iPic/) 
 - 全网页截图：[Awesome screenshot](https://www.awesomescreenshot.com/)
 - Text Expansion App for Mac：[aText - Typing accelerator - Text macro utility for Mac.](https://www.trankynam.com/atext/)
 - 管理桌面窗口：[Spectacle](https://www.spectacleapp.com/)
@@ -139,7 +139,7 @@
 
 ### 高阶效率工具
 
-- [Dropzone 3-Dropzone is a productivity app for the Mac that makes it faster and easier to move and copy files, launch applications, upload to many different services, and more](https://aptonic.com/)（搭配 [适用于 Dropzone 3的七牛上传工具 | Kyleduo's blog!](https://blog.kyleduo.com/2017/02/27/qiniu-upload-for-dropzone/) ，上传图片贼爽）
+- [Dropzone 3-Dropzone is a productivity app for the Mac that makes it faster and easier to move and copy files, launch applications, upload to many different services, and more](https://aptonic.com/)
 - [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)，常用 [Alfred Workflows - Extend Alfred and Boost Your Productivity](https://www.alfredapp.com/workflows/)
 - [IFTTT - Learn how IFTTT works](https://ifttt.com/)
 

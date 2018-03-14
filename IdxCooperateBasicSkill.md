@@ -8,25 +8,30 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-
-  - [协作基础技能](#%E5%8D%8F%E4%BD%9C%E5%9F%BA%E7%A1%80%E6%8A%80%E8%83%BD)
-  - [常用服务](#%E5%B8%B8%E7%94%A8%E6%9C%8D%E5%8A%A1)
-    - [必备服务](#%E5%BF%85%E5%A4%87%E6%9C%8D%E5%8A%A1)
-    - [常用小工具](#%E5%B8%B8%E7%94%A8%E5%B0%8F%E5%B7%A5%E5%85%B7)
-    - [高阶效率工具](#%E9%AB%98%E9%98%B6%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7)
+- [协作基础技能](#%E5%8D%8F%E4%BD%9C%E5%9F%BA%E7%A1%80%E6%8A%80%E8%83%BD)
+  - [基础协作技能](#%E5%9F%BA%E7%A1%80%E5%8D%8F%E4%BD%9C%E6%8A%80%E8%83%BD)
+  - [基础协作工具](#%E5%9F%BA%E7%A1%80%E5%8D%8F%E4%BD%9C%E5%B7%A5%E5%85%B7)
+- [常用服务](#%E5%B8%B8%E7%94%A8%E6%9C%8D%E5%8A%A1)
+  - [必备服务](#%E5%BF%85%E5%A4%87%E6%9C%8D%E5%8A%A1)
+  - [常用小工具](#%E5%B8%B8%E7%94%A8%E5%B0%8F%E5%B7%A5%E5%85%B7)
+  - [高阶效率工具](#%E9%AB%98%E9%98%B6%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7)
+- [CHANGELOG](#changelog)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## 协作基础技能
 
-以下为协作基础技能，开始协作前的这段时间，希望你能尽快自学上手。开始协作前越早玩转，正式协作后认知负荷越小：
+### 基础协作技能
+
+以下为安人团队基础协作技能，开始协作前的这段时间，希望你能尽快自学上手。开始协作前越早玩转，正式协作后认知负荷越小。
 
 - Markdown 写作（**必须掌握**）
+	- 内部文档基本为 MarkDown 格式，拒绝使用 word  文档内部交流
 	- 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
-	- MarkDown 编辑器推荐使用 [Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/) (MarkDown 编辑器有很多，建议优先使用前两个，或其它支持 GitHub 渲染样式且你用得顺手的)
+	- MarkDown 编辑器推荐见下文「入职基础工具」清单
 - [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）
-	- [通过客户端提交 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
+	- [通过客户端同步 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
 	- 查看文件修订记录
 	- [使用 Issues 进行讨论](https://guides.github.com/features/issues/)
 	- [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
@@ -35,29 +40,45 @@
 	- [如何提高创作型任务的效率？（Mac版） - 阳志平的网志](http://www.yangzhiping.com/psy/mac.html)
 	- [Mac入门笔记（1）：开机ABC - 阳志平的网志](http://www.yangzhiping.com/tech/mac1.html)
 	- [Mac效率手册 - 阳志平的网志](http://www.yangzhiping.com/tech/mac.html)
-- 科学上网（**必备技能**），科学上网方式有很多，你先检索一下？建议优先选择付费的服务
 - [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.qiniudn.com/share/TipsGoogleSearch.jpg)
-- 使用 [Zotero ](https://www.zotero.org/) 收集、阅读、共享论文&网页&PDF 等研究资料：
+- 用 [WOOP Goal-setting](https://characterlab.org/goal-setting#) 增强自己的行动力
+- （教研类同事需掌握）使用 [Zotero](https://www.zotero.org/) 收集、阅读、共享论文&网页&PDF 等研究资料：
 	- 常用操作见 [Zotero文献管理 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero)
 	- 新手尤其注意按 [Zotero（1）：文献管理软件Zotero基础及进阶示范 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero1.html) 设置 Dropbox 保存文档，或参考 [sync [Zotero Documentation]](https://www.zotero.org/support/sync) 最后一个组块的建议，设置第三方云盘保存文档，要不你的存储空间会很快满的……
-- 用 [WOOP Goal-setting](https://characterlab.org/goal-setting#) 增强自己的行动力
-- [GitBook](http://help.gitbook.com/) 基础使用（非必须掌握）
-	- GitHub 仓库内容发布为 GitBook 形式
-	- 给 GitBook 添加评论插件
-	- 将 GitBook 内容导出为 PDF 文档
+
+
+### 基础协作工具
+
+以下工具，请尽快安装到你的工作电脑中：
+
+- **内部 IM 工具**：
+	- 内部沟通使用[企业微信](https://work.weixin.qq.com/?from=qyh_redirect#indexDownload)，请先装好桌面客户端和手机 App，然后等待对接同事邀请你加入团队
+	- 加入后，请在一天内设置企业微信接受企业邮消息
+- **MarkDown 编辑器**：推荐使用 [Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/) (MarkDown 编辑器有很多，建议优先使用前两个，或其它支持 GitHub 渲染样式且你用得顺手的)
+- **GitHub 客户端**：
+  - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
+  - 安装不了，你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)，或直接用 git 
+- **科学上网工具**：工作常需使用 google 产品，这需科学上网才能使用，建议优先选择付费的科学上网服务
+	- 付费的比如 [CloudSS](https://en.cloudss.me/cart.php?gid=1)，推荐季度套餐，如果自己用得不多可以 2 人合买
+	- 无法付费前可以先用一些免费的付费先凑合，比如 [VPN Plus on the Mac App Store](https://itunes.apple.com/us/app/vpn-plus/id1202726435?mt=12)
+- **内部云盘**：
+	- 内部用亿方云共享多媒体文件，请安装[ V2 版本客户端](https://www.fangcloud.com/home/download)
+	- 并把常用文件夹同步到本地，以便及时更新共享文件给队友
 
 
 ## 常用服务
 
-以下是助你高效工作的一些服务，非必须掌握。**建议你基本熟悉上述技能后，再抽 5 分钟通览下文**，了解大概有哪些服务，需要用时再来取用即可。
+以下是你在安人团队做非开发工作，各情境下推荐使用的服务，非必须掌握。**建议你基本熟悉上述技能后，再抽 5 分钟通览下文**，了解大概有哪些服务，需要用时再来取用即可。
 
 所列服务大多有很多供应商，所提具体服务不免带个人喜好，仅作参考。你选择解决自己问题的就好。
 
 特别提醒：请尊重知识产权，支持正版。 # 少吃两顿大餐就能买下大部分了啊喂！
 
+
+
 ### 必备服务
 
-- MarkDown 本地编辑器：[Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/)
+
 - 快速复制网页标题及链接：
 	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
 	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
@@ -77,10 +98,10 @@
   - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
   - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
   - [10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
-- 在桌面录制 gif ：[Cockos Incorporated | LICEcap](http://www.cockos.com/licecap/)
-
 
 ### 常用小工具
+
+
 
 - WorkFlowy ：[WorkFlowy - organize your brain](https://chrome.google.com/webstore/detail/workflowy/koegeopamaoljbmhnfjbclbocehhgmkm?utm_source=chrome-ntp-icon)，使用技巧见 [卡片助力输入输出，工具我选 WorkFlowy | ishanshan's blog](http://ishanshan.top/selfedu/HbOutputOwetoWorkFlowy.html)
 - MarkDown 周边
@@ -89,10 +110,11 @@
 	- 以幻灯的形式播放 MarkDown 文档： [Marp - Markdown Presentation Writer](https://yhatt.github.io/marp/)
 	- 给 MarkDown 文档生成目录：[thlorenz/doctoc: Generates table of contents for markdown files inside local git repository. Links are compatible with anchors generated by github or other sites.](https://github.com/thlorenz/doctoc)
 	- 把表格转化为 MarkDown 格式：[CSV to Markdown Table Generator — Donat Studios](https://donatstudios.com/CsvToMarkdownTable)
+	- 把 MarkDown 文档以电子书的形式发布 ：[GitBook](http://help.gitbook.com/) ，常用以下操作
+		- GitHub 仓库内容发布为 GitBook 形式
+		- 给 GitBook 添加评论插件
+		- 将 GitBook 内容导出为 PDF 文档
 - GitHub 周边
-	- GitHub 客户端：
-	  - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
-	  - 你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
 	- 在网页上便捷浏览 GitHub repo ：[buunguyen/octotree: Code tree for GitHub](https://github.com/buunguyen/octotree)
 	- 及时知晓多个仓库动态：[Where work happens | Slack](https://slack.com/)
 - CLI : [Downloads - iTerm2 - Mac OS Terminal Replacement](http://www.iterm2.com/downloads.html) ，建议按这里配置主题 ：[iTerm2 + Oh My Zsh + Solarized color scheme + Meslo powerline font + [Powerlevel9k] - (macOS)](https://gist.github.com/kevin-smets/8568070)
@@ -104,6 +126,7 @@
 - 浏览器快捷键插件：
 	- chrome：[Vimium - Chrome Web Store](https://chrome.google.com/webstore/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en-US)
 	- Firefox ：[VimFx :: Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/addon/vimfx/)
+- 在桌面录制 gif ：[Cockos Incorporated | LICEcap](http://www.cockos.com/licecap/)
 - 即时投票并呈现投票结果：[Straw Poll - Instant, Real-Time Polls](http://www.strawpoll.me/)
 - 取色器
   - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)
@@ -122,7 +145,7 @@
 
 ## CHANGELOG
 
-
+- 180314 闪闪重构组块、增补链接
 - 180210 闪闪增补 WorkFlowy 使用技巧、 zoom & slack
 - 180205 闪闪增补 zotero 第三方存储方案建议
 - 171231 闪闪增补 zotero 教程，亿方云， video speed control & iTerm2

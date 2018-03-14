@@ -29,7 +29,7 @@
 	- 内部文档基本为 MarkDown 格式，拒绝使用 word  文档内部交流
 	- 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
-	- MarkDown 编辑器推荐见下文「入职基础工具」清单
+	- MarkDown 编辑器推荐见下文「基础协作工具」清单
 - [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）
 	- [通过客户端同步 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
 	- 查看文件修订记录

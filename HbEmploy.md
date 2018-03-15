@@ -56,7 +56,7 @@
 * [雷军：创业公司招人与留人的方法](https://mp.weixin.qq.com/s?__biz=MjM5MzkwMzk2MA==&mid=2649940379&idx=3&sn=4227d384006d7fba431ec7376682e3fb&chksm=be89a5ac89fe2cbab5f69a0018d702f233a83552d3bca61f39b85d478e5c0dea77c533a8aa55&mpshare=1&scene=1&srcid=0814eY38kvs2RX1w2eZqzcoV&rd2werd=1#wechat_redirect)
 * [校招季来袭，这5个维度教你轻松找到高潜人才！](http://mp.weixin.qq.com/s?__biz=MjM5Mjk2MDY2MA==&mid=2656484011&idx=2&sn=e37f187f55392ece2dfce9dbd1dca21c&chksm=bd3c43508a4bca46e9f05b7746ff5e1bd013011154a1096ca21348c34cb14d76d082c8bec5e3&mpshare=1&scene=1&srcid=1116CFIzxjWnp0WF9gTyGfkc#rd)
 * [罗永浩关于创业公司如何挖到牛人的清单 |【经纬低调指南】](https://mp.weixin.qq.com/s?__biz=MzA3ODk5OTEzOA==&mid=2962115273&idx=1&sn=70c8f974794ba120c0740b4c676b9eea&chksm=aac0d1c49db758d2dcd2f29b2afd9e7f9ea93320f70870d7010710c0c1a5fe374ee21eda771e&mpshare=1&scene=1&srcid=0612pEwpUfYO17w9IYTd1h4b&rd2werd=1#wechat_redirect)
-
+* [招聘平台选择建议及招聘文案参考](HbAttractCandidate)
 
 ### 面试
 

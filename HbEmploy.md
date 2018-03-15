@@ -112,6 +112,7 @@
   
 ### 留人
 
+- [张一鸣：为什么BAT挖不走我们的人才？](https://mp.weixin.qq.com/s?__biz=MjM5ODAxODQ0MA==&mid=2651109689&idx=1&sn=c3d0dd774e1791849404b165ab408242&chksm=bd2135de8a56bcc8a4269713f46897d731d2d46f22239ad585e85666cd398eee2863680d3630&mpshare=1&scene=1&srcid=0310acT6sLuyhevNRAlmlJOa&rd2werd=1#wechat_redirect)
 
 ## CHANGELOG 
 

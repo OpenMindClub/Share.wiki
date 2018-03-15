@@ -64,6 +64,10 @@
 - **内部云盘**：
 	- 内部用亿方云共享多媒体文件，请安装 [亿方云 V2 版本客户端](https://www.fangcloud.com/home/download)
 	- 待对接同事邀请你加入团队后，尽快把常用文件夹同步到本地，以便及时更新共享文件给队友
+- 浏览器：[谷歌浏览器 Mac 版](http://rj.baidu.com/soft/detail/25718.html?ald)
+- 输入法：[搜狗输入法 for Mac](https://pinyin.sogou.com/mac/)
+- 文件解压程序：[The Unarchiver | Top Free Unarchiving Software for macOS](https://theunarchiver.com/)
+- 论文阅读程序，用于阅读部分中文论文：[ CAJViewer](http://cajviewer.cnki.net/download.html)
 
 
 ## 常用服务
@@ -82,7 +86,7 @@
 - 快速复制网页标题及链接：
 	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
 	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
-- 图床：[七牛云](https://www.qiniu.com/) / [适用于 Dropzone 3的七牛上传工具 | Kyleduo's blog!](https://blog.kyleduo.com/2017/02/27/qiniu-upload-for-dropzone/) / [图床神器 iPic | Toolinbox](https://toolinbox.net/iPic/) 
+- 图床：[七牛云](https://www.qiniu.com/) + [适用于 Dropzone 3的七牛上传工具 | Kyleduo's blog!](https://blog.kyleduo.com/2017/02/27/qiniu-upload-for-dropzone/) / [图床神器 iPic | Toolinbox](https://toolinbox.net/iPic/) 
 - 全网页截图：[Awesome screenshot](https://www.awesomescreenshot.com/)
 - Text Expansion App for Mac：[aText - Typing accelerator - Text macro utility for Mac.](https://www.trankynam.com/atext/)
 - 管理桌面窗口：[Spectacle](https://www.spectacleapp.com/)
@@ -145,6 +149,7 @@
 
 ## CHANGELOG
 
+- 180315 闪闪增补基础协作工具
 - 180314 闪闪重构组块、增补链接
 - 180210 闪闪增补 WorkFlowy 使用技巧、 zoom & slack
 - 180205 闪闪增补 zotero 第三方存储方案建议

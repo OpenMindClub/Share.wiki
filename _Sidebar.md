@@ -44,6 +44,7 @@
 	- [张罗项目启动会](HbHostProjectStartupMeeting)
 	- [张罗常规共创会议](HbHostCollaborateMeeting)
 	- [张罗对外的小型交流活动](HbHostActivity)
+	- [七牛云在线处理图片指南](Hb7niuImageEditOnline)
 	- [快速调取电脑本地资源](HbFindResEfficientlyPC)
 - 规约
 	- [文章编辑检查清单](HbEditorChecklist)

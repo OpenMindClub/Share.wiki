@@ -143,12 +143,30 @@
 
 ## 拓展阅读
 
+- 职场中最重要的技能是什么？如何看待自己的职位能成长更快？且看[从校园到职场 - 技能与职位](http://mp.weixin.qq.com/s/cvof5hcA7ey60tt_XfaGGw)。
 - 职场新人如何快速成长？且看 [新人七法 - 阳志平的网志](http://www.yangzhiping.com/psy/ways.html)
 - 成年人毕业离校后，如何设计给自己的终身教育？且看 [给自己的教育 - 阳志平的网志](http://www.yangzhiping.com/psy/self-edu.html)
 - 职场快速进阶心法，且看 https://github.com/OpenMindClub/Share/wiki/HbWorkStyleAdvanced
+- 如何提出好问题？
+	- [从校园到职场 - 提问与交流](http://mp.weixin.qq.com/s/QXEg4oK48G0X-AV3X9c2NQ)
+	- [再谈职场沟通](https://mp.weixin.qq.com/s/WI-rFdNOQjRfcwnXNFYx9g)
+	- [提问的艺术 - 简书](https://www.jianshu.com/p/2a6b44760528)
+	- [提问的技术 - 简书](https://www.jianshu.com/p/f5474feaa192)
+- 怎样的实习心态更妥当？
+	- [☆实习生的残酷世界 - 简书](https://www.jianshu.com/p/11ee104460e2)
+	- [从校园到职场之一 -说说实习这点事](http://mp.weixin.qq.com/s/ngxT7ZDtPE_Yx9ZWyi3TZA)
+
+
+
+
+
+
+
+
 
 ## CHANGELOG 
 
+- 180320 闪闪增补老阳给的资料
 - 180303 闪闪从内部仓库迁移到公开库
 - 151207 闪闪创建，同事陆续增补
 

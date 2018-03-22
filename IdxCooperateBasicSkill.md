@@ -95,13 +95,7 @@
 - 语音转写：[讯飞听见 – 高效,准确的语音转写服务平台](http://www.iflyrec.com/)
 - 减缓眼疲劳：[f.lux: software to make your life better](https://justgetflux.com/)
 - 调节网页视频播放速率的浏览器插件：[Video Speed Controller - Chrome 网上应用店](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
-- 免费高清图片网站，使用图片注意不要侵犯别人的知识产权
-  - [Free stock photos · Pexels](https://www.pexels.com/)
-  - [Free Stock Photos · Search 40+ sites with LibreStock](http://librestock.com/)
-  - [免费图片 - Pixabay](https://pixabay.com/)
-  - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
-  - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
-  - [10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
+
 
 ### 常用小工具
 
@@ -132,14 +126,10 @@
 	- Firefox ：[VimFx :: Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/addon/vimfx/)
 - 在桌面录制 gif ：[Cockos Incorporated | LICEcap](http://www.cockos.com/licecap/)
 - 即时投票并呈现投票结果：[Straw Poll - Instant, Real-Time Polls](http://www.strawpoll.me/)
-- 取色器
-  - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)
-  - [RGB颜色对照表](http://tool.oschina.net/commons?type=3)
-  - [RGB颜色查询对照表_颜色代码表_颜色的英文名称大全](http://rgb.phpddt.com/)
 - 词云
   - [器·在线文字云生成工具-Data Visualization](http://datavisual.lofter.com/post/40cf3a_2b31e94)
   - [关键词效果图片生成器？ - 知乎](https://www.zhihu.com/question/21128950)
-- 做简单海报：[在线设计工具,简单,快速,轻松完成在线设计,2016最好的在线设计网站-创客贴](https://www.chuangkit.com/dc.html)
+- 如何快速找图、编辑、插图？且看 [图片处理指南](HbImage) 。
 
 ### 高阶效率工具
 
@@ -149,6 +139,7 @@
 
 ## CHANGELOG
 
+- 180322 闪闪把图片处理相关资料迁移到 [HbImage](HbImage)
 - 180315 闪闪增补基础协作工具
 - 180314 闪闪重构组块、增补链接
 - 180210 闪闪增补 WorkFlowy 使用技巧、 zoom & slack

@@ -46,7 +46,7 @@
 	* 示例：
 		* 在浏览器输入 http://pics.ibrainbaby.cn/o_90.jpg?imageView2/2/w/1000|imageslim|imageInfo
 		* 返回：{"size":27719,"format":"jpeg","width":1000,"height":667,"colorModel":"ycbcr"}
-
+* 建议把下述 3 个常用参数设为输入法常用短语，以便直接调用：[怎样使用自定义短语？ - 搜狗输入法](https://pinyin.sogou.com/help.php?list=1&q=9) 。
 
 更多参数使用可见 [图片高级处理 - 七牛开发者中心](https://developer.qiniu.com/dora/manual/1270/the-advanced-treatment-of-images-imagemogr2)。
 
@@ -88,5 +88,6 @@
 
 ## CHANGELOG 
 
+- 180322 闪闪增加输入法常用短语编辑技巧
 - 180316 闪闪创建
 

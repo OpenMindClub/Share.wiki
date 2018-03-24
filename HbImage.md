@@ -38,7 +38,7 @@
 
 ## 如何修图
 
-- 如果你已确定要把某张图插入文中，在线快捷编辑方式见 [Hb7niuImageEditOnline](Hb7niuImageEditOnline.md)
+- 如果你已确定要把某张图插入文中，快捷编辑和插入方式见 [Hb7niuImageEditOnline](Hb7niuImageEditOnline.md)
 - 取色器
   - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)
   - [RGB颜色对照表](http://tool.oschina.net/commons?type=3)

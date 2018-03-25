@@ -65,12 +65,12 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 
 + 对具体代码/文字，到同学的 commit log 中对具体代码行进行增补、评注，比如 [update verify_number · Vwan/Py101-004@0718652](https://github.com/Vwan/Py101-004/commit/07186529bce9124065b597d7bd5b12a56aeb42d7)。
 + 然后将同学的 commit history 页面（进入方式如下图）链接附到你提交作业 issue 中，以便你楼上同学知道：
-	
+
 	![reviewsample1.png](http://cardstatic.openmindclub.com/share/reviewsample1.png)
-	
+
 	点击 commit 即可进入  commit history 页面：
-	
-	![](http://openmindclub.qiniudn.com/ReviewSample6.png)
+
+	![](http://openmindclub.zoomquiet.top/ReviewSample6.png)
 
 当然此处提醒一下：如果你不想错过同学给你的反馈，请一定开通邮件接收 GitHub 消息。配置方式详见：[HbGitHubNotifyStu](HbGitHubNotifyStu)。
 
@@ -79,23 +79,23 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 + 方式一：
 	1. 点击同学仓库具体文件（比如代码、教程等）的右上角 `history` 按钮：
 		![reviewsample3.png](http://cardstatic.openmindclub.com/share/reviewsample3.png)
-	
+
 	2. 进入该文件历史改动页面，点击你想查看的 commit 信息：
 		![reviewsample4.png](http://cardstatic.openmindclub.com/share/reviewsample4.png)
-	
+
 	3. 即可进入文件改动页面进行评注：
 		![reviewsample5.png](http://cardstatic.openmindclub.com/share/reviewsample5.png)
 + 方式二：
 	1. 点击同学仓库首页 `commit` 按钮：
 		![reviewsample1.png](http://cardstatic.openmindclub.com/share/reviewsample1.png)
-	
+
 	2. 进入该仓库历史改动页面，点击你想查看的 commit 信息：
-	
+
 		![](http://cardstatic.openmindclub.com/share/reviewsample2.png)
-	
+
 	3. 即可进入文件改动页面进行评注：
 		![reviewsample5.png](http://cardstatic.openmindclub.com/share/reviewsample5.png)
-	
+
 
 除了相互反馈的方式，还有即时交流，比如当面/视频交流。
 
@@ -112,7 +112,7 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 
 
 
-## CHANGELOG 
+## CHANGELOG
 
 - 170816 闪闪增补 commit history 页面
 - 170814 闪闪增补如何给同学代码评注
@@ -120,4 +120,3 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 - 170801 卓璇修订
 - 170303 闪闪修订细节为通用版本
 - 170306 云嫱迁移自 Py 仓库创建
-

@@ -37,7 +37,7 @@
 	- [如何提高创作型任务的效率？（Mac版） - 阳志平的网志](http://www.yangzhiping.com/psy/mac.html)
 	- [Mac入门笔记（1）：开机ABC - 阳志平的网志](http://www.yangzhiping.com/tech/mac1.html)
 	- [Mac效率手册 - 阳志平的网志](http://www.yangzhiping.com/tech/mac.html)
-- [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.qiniudn.com/share/TipsGoogleSearch.jpg)
+- [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.zoomquiet.top/share/TipsGoogleSearch.jpg)
 - 用 [WOOP Goal-setting](https://www.characterlab.org/woop) 增强自己的行动力
 - （教研类同事需掌握）使用 [Zotero](https://www.zotero.org/) 收集、阅读、共享论文&网页&PDF 等研究资料：
 	- 常用操作见 [Zotero文献管理 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero)
@@ -76,7 +76,7 @@
 - **MarkDown 编辑器**：推荐使用 [Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/) (MarkDown 编辑器有很多，建议优先使用前两个，或其它支持 GitHub 渲染样式且你用得顺手的)
 - **GitHub 客户端**：
   - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
-  - 安装不了，你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)，或直接用 git ，实在不行先用网页版凑合也成 
+  - 安装不了，你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)，或直接用 git ，实在不行先用网页版凑合也成
 - **科学上网工具**：工作常需使用 google 产品，这需科学上网才能使用，建议优先选择付费的科学上网服务
 	- 付费的比如 [CloudSS](https://en.cloudss.me/cart.php?gid=1)，推荐季度套餐，如果自己用得不多可以 2 人合买
 	- 无法付费前可以先用一些免费的服务先凑合，比如 [VPN Plus on the Mac App Store](https://itunes.apple.com/us/app/vpn-plus/id1202726435?mt=12)
@@ -161,5 +161,3 @@
 - 161124 珊珊增补图片
 - 161120 闪闪增补常用服务版块
 - 161023 闪闪创建
-
-

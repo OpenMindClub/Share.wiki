@@ -83,7 +83,7 @@ GitBook 是呈现你作品的好工具。你可用 Markdown 来编排内容，�
 
 GitBook Account Setting > GitHub > With access to private repositories ，然后按着提示授权就好：
 
-![](http://openmindclub.qiniudn.com/share/HbGitBookSettingPrivateRepo.png)
+![](http://openmindclub.zoomquiet.top/share/HbGitBookSettingPrivateRepo.png)
 
 
 ### 如何添加新内容？    

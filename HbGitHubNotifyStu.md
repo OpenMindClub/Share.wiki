@@ -74,7 +74,7 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 - 以会话方式收到，而非每个 Issue comment 都为单独的一封邮件
 - 收到 GitHub writer002 邮件能汇总到某个地方，空闲时可集中查阅处理，不会挤爆收件箱干扰正常工作，如图：
 
-![](http://openmindclub.qiniudn.com/share/GitHubNotification1.png)
+![](http://openmindclub.zoomquiet.top/share/GitHubNotification1.png)
 
 ### 所需条件
 
@@ -87,10 +87,10 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 
 1. 进入仓库选择 `watching`，如图：
-![](http://openmindclub.qiniudn.com/share/GitHubNotification0.jpg)
+![](http://openmindclub.zoomquiet.top/share/GitHubNotification0.jpg)
 
 2. 进入 settting ->[notification center](https://github.com/settings/notifications)，勾选 Participating 和 Watching 选项如图示：
-![](http://openmindclub.qiniudn.com/share/GitHubNotification2.png)
+![](http://openmindclub.zoomquiet.top/share/GitHubNotification2.png)
 
 好，这下只收到和自己紧密相关的 email 通知，但能在 https://github.com/notifications 看到所有自己 `watching` 仓库的动态了。
 

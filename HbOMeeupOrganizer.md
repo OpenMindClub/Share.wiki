@@ -82,7 +82,7 @@
 2. 活动开始前 5 天，发起人需在课程/部落仓库发布活动预告，招呼本地区人员报名。内容要求和示例参考[活动预告 Issue 规约](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer#1-%E4%BA%92%E5%8A%A9%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D-issue-%E5%8F%91%E5%B8%83%E8%A7%84%E7%BA%A6)。
 3. 活动所用水牌见 http://pan.baidu.com/s/1hr1DzU0 （密码:y9f8），打开 psd 或 ppt 文件，插入有本地特色的图片作为背景，类似下图，就可以做出本地活动的水牌啦。请提前打印好带到活动现场。
 
-	![](http://openmindclub.qiniudn.com/share/OMeetupPost)
+	![](http://openmindclub.zoomquiet.top/share/OMeetupPost)
 
 
 ### 活动现场

@@ -14,7 +14,7 @@
 ## 进阶任务（选做）
 
 1. 求解以下函数相对 x 的导数：
-![](http://openmindclub.qiniudn.com/DL101_startuptask.png)
+![](http://openmindclub.zoomquiet.top/DL101_startuptask.png)
 2. 向量化 (vectorization) 计算是科学计算中必备的技巧。调研 Python 的 numpy 库中「向量化」的概念。熟悉概念之后，使用标准正态分布生成一个 100 元素的数组（以 0 为均值），用向量化方法将这个数组中 < 0 的元素设置成 0. 
 
 如果你打算参与本期课程，快快练起来吧！若你十一期间已有安排（外出旅游等），请你在假期前完成入学任务，以便届时顺利入学。如有困难，可参照 http://openmind.mikecrm.com/7H2vih 中的预习建议，补足相应基础，再尝试挑战。

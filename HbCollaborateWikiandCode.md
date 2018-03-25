@@ -11,17 +11,17 @@ GitHub  wiki 适合积累需复用、持续改动的文字成果，加之有 sid
 1. 进入仓库 wiki 界面，创建 wiki home page（如下图）。如果菜单栏没有 wiki 选项，需先到[菜单栏最右的 setting 处，勾选 wiki ](http://cardstatic.openmindclub.com/share/githubsettingadvice.png)。
 
 
-	![wikicreate.png](http://cardstatic.openmindclub.com/share/wikicreate.png)
+	![wikicreate.png](http://cardstatic.openmindclub.com/share/wikicreate.png?imageView2/2/w/1000/format/jpg|imageMogr2/size-limit/100k!)
 
 
 
-	![wikicreatehomepage.png](http://cardstatic.openmindclub.com/share/wikicreatehomepage.png)
+	![wikicreatehomepage.png](http://cardstatic.openmindclub.com/share/wikicreatehomepage.png?imageView2/2/w/1000/format/jpg|imageMogr2/size-limit/100k!)
 
 2. 创建 wiki sidebar :
 
 	![wikicreatesidebar.png](http://cardstatic.openmindclub.com/share/wikicreatesidebar.png?imageView2/2/w/300)
 
-	![wikicreatesidebarpage.png](http://cardstatic.openmindclub.com/share/wikicreatesidebarpage.png)
+	![wikicreatesidebarpage.png](http://cardstatic.openmindclub.com/share/wikicreatesidebarpage.png?imageView2/2/w/1000/format/jpg|imageMogr2/size-limit/100k!)
 
 至此，wiki 初始化已完成。你可以在网页继续完善 wiki，但难免遇到网络不稳、保存不上。如果你不想哪天冷不丁白费了功夫，那就在本地编辑这些内容，再同步到云端吧~
 
@@ -45,7 +45,7 @@ GitHub  wiki 适合积累需复用、持续改动的文字成果，加之有 sid
 
 3. 打开  `_Sidebar.md`  文档，更新 sidebar 内容，让你的项目资源一目了然。比如：
 
-	![wikisamplesidebar1.png](http://cardstatic.openmindclub.com/share/wikisamplesidebar1.png)
+	![wikisamplesidebar1.png](http://cardstatic.openmindclub.com/share/wikisamplesidebar1.png?imageView2/2/w/1000/format/jpg|imageMogr2/size-limit/100k!)
 
 
 	如看不清上述图片，可点击图片右键选择`在新标签打开`，查看大图。
@@ -62,5 +62,6 @@ GitHub  wiki 适合积累需复用、持续改动的文字成果，加之有 sid
 
 ## CHANGELOG 
 
+- 180325 闪闪更改图片质量
 - 171207 闪闪创建
 

@@ -26,7 +26,7 @@
 	- 内部文档基本为 MarkDown 格式，拒绝使用 word  文档内部交流
 	- 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
-	- MarkDown 编辑器推荐见下文「基础协作工具」清单
+	- MarkDown 编辑器推荐见下文工具推荐
 - [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）
 	- [通过客户端同步 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
 	- 查看文件修订记录
@@ -46,7 +46,6 @@
 ## 工具推荐
 
 安人集团协作系统和机制对很多伙伴来说都比较新鲜，你刚开始可能觉得认知负荷超大，可随着上身的内隐模式越来越多，你将越发觉得其优雅高效。
-
 一般来说，你会经历这三个阶段：
 
 * 第一级：存活

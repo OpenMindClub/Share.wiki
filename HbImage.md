@@ -22,6 +22,7 @@
 
   - [Free stock photos · Pexels](https://www.pexels.com/)
   - [Free Stock Photos · Search 40+ sites with LibreStock](http://librestock.com/)
+  - [免版税高品质素材照片 | 500px Marketplace](https://marketplace.500px.com/)
   - [免费图片 - Pixabay](https://pixabay.com/)
   - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
   - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
@@ -39,6 +40,7 @@
 ## 如何修图
 
 - 如果你已确定要把某张图插入文中，快捷编辑和插入方式见 [Hb7niuImageEditOnline](Hb7niuImageEditOnline.md)
+- [Smart Resize - 最智能的在线批量图片裁剪工具](https://www.smartresize.com/zh-cn)支持智能裁剪、识别人脸关键点、压缩图片大小。
 - 取色器
   - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)
   - [RGB颜色对照表](http://tool.oschina.net/commons?type=3)
@@ -55,5 +57,6 @@
 
 ## CHANGELOG 
 
+- 180404 闪闪增补 Smart Resize
 - 180322 闪闪创建
 

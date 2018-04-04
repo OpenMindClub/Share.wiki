@@ -35,6 +35,7 @@
 
 	![](http://pics.ibrainbaby.cn/o_90.jpg?imageView2/2/w/1000|imageslim|roundPic/radius/50)
 
+* 转化图片格式：`/format/<Format>` ，Format 取值范围为 jpg，gif，png，webp 。必须接在上述任一参数后使用，不支持直接使用。
 
 ### 编辑技巧
 
@@ -86,6 +87,7 @@
 
 ## CHANGELOG 
 
+- 180331 闪闪增加转化图片的参数
 - 180322 闪闪增加输入法常用短语编辑技巧
 - 180316 闪闪创建
 

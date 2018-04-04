@@ -18,6 +18,8 @@
 	- [报道写作手册-志愿者](https://github.com/OpenMindClub/Share/wiki/HbActivityReport4Volunteer)
 	- [各地活动空间清单](IdxOfflineSpace)`欢迎一起增补`
 - 课程资料
+   - 信息分析
+      - [预约表单](http://openmind.mikecrm.com/OHkk5zt)
 	- 认知写作学
 		- [预习建议](SuggestionWriterCoursePreview)
 		- 	[预约表](http://openmind.mikecrm.com/jiNem7u)
@@ -29,6 +31,7 @@
 		- [预习建议](SuggestionDeepLearning101Preview)
 		- [预约表](http://openmind.mikecrm.com/TlVZ3XB)
 	- [像黑客一样创作预约表](http://openmind.mikecrm.com/sVE4SL)
+
 
 
 ## 安人团队共创指南

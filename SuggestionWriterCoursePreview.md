@@ -38,7 +38,7 @@
 
 课程信息含量非常大，建议你开始养成固定的阅读、写作习惯，开课后每周至少预留 10h 空闲时间，以便顺利进入学习状态哦~
 
-认知写作学课程将是一段充满挑战与惊喜的旅程，预约课程请点：http://openmind.mikecrm.com/oPflvJ
+认知写作学课程将是一段充满挑战与惊喜的旅程，预约课程请点：http://cogwriter.openmindclub.com/
 
 ## CHANGELOG 
 

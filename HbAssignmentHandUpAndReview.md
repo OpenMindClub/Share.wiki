@@ -106,9 +106,7 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 除了在任务提交 Issue 中查看学友输出，你还可以通过以下方式了解学友输出动态：
 
 1. watching 你感兴趣的学友仓库，选择你舒适的方式接收他们的动态：[Managing notification delivery methods - User Documentation](https://help.github.com/articles/managing-notification-delivery-methods/)
-2. 从 Dashboard (地址一般为 https://github.com/orgs/YourOrg/dashboard) 的信息流中查看，比如
-
-	![](http://p1.bqimg.com/567571/875d1026bf62f228.png)
+2. 从 Dashboard (地址一般为 https://github.com/orgs/YourOrg/dashboard) 的信息流中查看，比如https://github.com/orgs/OpenMindClub/dashboard
 
 
 
@@ -120,3 +118,5 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 - 170801 卓璇修订
 - 170303 闪闪修订细节为通用版本
 - 170306 云嫱迁移自 Py 仓库创建
+
+

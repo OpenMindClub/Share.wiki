@@ -20,6 +20,7 @@
 - 课程资料
    - 信息分析
       - [预约表单](http://openmind.mikecrm.com/OHkk5zt)
+      - [预习建议](https://github.com/OpenMindClub/Share/wiki/SuggestionMICoursePreview)
 	- 认知写作学
 		- [预习建议](SuggestionWriterCoursePreview)
 		- 	[预约表](http://openmind.mikecrm.com/jiNem7u)

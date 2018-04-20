@@ -1,6 +1,5 @@
 
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # 第一级：存活 | 安人集团简明 GitHub 练级攻略
 
@@ -31,6 +30,9 @@
     - [邮箱被 GitHub 消息炸了咋办？](#%E9%82%AE%E7%AE%B1%E8%A2%AB-github-%E6%B6%88%E6%81%AF%E7%82%B8%E4%BA%86%E5%92%8B%E5%8A%9E%EF%BC%9F)
     - [如何了解同伴们在 GitHub 上的动态？](#%E5%A6%82%E4%BD%95%E4%BA%86%E8%A7%A3%E5%90%8C%E4%BC%B4%E4%BB%AC%E5%9C%A8-github-%E4%B8%8A%E7%9A%84%E5%8A%A8%E6%80%81%EF%BC%9F)
   - [CHANGELOG](#changelog)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 ## 能在 GitHub 网页上完成常规操作
 

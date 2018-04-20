@@ -26,7 +26,7 @@
 
 身体不是认知的外在，而是认知的本身；语言不是思想的外衣，而是思想本身。同样，工具不是思想的外在，而是思想本身。
 
-好工具是好思想的容器；好工具也会蕴含好知识，如专家的内隐模式。在信息分析课程，希望你放下 Word 等过往文字编辑工具，上手更 [高效优雅的创作工具](http://mp.weixin.qq.com/s?src=3&timestamp=1466828130&ver=1&signature=4bIKouMp*7CAXBxw2IwCJbwNeH6EBV5Yr*WYLvIbcoPq7EBdBkSLwXbHGSX4*t0oP34ZUuIRqyM*d0A*LpQK7Qg49DJ8J1Sr*-M4bBoC5AlMVdVI8WqJLlWTWmNglUUL4XtbTlagK3jS46pE9mR2OIcpq5hhPt7TXcpMNfGz0SU=) ：
+好工具是好思想的容器；好工具也会蕴含好知识，如专家的内隐模式。在信息分析课程，希望你放下 Word 等过往文字编辑工具，上手更高效优雅的创作工具。
 
 - Markdown 
   - 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)

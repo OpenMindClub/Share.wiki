@@ -48,10 +48,11 @@
 在开始你的信息分析之旅前，不妨试试下列小工具。
 
 - 科学上网工具
-
   搜索信息时，常需使用 google 产品，这需科学上网才能使用，建议优先选择付费的科学上网服务
   - 付费的比如 [CloudSS](https://en.cloudss.me/cart.php?gid=1)，推荐季度套餐，如果自己用得不多可以 2 人合买。
   - 无法付费前可以先用一些免费的服务先凑合，比如 [VPN Plus on the Mac App Store](https://itunes.apple.com/us/app/vpn-plus/id1202726435?mt=12)
+
+
 
 - 记录解决问题时检索过程
   - 安装 Tabs Outliner [Tabs Outliner - Chrome 网上应用店](https://chrome.google.com/webstore/detail/tabs-outliner/eggkanocgddhmamlbiijnphhppkpkmkl?hl=zh-CN) 插件。

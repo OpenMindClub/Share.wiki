@@ -30,7 +30,18 @@ GitHub 是安人集团内部协同、文档管理工具，也是开智学堂课�
 - **repository**
 	- 这是 GitHub 里最基础的元素，中文一般叫做「仓库」。 GitHub 是项目生发平台，一般来说，一个仓库就是一个项目资料的基本存储单位。比如你点击 https://github.com/OpenMindClub/tacofancy ，这就是这个项目仓库的首页。项目首页主要元素及作用如下 # 图丑了点凑合着看吧，看不下去你来重整一张嘛~
 
-		![hbgithub_repo_readme.png](http://cardstatic.openmindclub.com/share/hbgithub_repo_readme.png)
+		![hbgithub_repo_readme2.png](http://cardstatic.openmindclub.com/share/hbgithub_repo_readme2.png)
+		
+		- 1 GitHub logo: 点击直达 dashboard
+		- 2 搜索框：可搜索本仓库所有内容，包括改动记录
+		- 3 仓库全称
+		- 4 code/issues/pull request/project/wiki 导航栏
+		- 5 commit 记录：点击即可查看本仓库历次改动记录
+		- 6 本仓库文件夹
+		- 7 commit message：点击即可查看对应改动内容
+		- 8 本仓库最后更新时间 
+		- 9 fork 按钮
+		
 	- 仓库全称为 `账号/仓库名` ，比如 [OpenMindClub/tacofancy](https://github.com/OpenMindClub/tacofancy) 与 [sinker/tacofancy](https://github.com/sinker/tacofancy) ，虽然仓库名相同都是 `tacofancy` ，但这是两个不同的仓库，[OpenMindClub/tacofancy](https://github.com/OpenMindClub/tacofancy) 是 `OpenMindClub` 的仓库，[sinker/tacofancy](https://github.com/sinker/tacofancy) 是 `sinker` 的仓库。
 	- 你可以创建个人项目，也可以创建团队项目。也就是说，你可以把仓库建在个人账号下，也可以建在团队账号（organization）下。且这俩账号的仓库可以相互转移，看仓库全称就能判断这个仓库属于谁。
 	- 仓库可以设置为 `public`（公开，所有人都可以查看）或 `private`（私有，有特定权限才可访问）。私有需要付费。若仓库名字后边有 `private` 标志，那就是私有库；你把这样的仓库发给别人，别人没有登录或没有访问权限，就会显示 404 。

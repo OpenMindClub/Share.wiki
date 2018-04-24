@@ -33,6 +33,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+注意：以下操作都需在完成 [练级准备](https://github.com/OpenMindClub/Share/wiki/HbGitHub#%E7%BB%83%E7%BA%A7%E5%87%86%E5%A4%87) 后进行。
 
 ## 能在 GitHub 网页上完成常规操作
 
@@ -361,5 +362,6 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 
 ## CHANGELOG 
 
+- 180424 闪闪增补完图片和链接
 - 180418 闪闪创建
 

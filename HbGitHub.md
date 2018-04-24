@@ -85,10 +85,17 @@ GitHub 是安人集团内部协同、文档管理工具，也是开智学堂课�
 		- 切换到你想查看的 organization：
 			
 			![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom.png?imageView2/2/w/400)
-		- 进入查看：
+		- 进入 dashboard 页面：
 			
-			![hbgithub_dashboard_org.png](http://cardstatic.openmindclub.com/share/hbgithub_dashboard_org.png)
+			![hbgithub_dashboard_org2.png](http://cardstatic.openmindclub.com/share/hbgithub_dashboard_org2.png)
 	
+	
+			- 1 搜索框：搜索当前 organization 下的内容
+			- 2 dashboard 名字：说明现在查看的是哪块 dashboard
+			- 3 News Feed：当前 organization 或账号下的新动态
+			- 4 News Feed/pull requests/issues 导航栏：点击可进入查看这些模块
+			- 5 直达当前 organization 主页的入口
+			- 6 当前 organization 仓库列表：你可以在此查找该 organization 下你有访问权限的仓库
 	- 注意：请一定记住如何进入 dashboard 页面，因为你会经常用到。 # 记不住就直接添加到收藏夹吧！
 
 
@@ -127,6 +134,7 @@ GitHub 是安人集团内部协同、文档管理工具，也是开智学堂课�
 
 ## CHANGELOG 
 
+- 180424 闪闪更新图片
 - 180420 闪闪增补相关链接和图片
 - 180418 闪闪创建
 

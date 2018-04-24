@@ -1,3 +1,4 @@
+
 # 简明 GitHub 练级攻略 | 安人集团
 
 GitHub 是安人集团内部协同、文档管理工具，也是开智学堂课程常用的主题讨论、作业提交工具。如果你初次接触，面对满屏难以理解的按钮，估计有些发怵；甚至查阅官方教程 [GitHub Guides](https://guides.github.com/)、[GitHub Help](https://help.github.com/)，也依然满头雾水——里头各种操作不明觉厉，更别说对接上述俩场景啊。
@@ -13,6 +14,17 @@ GitHub 是安人集团内部协同、文档管理工具，也是开智学堂课�
 各级别进阶标准可参考 [安人集团协作技能自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit?usp=sharing)（需科学上网才可访问），希望这系列攻略能助你更快如鱼得水，跃入三级 ;-)
 
 在动身前，我需要给你一套行囊：
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+  - [行前忠告](#%E8%A1%8C%E5%89%8D%E5%BF%A0%E5%91%8A)
+  - [GitHub 世界的基本概念](#github-%E4%B8%96%E7%95%8C%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
+  - [练级准备](#%E7%BB%83%E7%BA%A7%E5%87%86%E5%A4%87)
+
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 ## 行前忠告
 

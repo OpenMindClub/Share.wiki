@@ -63,7 +63,7 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 
 ### 反馈方式
 
-+ 对具体代码/文字，到同学的 commit log 中对具体代码行进行增补、评注，比如 [update verify_number · Vwan/Py101-004@0718652](https://github.com/Vwan/Py101-004/commit/07186529bce9124065b597d7bd5b12a56aeb42d7)。
++ 对具体代码/文字，到同学的 commit log 中对具体内容行进行增补、评注，比如 https://github.com/OpenMindClub/tacofancy/commit/b7abb9a5edeab97a25b6aea76e638308bf3528fc 。
 + 然后将同学的 commit history 页面（进入方式如下图）链接附到你提交作业 issue 中，以便你楼上同学知道：
 
 	![reviewsample1.png](http://cardstatic.openmindclub.com/share/reviewsample1.png)
@@ -97,6 +97,10 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 		![reviewsample5.png](http://cardstatic.openmindclub.com/share/reviewsample5.png)
 
 
+注意：要点击 commit 或 commit message 信息，才能进入改动页面。点击文件夹或文件名，只能进入文件页面哦。
+
+![hbgithub_repo_history.png](http://cardstatic.openmindclub.com/share/hbgithub_repo_history.png)
+
 除了相互反馈的方式，还有即时交流，比如当面/视频交流。
 
 欢迎你自主发起活动互助交流，发起指南详见：[HbOMeeupOrganizer · OpenMindClub/Share Wiki](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer)。
@@ -112,6 +116,7 @@ Step 4. 最后，复制此页面链接地址到你要提交任务的仓库，新
 
 ## CHANGELOG
 
+- 180424 闪闪增补点击 commit message 和点击文件名的差异
 - 170816 闪闪增补 commit history 页面
 - 170814 闪闪增补如何给同学代码评注
 - 170803 闪闪修订细节

@@ -10,26 +10,26 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-  - [能在 GitHub 网页上完成常规操作](#%E8%83%BD%E5%9C%A8-github-%E7%BD%91%E9%A1%B5%E4%B8%8A%E5%AE%8C%E6%88%90%E5%B8%B8%E8%A7%84%E6%93%8D%E4%BD%9C)
-    - [增删改文档](#%E5%A2%9E%E5%88%A0%E6%94%B9%E6%96%87%E6%A1%A3)
-    - [创建文件夹](#%E5%88%9B%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9)
-    - [查看修改记录、添加评注](#%E6%9F%A5%E7%9C%8B%E4%BF%AE%E6%94%B9%E8%AE%B0%E5%BD%95%E3%80%81%E6%B7%BB%E5%8A%A0%E8%AF%84%E6%B3%A8)
-    - [及时得知队友的改动/评论动态](#%E5%8F%8A%E6%97%B6%E5%BE%97%E7%9F%A5%E9%98%9F%E5%8F%8B%E7%9A%84%E6%94%B9%E5%8A%A8%E8%AF%84%E8%AE%BA%E5%8A%A8%E6%80%81)
-  - [能快速找到要用的仓库](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E4%BB%93%E5%BA%93)
-  - [能快速找到要用的文件（web 版检索）](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E6%96%87%E4%BB%B6%EF%BC%88web-%E7%89%88%E6%A3%80%E7%B4%A2%EF%BC%89)
-    - [找某个仓库里的文件](#%E6%89%BE%E6%9F%90%E4%B8%AA%E4%BB%93%E5%BA%93%E9%87%8C%E7%9A%84%E6%96%87%E4%BB%B6)
-    - [找某个 org 下的文件](#%E6%89%BE%E6%9F%90%E4%B8%AA-org-%E4%B8%8B%E7%9A%84%E6%96%87%E4%BB%B6)
-  - [FAQ](#faq)
-    - [打开 GitHub 页面是 404 怎么办？](#%E6%89%93%E5%BC%80-github-%E9%A1%B5%E9%9D%A2%E6%98%AF-404-%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
-    - [如何解决版本冲突（fix conflict）？](#%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E7%89%88%E6%9C%AC%E5%86%B2%E7%AA%81%EF%BC%88fix-conflict%EF%BC%89%EF%BC%9F)
-    - [能回退到自己想要的版本？](#%E8%83%BD%E5%9B%9E%E9%80%80%E5%88%B0%E8%87%AA%E5%B7%B1%E6%83%B3%E8%A6%81%E7%9A%84%E7%89%88%E6%9C%AC%EF%BC%9F)
-    - [如何在 GitHub 上进行主题交流？](#%E5%A6%82%E4%BD%95%E5%9C%A8-github-%E4%B8%8A%E8%BF%9B%E8%A1%8C%E4%B8%BB%E9%A2%98%E4%BA%A4%E6%B5%81%EF%BC%9F)
-    - [如何优雅使用 GitHub issues？](#%E5%A6%82%E4%BD%95%E4%BC%98%E9%9B%85%E4%BD%BF%E7%94%A8-github-issues%EF%BC%9F)
-    - [如何快速找到自己想看的 Issues ？](#%E5%A6%82%E4%BD%95%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%87%AA%E5%B7%B1%E6%83%B3%E7%9C%8B%E7%9A%84-issues-%EF%BC%9F)
-    - [如何让别人快速查看 GitHub 页面某处内容？](#%E5%A6%82%E4%BD%95%E8%AE%A9%E5%88%AB%E4%BA%BA%E5%BF%AB%E9%80%9F%E6%9F%A5%E7%9C%8B-github-%E9%A1%B5%E9%9D%A2%E6%9F%90%E5%A4%84%E5%86%85%E5%AE%B9%EF%BC%9F)
-    - [邮箱被 GitHub 消息炸了咋办？](#%E9%82%AE%E7%AE%B1%E8%A2%AB-github-%E6%B6%88%E6%81%AF%E7%82%B8%E4%BA%86%E5%92%8B%E5%8A%9E%EF%BC%9F)
-    - [如何了解同伴们在 GitHub 上的动态？](#%E5%A6%82%E4%BD%95%E4%BA%86%E8%A7%A3%E5%90%8C%E4%BC%B4%E4%BB%AC%E5%9C%A8-github-%E4%B8%8A%E7%9A%84%E5%8A%A8%E6%80%81%EF%BC%9F)
-  - [CHANGELOG](#changelog)
+
+- [能在 GitHub 网页上完成常规操作](#%E8%83%BD%E5%9C%A8-github-%E7%BD%91%E9%A1%B5%E4%B8%8A%E5%AE%8C%E6%88%90%E5%B8%B8%E8%A7%84%E6%93%8D%E4%BD%9C)
+  - [增删改文档](#%E5%A2%9E%E5%88%A0%E6%94%B9%E6%96%87%E6%A1%A3)
+  - [创建文件夹](#%E5%88%9B%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9)
+  - [查看修改记录、添加评注](#%E6%9F%A5%E7%9C%8B%E4%BF%AE%E6%94%B9%E8%AE%B0%E5%BD%95%E3%80%81%E6%B7%BB%E5%8A%A0%E8%AF%84%E6%B3%A8)
+- [能快速找到要用的仓库](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E4%BB%93%E5%BA%93)
+- [能快速找到要用的文件（web 版检索）](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E6%96%87%E4%BB%B6%EF%BC%88web-%E7%89%88%E6%A3%80%E7%B4%A2%EF%BC%89)
+  - [找某个仓库里的文件](#%E6%89%BE%E6%9F%90%E4%B8%AA%E4%BB%93%E5%BA%93%E9%87%8C%E7%9A%84%E6%96%87%E4%BB%B6)
+  - [找某个 org 下的文件](#%E6%89%BE%E6%9F%90%E4%B8%AA-org-%E4%B8%8B%E7%9A%84%E6%96%87%E4%BB%B6)
+- [FAQ](#faq)
+  - [打开 GitHub 页面是 404 怎么办？](#%E6%89%93%E5%BC%80-github-%E9%A1%B5%E9%9D%A2%E6%98%AF-404-%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+  - [如何解决版本冲突（fix conflict）？](#%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E7%89%88%E6%9C%AC%E5%86%B2%E7%AA%81%EF%BC%88fix-conflict%EF%BC%89%EF%BC%9F)
+  - [能回退到自己想要的版本？](#%E8%83%BD%E5%9B%9E%E9%80%80%E5%88%B0%E8%87%AA%E5%B7%B1%E6%83%B3%E8%A6%81%E7%9A%84%E7%89%88%E6%9C%AC%EF%BC%9F)
+  - [如何在 GitHub 上进行主题交流？](#%E5%A6%82%E4%BD%95%E5%9C%A8-github-%E4%B8%8A%E8%BF%9B%E8%A1%8C%E4%B8%BB%E9%A2%98%E4%BA%A4%E6%B5%81%EF%BC%9F)
+  - [如何优雅使用 GitHub issues？](#%E5%A6%82%E4%BD%95%E4%BC%98%E9%9B%85%E4%BD%BF%E7%94%A8-github-issues%EF%BC%9F)
+  - [如何快速找到自己想看的 Issues ？](#%E5%A6%82%E4%BD%95%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%87%AA%E5%B7%B1%E6%83%B3%E7%9C%8B%E7%9A%84-issues-%EF%BC%9F)
+  - [如何让别人快速查看 GitHub 页面某处内容？](#%E5%A6%82%E4%BD%95%E8%AE%A9%E5%88%AB%E4%BA%BA%E5%BF%AB%E9%80%9F%E6%9F%A5%E7%9C%8B-github-%E9%A1%B5%E9%9D%A2%E6%9F%90%E5%A4%84%E5%86%85%E5%AE%B9%EF%BC%9F)
+  - [邮箱被 GitHub 消息炸了咋办？](#%E9%82%AE%E7%AE%B1%E8%A2%AB-github-%E6%B6%88%E6%81%AF%E7%82%B8%E4%BA%86%E5%92%8B%E5%8A%9E%EF%BC%9F)
+  - [如何了解同伴们在 GitHub 上的动态？](#%E5%A6%82%E4%BD%95%E4%BA%86%E8%A7%A3%E5%90%8C%E4%BC%B4%E4%BB%AC%E5%9C%A8-github-%E4%B8%8A%E7%9A%84%E5%8A%A8%E6%80%81%EF%BC%9F)
+- [CHANGELOG](#changelog)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -40,56 +40,84 @@
 
 ### 增删改文档
 
-在仓库中创建文件：
 
-。。。
 
-加上点击哪里能进入文件而非改动记录的截图。
+#### 在仓库中创建文件
+
+1. 在仓库首页点击 `create new file` 按钮：
+
+	![hbgithub_create_new_file.png](http://cardstatic.openmindclub.com/share/hbgithub_create_new_file.png)
+
+2. 填写文件名和正文内容：
+
+	![hbgithub_create_new_file2.png](http://cardstatic.openmindclub.com/share/hbgithub_create_new_file2.png)
+
+	注意：在 **code**  中新建文件，**文件名一定写上后缀**，比如 MarkDown 文档请 加上 `.md` 要不渲染不正常哦。在 **wiki 中的文件名则不需加后缀**。
+
+3. 修改好后，在「commit changes」的编辑框里注明所做改动
+4. 点击 `Commit changes` 按钮，提交你的改动：
+
+![](https://guides.github.com/activities/hello-world/commit.png)
+
+
+
+#### 修改文件
+
+1. 点击文件名进入文件展示页面
+2. 点击文本框右上角的铅笔按钮，即可进入编辑模式
+3. 后续步骤同上述 3、4 步
+
 
 ### 创建文件夹
 
-我知道你迟早发觉网页操作风险大——一不小心没保存成功，又得重来……还是本地大法好！本地如何操作？且看。。。
+如果想在网页创建文件夹，只需在新建文件的界面，在 title 输入框里，输入你想创建的文件夹名称后加` / `即可：
+
+![hbgithub_create_folder.gif](http://cardstatic.openmindclub.com/share/hbgithub_create_folder.gif)
+
+
+
+网页基础操作就这些啦~
+
+不过你迟早发觉网页操作风险大——一不小心没保存成功，又得重来……还是本地大法好！如何把仓库里的文件同步到本地来编辑？且看 [Cloning a repository from GitHub to GitHub Desktop](https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/)。把仓库同步到本地后，你会看到这个仓库的文件夹。改动后，你需要[借 GitHub  desktop 完成 commit ](https://help.github.com/desktop/guides/contributing-to-projects/committing-and-reviewing-changes-to-your-project/#3-write-a-commit-message-and-push-your-changes) 。
 
 ### 查看修改记录、添加评注
 
-。。。详见。。。
+
+如何查看文件修改记录，或评注修改内容？详见 [如何在 GitHub 上给别人反馈](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandUpAndReview#%E5%8F%8D%E9%A6%88%E6%96%B9%E5%BC%8F) 。
 
 
-
-### 及时得知队友的改动/评论动态
-
-。。。详见
 
 ## 能快速找到要用的仓库
 
 除了点击别人给你的地址，如何快速进入自己要用的仓库？
 
-登录 GitHub 后，点击导航栏最左边的 GitHub logo 、进入 dashboard 页面，就可以通过切换 table 快速查看你想找的仓库啦。
+登录 GitHub 后，点击导航栏最左边的 GitHub logo 、进入 dashboard 页面，就可以通过切换 table 快速切换 organization ，然后在页面右侧仓库列表进入你想找的仓库啦。
 
-。。。动图
-
+![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom.png?imageView2/2/w/400)
 
 
 
 ## 能快速找到要用的文件（web 版检索）
 
-那如何快速找到 GitHub 仓库内容？GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何在网页上查阅，就能存活啦：
+那如何快速找到 GitHub 仓库内容？
+
+GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何在网页上查阅，就能存活啦：
 
 ### 找某个仓库里的文件
 
 进入仓库页面后，比如你现在在的这个页面，你会发现顶部导航栏有个搜索框「search」，直接在里头输入关键词，就能搜索你想查找的内容啦。还可以通过左侧菜单栏切换你想定位的类别。
 
-。。。配图
+![hbgithub_search_repo.png](http://cardstatic.openmindclub.com/share/hbgithub_search_repo.png?imageView2/2/w/600)
 
 
 ### 找某个 org 下的文件
 
 如果不知道自己想搜索的内容在哪个仓库，还可以直接在整个 org 下搜索：
 
-- 方案一：进入这个 org 的主页，比如。。。直接在顶部导航栏搜索框中即可搜索
-- 方案二：随便点击一个 GitHub 页面，点击导航栏最左边的 GitHub logo 进入 dashboard 页面，切换为你想搜索的 org ，即可搜索该 org 下相关内容。
+- 方案一：进入这个 org 的主页，比如 https://github.com/OpenMindClub/ 直接在顶部导航栏搜索框中即可搜索
+- 方案二：随便一个 GitHub 页面，点击导航栏最左边的 GitHub logo 进入 dashboard 页面，切换为你想搜索的 organization ，即可搜索该 org 下相关内容。
 
-。。。动图
+
 
 ## FAQ
 
@@ -107,7 +135,7 @@
 1. 你没**登录**自己的 GitHub **账号**
 2. 你没成功**加入相应的 Team** 
 
-如果是第一种情况，登陆你的 GitHub 账号就成，比如在微信中点开 GitHub 链接显示 404 一般都是因为没登录。
+如果是第一种情况，登陆你的 GitHub 账号就成，比如在微信中点开 GitHub 链接显示 404 ，一般都是因为没登录。
 
 ![](http://openmindclub.zoomquiet.top/share/GitHub404.jpg?imageView2/2/w/300)
 
@@ -125,7 +153,43 @@
 
 ### 如何解决版本冲突（fix conflict）？
 
+
+
+<details>
+<summary> A: </summary>
+
+多人编辑，难免出现 conflict 。好在 fix conflict 并不复杂，你熟悉 conflict 的标记，遇到时就不会满头包啦。
+
+GitHub 会以 Conflict 标记告诉你，哪些是云端的版本，哪些是本地的版本。你**删除标记后，合并云端和本地内容为最终想要的版本，便能正常同步到云端**：
+
+	<<<<<<<   HEAD
+		
+	在这俩标记之间的通常是本地版本
+	
+	=======
+	
+	在这俩标记之间的通常是云端版本
+	
+	>>>>>>> 版本号
+
+如果还是不太明白，可以看看 [Merge • GitHub & Git Foundations - YouTube](https://www.youtube.com/watch?v=yyLiplDQtf0)。 # 需科学上网
+
+
+</details>
+
+
 ### 能回退到自己想要的版本？
+
+<details>
+<summary> A:  </summary>
+
+详见 [Reverting a commit](https://help.github.com/desktop/guides/contributing-to-projects/reverting-a-commit/)。
+
+如果你想无痕回退，可以用[这个方式强制滚回某个版本](https://github.com/ishanshan/CollaborationGuide4Shaper/blob/master/CONTENT/HbWorkingEfficiently.md#%E5%BC%BA%E5%88%B6%E6%BB%9A%E5%9B%9E%E6%9F%90%E4%B8%AA%E7%89%88%E6%9C%AC)。 
+
+</details> 
+
+
 
 ### 如何在 GitHub 上进行主题交流？
 
@@ -154,7 +218,8 @@ GitHub issue 相较常见 BBS、论坛最大的区别是它可以 Close 和 Reop
 
 ### 如何优雅使用 GitHub issues？
 
-
+<details>
+<summary> A:  </summary>
 
 无论你用 issue 来做什么，都别忘了这个几个 issue 使用规则： 
 
@@ -170,9 +235,14 @@ GitHub issue 相较常见 BBS、论坛最大的区别是它可以 Close 和 Reop
 
 issue 发布 issue 后，正文依然可编辑，且没有改动记录；所以如果你 comment 后要修订内容，只需点击 comment 右上角的编辑按钮（铅笔图标）。Issue title 也可编辑，但每一次改动都会有记录。
 
+</details> 
+
+
+
 ### 如何快速找到自己想看的 Issues ？
  
-
+<details>
+<summary> A:  </summary>
 
 如果某个仓库使用人员较多，仓库内出现大量 Issues 是正常的。
 
@@ -202,7 +272,14 @@ issue 发布 issue 后，正文依然可编辑，且没有改动记录；所以�
 GitHub 有很多隐藏的进阶玩法，建议你在页面多多点击查看哟。
 
 
+
+</details> 
+
+
 ### 如何让别人快速查看 GitHub 页面某处内容？
+
+<details>
+<summary> A:  </summary>
 
 GitHub 用多了，你可能会有这样的困扰：
 
@@ -218,9 +295,16 @@ Issue 同理，你点击一下 issue comment 的时间（比如下图 A 的位�
  
 
 
+</details> 
+
+
+
 
 
 ### 邮箱被 GitHub 消息炸了咋办？
+
+<details>
+<summary> A:  </summary>
 
 刚用 GitHub 不久，你可能就被 GitHub 动态提醒邮件炸得心神不宁，但又不想错过精彩主题交流、笔记提交&互评、活动报名等重要通知。咋整？
 
@@ -239,9 +323,14 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 
 
 
+
+</details> 
+
+
 ### 如何了解同伴们在 GitHub 上的动态？
 
-
+<details>
+<summary> A:  </summary>
 
 这么多同伴都在 GitHub 上输出创造，如何能及时了解他们的动态？
 
@@ -253,7 +342,7 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 
 ![](http://openmindclub.zoomquiet.top/share/GitHubDashboard.jpg)
 
-点击 GitHub 页面左上角的 GitHub 图标（上图箭头 1 位置），切换到 课程或部落仓库所在 organization （上图箭头 2&3），就可以看到相应学友们的动态啦。
+点击 GitHub 页面左上角的 GitHub 图标（上图箭头 1 位置），切换到仓库所在 organization （上图箭头 2&3），就可以看到相应同伴们的动态啦。
 
 
 
@@ -265,6 +354,10 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 ![](http://openmindclub.zoomquiet.top/share/GitHubDashboardissuesMention.jpg)
 
 经常查看「提到自己的 Issues」，就不易错过开智的重要消息啦。
+
+</details> 
+
+
 
 ## CHANGELOG 
 

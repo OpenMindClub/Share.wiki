@@ -103,7 +103,7 @@ repository 是 GitHub 里最基础的元素，中文一般叫做「仓库」。 
 		
 	  例如你在 GitHub issues 发起了一个主题讨论，大家异步交流探讨。如果问题解决，你及时回复最新进展/共识到这个 issue 下，并关闭此 issue ，形成一个良性闭环。除了探讨疑问，你还可以用 GitHub issues 发起活动征集参与者；汇集资源，分享创意；提交 Bug……
  
-  - **project**: 相当于看板，一个项目可以建好多张看板，还可以把 issue 引用到看板中
+  - **project**: 相当于[看板（kanban）](https://en.wikipedia.org/wiki/Kanban_(development))，一个项目可以建好多张看板，还可以把 issue 引用到看板中
   
   当然，你也可以根据特定项目需求及[各模块的功能细节差异](https://docs.google.com/spreadsheets/d/1riP4NBRfi14ZMCwCify8DjrLr-6rs0KkiRxehFT2rHs/edit#gid=526887982)（需科学上网才可访问），自行决定如何使用这些模块。
 	

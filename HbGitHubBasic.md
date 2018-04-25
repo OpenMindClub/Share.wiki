@@ -62,7 +62,7 @@ GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一�
 
 	![hbgithub_create_new_file2.png](http://cardstatic.openmindclub.com/share/hbgithub_create_new_file2.png)
 
-	注意：在 **code**  中新建文件，**文件名一定写上后缀**，比如 MarkDown 文档请 加上 `.md` 要不渲染不正常哦。在 **wiki 中的文件名则不需加后缀**。
+	注意：在 **code**  中新建文件，**文件名一定写上后缀**，比如 MarkDown 文档请 加上 `.md` 要不渲染不正常无法正常显示哦。在 **wiki 中的文件名则不需加后缀**。
 
 3. 修改好后，在「commit changes」的编辑框里注明所做改动。如果不知道怎么写比较好，可见  [commit message 用语规范](HbGitHubCommitMessage) 。
 4. 点击 `Commit changes` 按钮，提交你的改动：

@@ -11,7 +11,7 @@ GitHub 是安人集团内部协同、文档管理工具，也是开智学堂课�
 * 第二级：感觉良好，愈觉优雅
 * 第三级：觉得更好更强更快，如虎添翼难自弃
 
-各级别进阶标准可参考 [安人集团协作技能自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit?usp=sharing)（需科学上网才可访问），希望这系列攻略能助你更快如鱼得水，跃入三级 ;-)
+各级别自学及自检指引可参考 [安人集团协作技能自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit?usp=sharing)（需科学上网才可访问），希望这系列攻略能助你更快如鱼得水，跃入三级 ;-)
 
 在动身前，我需要给你一套行囊：
 
@@ -112,7 +112,7 @@ repository 是 GitHub 里最基础的元素，中文一般叫做「仓库」。 
 
 #### dashboard
 
-登录个人 GitHub 账号后，**点击页面顶部菜单栏最左侧的 GitHub logo**，进入 personal dashboard https://github.com/dashboard 。
+登录个人 GitHub 账号后，**点击页面顶部菜单栏最左侧的 GitHub logo**，即可进入 personal dashboard https://github.com/dashboard 。
 
 Dashboard 页面是你 GitHub 的枢纽，由此你可以找到所有自己有访问权限的各类资源。你可以把 dashboard 想象成电梯里的按钮，通过它你可以直达你有权限的楼层（organization）及房间（repository），也能到对应楼层（organization）看看里头的动态（news feed），了解大伙儿都在做什么。
 
@@ -127,7 +127,7 @@ Dashboard 页面是你 GitHub 的枢纽，由此你可以找到所有自己有�
 - 切换到你想查看的 organization：
 	
 	![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom.png?imageView2/2/w/400)
-- 进入 dashboard 页面：
+- 进入 dashboard 页面。页面主要元素如下：
 	
 	![hbgithub_dashboard_org2.png](http://cardstatic.openmindclub.com/share/hbgithub_dashboard_org2.png)
 	
@@ -137,7 +137,7 @@ Dashboard 页面是你 GitHub 的枢纽，由此你可以找到所有自己有�
 	- 3 News Feed：当前 organization 或账号下的新动态
 	- 4 News Feed/pull requests/issues 导航栏：点击可进入查看这些模块
 	- 5 直达当前 organization 主页的入口
-	- 6 当前 organization 仓库列表：你可以在此查找该 organization 下你有访问权限的仓库。列出来的都是你有权限的，仓库名称有浅黄色背景的是私有库，白色背景的是公开库。
+	- 6 当前 organization 仓库列表：你可以在此查找该 organization 下你有访问权限的仓库。列出来的仓库都是你有权限的，仓库名称有浅黄色背景的是私有库，白色背景的是公开库
 
 注意：请一定记住如何进入 dashboard 页面，因为你会经常用到。 # 记不住就直接添加到收藏夹吧！
 
@@ -159,7 +159,7 @@ Dashboard 页面是你 GitHub 的枢纽，由此你可以找到所有自己有�
 
 以上概念更官方的解释，及更多 GitHub 概念，可见 [GitHub Glossary - User Documentation](https://help.github.com/articles/github-glossary/)。不过更建议你使用 GitHub 至少一周，对 GitHub 有更多直观的感知后别再查看哦。
 
-
+<br> 
 
 好，大致了解 GitHub 世界有啥，真刀实枪的时候到了。系好裤腰带，咱们要冲出舒适区啦——
 

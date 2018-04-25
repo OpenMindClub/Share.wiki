@@ -3,9 +3,12 @@
 
 # 第一级：存活 | 安人集团简明 GitHub 练级攻略
 
-无论是文档管理还是作业提交，都需你把对应的文本信息，更新到相应 GitHub 仓库的合适位置。要想存活，你得先懂得如何在网页上完成常规文档的增删改查。再知道如何快速找到要用的仓库、资料，就不易迷失。如果再懂怎么知悉队友的动态及时响应，活下来就不是问题啦！
 
-直达电梯：
+了解了 [GitHub 世界的基础概念、做好行前准备](HbGitHub)，是时候来操练一下，完成存活挑战。 
+
+在安人集团日常协作和开智课程中，无论是文档管理还是作业提交，都需你把对应的文本信息，更新到相应 GitHub 仓库的合适位置——要想存活，你得先懂如何在网页上完成常规文档的增删改查。再知道如何快速找到要用的仓库、资料，便不易迷失。如果再懂怎么知悉队友的动态及时响应，活下来就不是问题啦！
+
+攻略直达电梯：
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -41,6 +44,9 @@
 
 ### 增删改文档
 
+GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一样只能预览及在线编辑[部分类型](https://github.com/github/markup#markups)的文件。
+
+安人团队和开智课程里最常用的文件类型 MarkDown ，拓展名一般为 `.md` 。能在仓库里增、删、改这类文档，是你存活必备技能。最容易掌握的是在网页上操作，你可以通过下述图文指引快速上手：
 
 
 #### 在仓库中创建文件
@@ -55,7 +61,7 @@
 
 	注意：在 **code**  中新建文件，**文件名一定写上后缀**，比如 MarkDown 文档请 加上 `.md` 要不渲染不正常哦。在 **wiki 中的文件名则不需加后缀**。
 
-3. 修改好后，在「commit changes」的编辑框里注明所做改动
+3. 修改好后，在「commit changes」的编辑框里注明所做改动。如果不知道怎么写比较好，可见  [commit message 用语规范](HbGitHubCommitMessage) 。
 4. 点击 `Commit changes` 按钮，提交你的改动：
 
 ![](https://guides.github.com/activities/hello-world/commit.png)
@@ -79,7 +85,11 @@
 
 网页基础操作就这些啦~
 
-不过你迟早发觉网页操作风险大——一不小心没保存成功，又得重来……还是本地大法好！如何把仓库里的文件同步到本地来编辑？且看 [Cloning a repository from GitHub to GitHub Desktop](https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/)。把仓库同步到本地后，你会看到这个仓库的文件夹。改动后，你需要[借 GitHub  desktop 完成 commit ](https://help.github.com/desktop/guides/contributing-to-projects/committing-and-reviewing-changes-to-your-project/#3-write-a-commit-message-and-push-your-changes) 。
+
+
+不过你迟早发觉，虽然网页操作最易掌握，但真的很不方便：1）编辑界面很不友好，远不如[本地 MarkDown 编辑器](https://github.com/OpenMindClub/Share/wiki/IdxCooperateBasicSkill#%E7%AC%AC%E4%B8%80%E7%BA%A7%E5%AD%98%E6%B4%BB)好用。 2）操作风险大，一不小心没保存成功，又得重来……
+
+还是本地大法好！如何把仓库里的文件同步到本地来编辑？且看 [Cloning a repository from GitHub to GitHub Desktop](https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/)。把仓库同步到本地后，你会看到这个仓库的文件夹。改动后，你[借 GitHub  desktop 完成 commit ](https://help.github.com/desktop/guides/contributing-to-projects/committing-and-reviewing-changes-to-your-project/#3-write-a-commit-message-and-push-your-changes)就能同步到云端啦。
 
 ### 查看修改记录、添加评注
 
@@ -102,7 +112,7 @@
 
 那如何快速找到 GitHub 仓库内容？
 
-GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何在网页上查阅，就能存活啦：
+GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何在网页上查阅文件，也是存活必备技能：
 
 ### 找某个仓库里的文件
 
@@ -122,12 +132,12 @@ GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何�
 
 ## FAQ
 
-
+以下常见问题欢迎按需取用：
 
 ### 打开 GitHub 页面是 404 怎么办？
 
 <details>
-<summary>A:</summary>
+<summary> A:</summary>
 
 安人集团团队仓库、开智课程所用仓库是私有库，访问需要权限。 
 
@@ -179,7 +189,7 @@ GitHub 会以 Conflict 标记告诉你，哪些是云端的版本，哪些是本
 </details>
 
 
-### 能回退到自己想要的版本？
+### 如何回退到自己想要的版本？
 
 <details>
 <summary> A:  </summary>
@@ -357,6 +367,10 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 经常查看「提到自己的 Issues」，就不易错过开智的重要消息啦。
 
 </details> 
+
+## 验证自己已能存活
+
+攻略看了那么多，是时候来检验一下自己能否存活了：
 
 
 

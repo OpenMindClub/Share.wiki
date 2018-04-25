@@ -54,6 +54,7 @@
 	- [文章编辑检查清单](HbEditorChecklist)
 	- [文档撰写指南](HbDoc)
 	- [文档命名规约](http://ishanshan.top/community/HbDocName.html)
+	- [GitHub Commit message 用语规范](HbGitHubCommitMessage)
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 	- [缩写规约](HbShortRule)

@@ -69,7 +69,7 @@ repository 是 GitHub 里最基础的元素，中文一般叫做「仓库」。 
 - 8 本仓库最后更新时间 
 - 9 fork 按钮
 
-上述各英文什么意思在下文「高频操作」中可看到，具体如何使用，详见 [「存活级别」攻略](HbGitHubBasic)。
+（上述各英文什么意思在下文「高频操作」中可看到，具体如何使用，详见 [「存活级别」攻略](HbGitHubBasic)）
 
 	
 仓库全称为 `账号/仓库名` ，比如 [OpenMindClub/tacofancy](https://github.com/OpenMindClub/tacofancy) 与 [sinker/tacofancy](https://github.com/sinker/tacofancy) ，虽然仓库名相同都是 `tacofancy` ，但这是两个不同的仓库，[OpenMindClub/tacofancy](https://github.com/OpenMindClub/tacofancy) 是 `OpenMindClub` 的仓库，[sinker/tacofancy](https://github.com/sinker/tacofancy) 是 `sinker` 的仓库。

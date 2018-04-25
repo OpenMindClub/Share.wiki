@@ -16,16 +16,19 @@
 
 - [能在 GitHub 网页上完成常规操作](#%E8%83%BD%E5%9C%A8-github-%E7%BD%91%E9%A1%B5%E4%B8%8A%E5%AE%8C%E6%88%90%E5%B8%B8%E8%A7%84%E6%93%8D%E4%BD%9C)
   - [增删改文档](#%E5%A2%9E%E5%88%A0%E6%94%B9%E6%96%87%E6%A1%A3)
+    - [在仓库中创建文件](#%E5%9C%A8%E4%BB%93%E5%BA%93%E4%B8%AD%E5%88%9B%E5%BB%BA%E6%96%87%E4%BB%B6)
+    - [修改文件](#%E4%BF%AE%E6%94%B9%E6%96%87%E4%BB%B6)
   - [创建文件夹](#%E5%88%9B%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9)
   - [查看修改记录、添加评注](#%E6%9F%A5%E7%9C%8B%E4%BF%AE%E6%94%B9%E8%AE%B0%E5%BD%95%E3%80%81%E6%B7%BB%E5%8A%A0%E8%AF%84%E6%B3%A8)
 - [能快速找到要用的仓库](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E4%BB%93%E5%BA%93)
 - [能快速找到要用的文件（web 版检索）](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E6%96%87%E4%BB%B6%EF%BC%88web-%E7%89%88%E6%A3%80%E7%B4%A2%EF%BC%89)
   - [找某个仓库里的文件](#%E6%89%BE%E6%9F%90%E4%B8%AA%E4%BB%93%E5%BA%93%E9%87%8C%E7%9A%84%E6%96%87%E4%BB%B6)
   - [找某个 org 下的文件](#%E6%89%BE%E6%9F%90%E4%B8%AA-org-%E4%B8%8B%E7%9A%84%E6%96%87%E4%BB%B6)
+- [验证自己已能存活](#%E9%AA%8C%E8%AF%81%E8%87%AA%E5%B7%B1%E5%B7%B2%E8%83%BD%E5%AD%98%E6%B4%BB)
 - [FAQ](#faq)
   - [打开 GitHub 页面是 404 怎么办？](#%E6%89%93%E5%BC%80-github-%E9%A1%B5%E9%9D%A2%E6%98%AF-404-%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
   - [如何解决版本冲突（fix conflict）？](#%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E7%89%88%E6%9C%AC%E5%86%B2%E7%AA%81%EF%BC%88fix-conflict%EF%BC%89%EF%BC%9F)
-  - [能回退到自己想要的版本？](#%E8%83%BD%E5%9B%9E%E9%80%80%E5%88%B0%E8%87%AA%E5%B7%B1%E6%83%B3%E8%A6%81%E7%9A%84%E7%89%88%E6%9C%AC%EF%BC%9F)
+  - [如何回退到自己想要的版本？](#%E5%A6%82%E4%BD%95%E5%9B%9E%E9%80%80%E5%88%B0%E8%87%AA%E5%B7%B1%E6%83%B3%E8%A6%81%E7%9A%84%E7%89%88%E6%9C%AC%EF%BC%9F)
   - [如何在 GitHub 上进行主题交流？](#%E5%A6%82%E4%BD%95%E5%9C%A8-github-%E4%B8%8A%E8%BF%9B%E8%A1%8C%E4%B8%BB%E9%A2%98%E4%BA%A4%E6%B5%81%EF%BC%9F)
   - [如何优雅使用 GitHub issues？](#%E5%A6%82%E4%BD%95%E4%BC%98%E9%9B%85%E4%BD%BF%E7%94%A8-github-issues%EF%BC%9F)
   - [如何快速找到自己想看的 Issues ？](#%E5%A6%82%E4%BD%95%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%87%AA%E5%B7%B1%E6%83%B3%E7%9C%8B%E7%9A%84-issues-%EF%BC%9F)
@@ -102,7 +105,7 @@ GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一�
 
 除了点击别人给你的地址，如何快速进入自己要用的仓库？
 
-登录 GitHub 后，点击导航栏最左边的 GitHub logo 、进入 dashboard 页面，就可以通过切换 table 快速切换 organization ，然后在页面右侧仓库列表进入你想找的仓库啦。
+登录 GitHub 后，点击导航栏最左边的 GitHub logo 、进入 dashboard 页面，就可以通过标有你名字的按钮快速切换 organization ，然后在页面右侧仓库列表进入你想找的仓库啦。
 
 ![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom.png?imageView2/2/w/400)
 
@@ -121,6 +124,7 @@ GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何�
 ![hbgithub_search_repo.png](http://cardstatic.openmindclub.com/share/hbgithub_search_repo.png?imageView2/2/w/600)
 
 
+
 ### 找某个 org 下的文件
 
 如果不知道自己想搜索的内容在哪个仓库，还可以直接在整个 org 下搜索：
@@ -128,7 +132,19 @@ GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何�
 - 方案一：进入这个 org 的主页，比如 https://github.com/OpenMindClub/ 直接在顶部导航栏搜索框中即可搜索
 - 方案二：随便一个 GitHub 页面，点击导航栏最左边的 GitHub logo 进入 dashboard 页面，切换为你想搜索的 organization ，即可搜索该 org 下相关内容。
 
+## 验证自己已能存活
 
+攻略看了那么多，是时候来做个小任务检验一下自己能否存活啦：
+
+1. 请 fork [OpenMindClub/tacofancy](https://github.com/OpenMindClub/tacofancy) 仓库到个人账号下生成自己的个人仓库 A （如果提示无法 fork 到个人账号下，通常是因为你已经 fork 过了）
+2. 在 A 仓库里新建一个文档 `TEST.md` ，在里头写下这句话：今天是（日期），我很（心情描述）
+3. 保存
+4. 把上述文档中的 `日期` 换成 `星期几` 
+5. 保存
+
+如果你有兴趣增加难度，可以试试把 `TEST.md` 放到你名字的文件夹下。
+
+Bingo！
 
 ## FAQ
 
@@ -368,14 +384,11 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 
 </details> 
 
-## 验证自己已能存活
-
-攻略看了那么多，是时候来检验一下自己能否存活了：
-
 
 
 ## CHANGELOG 
 
+- 180225 闪闪根据内测反馈修订
 - 180424 闪闪增补完图片和链接
 - 180418 闪闪创建
 

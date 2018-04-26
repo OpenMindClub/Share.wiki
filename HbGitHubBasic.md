@@ -8,7 +8,7 @@
 
 在安人集团日常协作和开智课程中，无论是文档管理还是作业提交，都需你把对应的文本信息，更新到相应 GitHub 仓库的合适位置——要想存活，你得先懂如何在网页上完成常规文档的增删改查。再知道如何快速找到要用的仓库、资料，便不易迷失。如果再懂怎么知悉队友的动态及时响应，活下来就不是问题啦！
 
-攻略直达电梯：
+攻略直达通道：
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

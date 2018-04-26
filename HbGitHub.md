@@ -102,7 +102,7 @@ repository 是 GitHub 里最基础的元素，中文一般叫做「仓库」。 
   
   - **issue**: 一般用于主题讨论、追踪议题
   		
-	  界面样式有点类似论坛，最大的好处是议题告一段落后可以关闭（close issue），以便保持主界面清爽。核心用法是持续追踪议题/任务，从发起、推进、解决到迭代等。 
+	  界面样式有点类似论坛，功能特性见 [Mastering Issues · GitHub Guides](https://guides.github.com/features/issues/) 。最大的好处是议题告一段落后可以关闭（close issue），以便保持主界面清爽。核心用法是持续追踪议题/任务，从发起、推进、解决到迭代等。 
 		
 	  例如你在 GitHub issues 发起了一个主题讨论，大家异步交流探讨。如果问题解决，你及时回复最新进展/共识到这个 issue 下，并关闭此 issue ，形成一个良性闭环。除了探讨疑问，你还可以用 GitHub issues 发起活动征集参与者；汇集资源，分享创意；提交 Bug……
  

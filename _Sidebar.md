@@ -6,12 +6,15 @@
 ## 开智用户指南
  
 - [安装使用开智学堂 App ](HbApp)
-- 提交&互评作业/笔记
-	- [视频版](HbAssignmentHandup)
-	- [图文版](HbAssignmentHandUpAndReview)
-- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
+- GitHub 使用指引
+	- [GitHub 世界基础概念](HbGitHub)
+	- [存活级别攻略](HbGitHubBasic)
+	- 提交&互评作业/笔记
+		- [视频版](HbAssignmentHandup)
+		- [图文版](HbAssignmentHandUpAndReview)
+	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
+	- [结业项目仓库 wiki 初始化&优雅使用](HbCollaborateWikiandCode)
 - [配置 GitBook ](HbGitBookSetting)
-- [结业项目仓库 wiki 初始化&优雅使用](HbCollaborateWikiandCode)
 - 线下活动指引
 	- [发起学员互助活动](HbOMeeupOrganizer)
 	- [活动摄影操作指南](HbPhotoChecklist)

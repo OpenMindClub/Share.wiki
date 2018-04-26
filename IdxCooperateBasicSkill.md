@@ -28,9 +28,8 @@
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
 	- MarkDown 编辑器推荐见下文工具推荐
 - [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）
+	- 了解 [GitHub 世界基本概念](HbGitHub)，至少达到[存活级别](HbGitHubBasic)
 	- [通过客户端同步 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
-	- 查看文件修订记录
-	- [使用 Issues 进行讨论](https://guides.github.com/features/issues/)
 	- [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
 	- 避免[业余协作姿势](http://ishanshan.top/community/HbGitHubCooperate.html)
 - Mac 的基础使用，可参看

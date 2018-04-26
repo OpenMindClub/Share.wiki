@@ -83,6 +83,8 @@
 	- 改后 http://ageibrain.ibraintv.com/share/course_psycontrol_ch3.png?imageView2/2/w/1000/format/jpg|imageMogr2/size-limit/100k! ，此时图片质量为 {"size":50513,"format":"jpeg","width":1000,"height":560,"colorModel":"ycbcr"} ![](http://ageibrain.ibraintv.com/share/course_psycontrol_ch3.png?imageView2/2/w/1000/format/jpg|imageMogr2/size-limit/100k!)
 
 
+## 相关指南
+
 
 
 ## CHANGELOG 

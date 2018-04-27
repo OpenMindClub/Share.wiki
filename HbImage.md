@@ -39,7 +39,7 @@
 
 ## 如何修图
 
-- 如果你已确定要把某张图插入文中，快捷编辑和插入方式见 [Hb7niuImageEditOnline](Hb7niuImageEditOnline.md)
+- 如果你已确定要把某张图插入文中，快捷编辑和插入方式见 [Hb7niuImageEditOnline](Hb7niuImageEditOnline)
 - [Smart Resize - 最智能的在线批量图片裁剪工具](https://www.smartresize.com/zh-cn)支持智能裁剪、识别人脸关键点、压缩图片大小。
 - 取色器
   - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)

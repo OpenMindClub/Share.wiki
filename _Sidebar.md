@@ -9,6 +9,7 @@
 - GitHub 使用指引
 	- [GitHub 世界基础概念](HbGitHub)
 	- [存活级别攻略](HbGitHubBasic)
+	- [进阶级别攻略](HbGitHubInt)
 	- 提交&互评作业/笔记
 		- [视频版](HbAssignmentHandup)
 		- [图文版](HbAssignmentHandUpAndReview)

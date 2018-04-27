@@ -85,10 +85,12 @@
 
 ## 相关指南
 
-
+- [如何快速找到高质量的可商用图片？](HbImage)
+- 安人集团常用插图库及使用方式见 [公司文章插图管理指南](https://github.com/iBrainBaby/WorkTips/wiki/HbIllustrationManage) 
 
 ## CHANGELOG 
 
+- 180427 闪闪增补相关指南
 - 180331 闪闪增加转化图片的参数
 - 180322 闪闪增加输入法常用短语编辑技巧
 - 180316 闪闪创建

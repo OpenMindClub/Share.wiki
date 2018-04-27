@@ -49,14 +49,25 @@
 
 GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一样只能预览及在线编辑[部分类型](https://github.com/github/markup#markups)的文件。
 
-安人团队和开智课程里最常用的文件类型 MarkDown ，拓展名一般为 `.md` 。能在仓库里增、删、改这类文档，是你存活必备技能。最容易掌握的是在网页上操作，你可以通过下述图文指引快速上手：
+
+先熟悉一下修改仓库文件常用入口：
+
+![hbgithub_repo_edit.png](http://cardstatic.openmindclub.com/share/hbgithub_repo_edit.png)
+
+- 1 [branch](https://help.github.com/articles/github-glossary/#branch) ：中文常叫「分支」。你可以理解为这个项目的不同版本。比如你用仓库存放你写的小说，构思了 N 个结局不确定哪个更好，就可以创建 N 各分支，写不同的版本，最后选择一个。如果是团队协作，请注意切换到你们正在共创的分支再编辑。
+- 2 create new file ：在当前分支里新建文件。
+- 3 clone or download ：把这个仓库内容同步到本地（来编辑）。
+
+安人团队和开智课程里最常用的文件类型 MarkDown ，拓展名一般为 `.md` 。能在仓库里增、删、改这类文档，是你存活必备技能。最容易掌握的是在网页上操作，你可以通过下述图文指引快速上手。
 
 
 #### 在仓库中创建文件
 
-1. 在仓库首页点击 `create new file` 按钮：
 
-	![hbgithub_create_new_file.png](http://cardstatic.openmindclub.com/share/hbgithub_create_new_file.png)
+
+1. 切换到你要编辑的 branch（通常为 master branch），在仓库首页点击 `create new file` 按钮（按钮位置见上图标记 2 ）。
+
+	
 
 2. 填写文件名和正文内容：
 
@@ -92,13 +103,43 @@ GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一�
 
 不过你迟早发觉，虽然网页操作最易掌握，但真的很不方便：1）编辑界面很不友好，远不如[本地 MarkDown 编辑器](https://github.com/OpenMindClub/Share/wiki/IdxCooperateBasicSkill#%E7%AC%AC%E4%B8%80%E7%BA%A7%E5%AD%98%E6%B4%BB)好用。 2）操作风险大，一不小心没保存成功，又得重来……
 
-还是本地大法好！如何把仓库里的文件同步到本地来编辑？且看 [Cloning a repository from GitHub to GitHub Desktop](https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/)。把仓库同步到本地后，你会看到这个仓库的文件夹。改动后，你[借 GitHub  desktop 完成 commit ](https://help.github.com/desktop/guides/contributing-to-projects/committing-and-reviewing-changes-to-your-project/#3-write-a-commit-message-and-push-your-changes)就能同步到云端啦。
+还是本地大法好！如何把仓库里的文件同步到本地来编辑？且看 [第二级：感觉良好，愈觉优雅 | 安人集团简明 GitHub 练级攻略](HbGitHubInt)。
 
 ### 查看修改记录、添加评注
 
+文件托管到 GitHub 后，你便可以方便地查看历史版本，对比版本差异：
 
-如何查看文件修改记录，或评注修改内容？详见 [如何在 GitHub 上给别人反馈](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandUpAndReview#%E5%8F%8D%E9%A6%88%E6%96%B9%E5%BC%8F) 。
+#### code 模块
 
+如果想查看仓库 code 里某文件的修改记录，可以在 web 找到该文件后，点击文本框右上角的对应按钮，查看改动记录：
+
+![hbgithub_file_history.png](http://cardstatic.openmindclub.com/share/hbgithub_file_history.png)
+
+- 1 blame ：可查看当前文件各部分的修改时间和改动人，比如 https://github.com/OpenMindClub/Share/blame/master/README.md 
+- 2 history ：可查看当前文件每次改动的变化，比如 https://github.com/OpenMindClub/Share/commits/master/README.md 
+
+在 history 页面进入具体版本即可给修改内容添加评注。具体操作见：[如何给 code  文件改动添加评注](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandUpAndReview#%E8%AF%84%E6%B3%A8%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4) 。
+
+
+#### wiki  模块
+
+wiki 模块的文档，也能查看修改记录，而且可以对比任意两个版本的修改记录哦。具体操作如下：
+
+1. 进入你想查看修改记录的文档，点击文档标题下的 revisions  链接：
+
+	![hbgithub_wiki_revision.png](http://cardstatic.openmindclub.com/share/hbgithub_wiki_revision.png)
+
+2. 进入该文档的历史页面，比如 https://github.com/OpenMindClub/Share/wiki/IdxCooperateBasicSkill/_history 。点击最右列的版本号（下图标记 A），即可查看该版本内容。在最左侧的勾选框（下图标记 B）勾选你想对比的两个版本，点击右上角的 `compare revisions` 按钮（下图标记 C），即可查看这俩版本的差异。
+
+	![hbgithub_wiki_history_compare.png](http://cardstatic.openmindclub.com/share/hbgithub_wiki_history_compare.png)
+
+美中不足的是，查看 wiki 里的文件的版本差异时，无法添加评注……所以，某个文件到底放 code 还是 wiki ，除了根据团队惯用规则，还可以根据你自己的需求和[这俩模块的特性差异](https://docs.google.com/spreadsheets/d/1riP4NBRfi14ZMCwCify8DjrLr-6rs0KkiRxehFT2rHs/edit#gid=526887982)判断哦。
+
+#### 整个仓库
+
+如果你不止想看单个文件的改动记录，还想看整个仓库的修改记录，那点击仓库首页的 commits 就好啦。不过请先切换到你想查看的 branch 哦：
+
+![hbgithub_code_commit_link.png](http://cardstatic.openmindclub.com/share/hbgithub_code_commit_link.png)
 
 
 ## 能快速找到要用的仓库
@@ -107,7 +148,7 @@ GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一�
 
 登录 GitHub 后，点击导航栏最左边的 GitHub logo 、进入 dashboard 页面，就可以通过标有你名字的按钮快速切换 organization ，然后在页面右侧仓库列表进入你想找的仓库啦。
 
-![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom.png?imageView2/2/w/400)
+![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom2.png?imageView2/2/w/400)
 
 
 
@@ -388,6 +429,7 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 
 ## CHANGELOG 
 
+- 180227 闪闪增补查看版本对比的建议
 - 180225 闪闪根据内测反馈修订
 - 180424 闪闪增补完图片和链接
 - 180418 闪闪创建

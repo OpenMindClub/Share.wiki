@@ -131,7 +131,7 @@ Dashboard 页面是你 GitHub 的枢纽，由此你可以找到所有自己有�
 	![hbgithub_account_context_switcher.png](http://cardstatic.openmindclub.com/share/hbgithub_account_context_switcher.png)
 - 切换到你想查看的 organization：
 	
-	![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom.png?imageView2/2/w/400)
+	![hbgithub_account-context-switcher-selected-dotcom.png](http://cardstatic.openmindclub.com/share/hbgithub_account-context-switcher-selected-dotcom2.png?imageView2/2/w/400)
 - 进入 dashboard 页面。页面主要元素如下：
 	
 	![hbgithub_dashboard_org2.png](http://cardstatic.openmindclub.com/share/hbgithub_dashboard_org2.png)

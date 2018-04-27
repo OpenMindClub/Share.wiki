@@ -4,7 +4,7 @@
 # 第一级：存活 | 安人集团简明 GitHub 练级攻略
 
 
-了解了 [GitHub 世界的基础概念、做好行前准备](HbGitHub)，是时候来操练一下，完成存活挑战。 
+了解了 [GitHub 世界的基础概念、做好行前准备](HbGitHub)，是时候来操练一下，完成存活挑战。
 
 在安人集团日常协作和开智课程中，无论是文档管理还是作业提交，都需你把对应的文本信息，更新到相应 GitHub 仓库的合适位置——要想存活，你得先懂如何在网页上完成常规文档的增删改查。再知道如何快速找到要用的仓库、资料，便不易迷失。如果再懂怎么知悉队友的动态及时响应，活下来就不是问题啦！
 
@@ -20,6 +20,9 @@
     - [修改文件](#%E4%BF%AE%E6%94%B9%E6%96%87%E4%BB%B6)
   - [创建文件夹](#%E5%88%9B%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9)
   - [查看修改记录、添加评注](#%E6%9F%A5%E7%9C%8B%E4%BF%AE%E6%94%B9%E8%AE%B0%E5%BD%95%E3%80%81%E6%B7%BB%E5%8A%A0%E8%AF%84%E6%B3%A8)
+    - [code 模块](#code-%E6%A8%A1%E5%9D%97)
+    - [wiki  模块](#wiki--%E6%A8%A1%E5%9D%97)
+    - [整个仓库](#%E6%95%B4%E4%B8%AA%E4%BB%93%E5%BA%93)
 - [能快速找到要用的仓库](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E4%BB%93%E5%BA%93)
 - [能快速找到要用的文件（web 版检索）](#%E8%83%BD%E5%BF%AB%E9%80%9F%E6%89%BE%E5%88%B0%E8%A6%81%E7%94%A8%E7%9A%84%E6%96%87%E4%BB%B6%EF%BC%88web-%E7%89%88%E6%A3%80%E7%B4%A2%EF%BC%89)
   - [找某个仓库里的文件](#%E6%89%BE%E6%9F%90%E4%B8%AA%E4%BB%93%E5%BA%93%E9%87%8C%E7%9A%84%E6%96%87%E4%BB%B6)
@@ -67,7 +70,7 @@ GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一�
 
 1. 切换到你要编辑的 branch（通常为 master branch），在仓库首页点击 `create new file` 按钮（按钮位置见上图标记 2 ）。
 
-	
+
 
 2. 填写文件名和正文内容：
 
@@ -115,8 +118,8 @@ GitHub 仓库如云盘一样可以存放所有类型的文件，也如云盘一�
 
 ![hbgithub_file_history.png](http://cardstatic.openmindclub.com/share/hbgithub_file_history.png)
 
-- 1 blame ：可查看当前文件各部分的修改时间和改动人，比如 https://github.com/OpenMindClub/Share/blame/master/README.md 
-- 2 history ：可查看当前文件每次改动的变化，比如 https://github.com/OpenMindClub/Share/commits/master/README.md 
+- 1 blame ：可查看当前文件各部分的修改时间和改动人，比如 https://github.com/OpenMindClub/Share/blame/master/README.md
+- 2 history ：可查看当前文件每次改动的变化，比如 https://github.com/OpenMindClub/Share/commits/master/README.md
 
 在 history 页面进入具体版本即可给修改内容添加评注。具体操作见：[如何给 code  文件改动添加评注](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandUpAndReview#%E8%AF%84%E6%B3%A8%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4) 。
 
@@ -180,7 +183,7 @@ GitHub 内容可在云端查找，也可以在本地查找。至少知晓如何�
 1. 请 fork [OpenMindClub/tacofancy](https://github.com/OpenMindClub/tacofancy) 仓库到个人账号下生成自己的个人仓库 A （如果提示无法 fork 到个人账号下，通常是因为你已经 fork 过了）
 2. 在 A 仓库里新建一个文档 `TEST.md` ，在里头写下这句话：今天是（日期），我很（心情描述）
 3. 保存
-4. 把上述文档中的 `日期` 换成 `星期几` 
+4. 把上述文档中的 `日期` 换成 `星期几`
 5. 保存
 
 如果你有兴趣增加难度，可以试试把 `TEST.md` 放到你名字的文件夹下。
@@ -196,12 +199,12 @@ Bingo！
 <details>
 <summary> A:</summary>
 
-安人集团团队仓库、开智课程所用仓库是私有库，访问需要权限。 
+安人集团团队仓库、开智课程所用仓库是私有库，访问需要权限。
 
-如果你打开某个 GitHub 链接，显示 404 ，可能有两种情况： 
+如果你打开某个 GitHub 链接，显示 404 ，可能有两种情况：
 
 1. 你没**登录**自己的 GitHub **账号**
-2. 你没成功**加入相应的 Team** 
+2. 你没成功**加入相应的 Team**
 
 如果是第一种情况，登陆你的 GitHub 账号就成，比如在微信中点开 GitHub 链接显示 404 ，一般都是因为没登录。
 
@@ -231,13 +234,13 @@ Bingo！
 GitHub 会以 Conflict 标记告诉你，哪些是云端的版本，哪些是本地的版本。你**删除标记后，合并云端和本地内容为最终想要的版本，便能正常同步到云端**：
 
 	<<<<<<<   HEAD
-		
+
 	在这俩标记之间的通常是本地版本
-	
+
 	=======
-	
+
 	在这俩标记之间的通常是云端版本
-	
+
 	>>>>>>> 版本号
 
 如果还是不太明白，可以看看 [Merge • GitHub & Git Foundations - YouTube](https://www.youtube.com/watch?v=yyLiplDQtf0)。 # 需科学上网
@@ -253,9 +256,9 @@ GitHub 会以 Conflict 标记告诉你，哪些是云端的版本，哪些是本
 
 详见 [Reverting a commit](https://help.github.com/desktop/guides/contributing-to-projects/reverting-a-commit/)。
 
-如果你想无痕回退，可以用[这个方式强制滚回某个版本](https://github.com/ishanshan/CollaborationGuide4Shaper/blob/master/CONTENT/HbWorkingEfficiently.md#%E5%BC%BA%E5%88%B6%E6%BB%9A%E5%9B%9E%E6%9F%90%E4%B8%AA%E7%89%88%E6%9C%AC)。 
+如果你想无痕回退，可以用[这个方式强制滚回某个版本](https://github.com/ishanshan/CollaborationGuide4Shaper/blob/master/CONTENT/HbWorkingEfficiently.md#%E5%BC%BA%E5%88%B6%E6%BB%9A%E5%9B%9E%E6%9F%90%E4%B8%AA%E7%89%88%E6%9C%AC)。
 
-</details> 
+</details>
 
 
 
@@ -266,17 +269,17 @@ GitHub 会以 Conflict 标记告诉你，哪些是云端的版本，哪些是本
 
 前文已说，你可以把 GitHub 当成一个主题讨论平台。如何实现？用 GitHub issue 就好啦——你可以在 GitHub issues 发起议题，或参与已有议题。
 
-在 GitHub issues 参与讨论时，你如果认同某条 comment ，可以点击该 comment 右上角的表情按钮，回应 大拇指/笑脸/礼花/爱心。 
+在 GitHub issues 参与讨论时，你如果认同某条 comment ，可以点击该 comment 右上角的表情按钮，回应 大拇指/笑脸/礼花/爱心。
 
-如果你想回复某条 comment 展开讨论，可以用 MarkDown 格式引用你想讨论的句子，空一行后回复。 
+如果你想回复某条 comment 展开讨论，可以用 MarkDown 格式引用你想讨论的句子，空一行后回复。
 
-例如： 
+例如：
 
 ![](http://ww4.sinaimg.cn/large/006y8lVagw1fajdgufcrzj30j508gwgc.jpg)
 
 
 
-GitHub issue 相较常见 BBS、论坛最大的区别是它可以 Close 和 Reopen 。 
+GitHub issue 相较常见 BBS、论坛最大的区别是它可以 Close 和 Reopen 。
 
 如果你发起的议题已经讨论完毕，请及时回复（comment）最新进展/解决方案到这个 issue 下并 Close issue，有始有终，让大伙儿知道这个议题已完成；同时保持主界面清爽。
 
@@ -289,26 +292,26 @@ GitHub issue 相较常见 BBS、论坛最大的区别是它可以 Close 和 Reop
 <details>
 <summary> A:  </summary>
 
-无论你用 issue 来做什么，都别忘了这个几个 issue 使用规则： 
+无论你用 issue 来做什么，都别忘了这个几个 issue 使用规则：
 
-#### 1. 一个 issue 只讨论一个问题 
+#### 1. 一个 issue 只讨论一个问题
 
-一个 issue 发布多个问题，比如 title 为「2w 课程疑问」的 issue 下有五六个当周疑问，相较一个 issue 只讨论一个问题，你觉得哪个 issue 更便于展开讨论、追踪和后期归档？ 
+一个 issue 发布多个问题，比如 title 为「2w 课程疑问」的 issue 下有五六个当周疑问，相较一个 issue 只讨论一个问题，你觉得哪个 issue 更便于展开讨论、追踪和后期归档？
 
-#### 2. issue title 力求简短准确地描述问题 
+#### 2. issue title 力求简短准确地描述问题
 
-例如「写作实践中遇到的一些问题」 VS 「如何利用积累的卡片写出一篇文章？」 ，你更倾向点开哪个 issue 参与讨论？ 
+例如「写作实践中遇到的一些问题」 VS 「如何利用积累的卡片写出一篇文章？」 ，你更倾向点开哪个 issue 参与讨论？
 
-#### 3. issue 发布后不可删除，只能修改 title、正文或 close 
+#### 3. issue 发布后不可删除，只能修改 title、正文或 close
 
 issue 发布 issue 后，正文依然可编辑，且没有改动记录；所以如果你 comment 后要修订内容，只需点击 comment 右上角的编辑按钮（铅笔图标）。Issue title 也可编辑，但每一次改动都会有记录。
 
-</details> 
+</details>
 
 
 
 ### 如何快速找到自己想看的 Issues ？
- 
+
 <details>
 <summary> A:  </summary>
 
@@ -319,18 +322,18 @@ issue 发布 issue 后，正文依然可编辑，且没有改动记录；所以�
 #### 1. 全文检索
 
 如下图所示，你可以在 Issues 的搜索框，检索 Issues 全文内容：
-	
+
 ![](http://openmindclub.zoomquiet.top/share/IssuesSearch.jpg)
 
 
 #### 2. 自定义筛选
 
 如下图所示，你还可以根据不同维度，筛选你想看的 Issues ：
-	
+
 ![](http://openmindclub.zoomquiet.top/share/IssuesFilter.png)
-	
+
 甚至：
-	
+
 ![](http://openmindclub.zoomquiet.top/share/IssuesSort.png)
 
 
@@ -341,7 +344,7 @@ GitHub 有很多隐藏的进阶玩法，建议你在页面多多点击查看哟�
 
 
 
-</details> 
+</details>
 
 
 ### 如何让别人快速查看 GitHub 页面某处内容？
@@ -352,18 +355,18 @@ GitHub 有很多隐藏的进阶玩法，建议你在页面多多点击查看哟�
 GitHub 用多了，你可能会有这样的困扰：
 
 
-- 有些 issue 很长，想让别人只看其中一个 comment ，有什么快捷方式吗？ 直接复制 comment 文字内容或截图发给对方当然 OK ，但如果对方想回应这个 comment 呢？ 
+- 有些 issue 很长，想让别人只看其中一个 comment ，有什么快捷方式吗？ 直接复制 comment 文字内容或截图发给对方当然 OK ，但如果对方想回应这个 comment 呢？
 - 有些 GitHub 页面内容很多很长，想让别人快速查看某个部分的内容，有什么办法吗？
 
 GitHub 都有优雅的解决方案——GitHub 页面隐含了非常多锚点，你一点击，便能快速定位一些内容。啥意思？你点击一下这个问题的标题，然后观察一下地址栏 URL 的变化？没错，点击一下就可以获取快速跳到这个标题位置的链接啦！这类可以快速定位页面内内容的标记就是**「锚点」**。
 
 Issue 同理，你点击一下 issue comment 的时间（比如下图 A 的位置），会发现该页面地址末尾出现了 「#issuecomment-balabala」 ，再把此时的网页地址发给对方就可以啦：
 
- ![](http://openmindclub.zoomquiet.top/share/IssueAchor.jpg) 
- 
+ ![](http://openmindclub.zoomquiet.top/share/IssueAchor.jpg)
 
 
-</details> 
+
+</details>
 
 
 
@@ -392,7 +395,7 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 
 
 
-</details> 
+</details>
 
 
 ### 如何了解同伴们在 GitHub 上的动态？
@@ -423,14 +426,13 @@ BTW，遇到问题先找官方文档查阅一手资料是很多高手的默认�
 
 经常查看「提到自己的 Issues」，就不易错过开智的重要消息啦。
 
-</details> 
+</details>
 
 
 
-## CHANGELOG 
+## CHANGELOG
 
 - 180227 闪闪增补查看版本对比的建议
 - 180225 闪闪根据内测反馈修订
 - 180424 闪闪增补完图片和链接
 - 180418 闪闪创建
-

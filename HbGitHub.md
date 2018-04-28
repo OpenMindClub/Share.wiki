@@ -12,7 +12,7 @@
 一般来说，从初见 GitHub 到爱上 GitHub ，你会经历这三阶段：
 
 * [第一级：存活](HbGitHubBasic)
-* 第二级：感觉良好，愈觉优雅
+* [第二级：感觉良好，愈觉优雅](HbGitHubBasicInt)
 * 第三级：觉得更好更强更快，如虎添翼难自弃
 
 各级别自学及自检指引可参考 [安人集团协作技能自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit?usp=sharing)（需科学上网才可访问），希望这系列攻略能助你更快如鱼得水，跃入三级 ;-)
@@ -170,9 +170,8 @@ Dashboard 页面是你 GitHub 的枢纽，由此你可以找到所有自己有�
 
 
 * [第一级：存活](HbGitHubBasic)
-* 第二级：感觉良好，愈觉优雅
-* 第三级：觉得更好更强更快，如虎添翼难自弃
-
+* [第二级：感觉良好，愈觉优雅](HbGitHubBasicInt)
+* 第三级：觉得更好更强更快，如虎添翼难自弃（请直接按  [安人集团协作技能自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit?usp=sharing) 中的指引链接自学自检）
 
 ## CHANGELOG 
 

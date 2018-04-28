@@ -16,6 +16,8 @@
 	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
 	- [结业项目仓库 wiki 初始化&优雅使用](HbCollaborateWikiandCode)
 - [配置 GitBook ](HbGitBookSetting)
+- Zotero 使用指引
+	- [存活级别攻略](HbZoteroBasic)
 - 线下活动指引
 	- [发起学员互助活动](HbOMeeupOrganizer)
 	- [活动摄影操作指南](HbPhotoChecklist)

@@ -48,6 +48,7 @@
 
 - 素养
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
+	- [协作技能自学&自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit#gid=0)
 	- [职场基础素养](HbWorkStyleBasic)
 	- [职场快速进阶心法](HbWorkStyleAdvanced)
 	- [招聘面试指南](HbEmploy)

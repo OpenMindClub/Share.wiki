@@ -42,6 +42,8 @@
 	- 常用操作见 [Zotero文献管理 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero)
 	- 新手尤其注意按 [Zotero（1）：文献管理软件Zotero基础及进阶示范 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero1.html) 设置 Dropbox 保存文档，或参考 [sync [Zotero Documentation]](https://www.zotero.org/support/sync) 最后一个组块的建议，设置第三方云盘保存文档，要不你的存储空间会很快满的……
 
+更多协作技能自学&自检指引见 [协作技能自学&自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit#gid=0) 。
+
 ## 工具推荐
 
 安人集团协作系统和机制对很多伙伴来说都比较新鲜，你刚开始可能觉得认知负荷超大，但随着上身的内隐模式越来越多，你将越发觉得其优雅高效。
@@ -144,6 +146,7 @@
 
 ## CHANGELOG
 
+- 180428 闪闪增补[协作技能自学&自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit#gid=0)
 - 180325 闪闪把 MarkDown 资料更换为 [HbMarkdownTrick](https://github.com/ishanshan/CollaborationGuide4Shaper/tree/master/CONTENT/HbMarkdownTrick.md)，并借鉴 [简明 Vim 练级攻略 | | 酷 壳 - CoolShell](https://coolshell.cn/articles/5426.html) 重构组块
 - 180322 闪闪把图片处理相关资料迁移到 [HbImage](HbImage)
 - 180315 闪闪增补基础协作工具

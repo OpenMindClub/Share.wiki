@@ -19,6 +19,7 @@
 - Zotero 使用指引
 	- [存活级别攻略](HbZoteroBasic)
 	- [进阶级别攻略](HbZoteroInt)
+- [MagicAltmetric](https://github.com/OpenMindClub/Share/wiki/MagicAltmetric.md)
 - 线下活动指引
 	- [发起学员互助活动](HbOMeeupOrganizer)
 	- [活动摄影操作指南](HbPhotoChecklist)

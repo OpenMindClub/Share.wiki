@@ -26,6 +26,8 @@
   - [免费图片 - Pixabay](https://pixabay.com/)
   - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
   - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
+  - [Unsplash | Free High-Resolution Photos](https://unsplash.com/)
+  - [Free vectors, photos and PSD Downloads | Freepik](http://www.freepik.com/)
   - [10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
   - [高清图库-优设导航](http://hao.uisdc.com/photo/)
 
@@ -57,6 +59,7 @@
 
 ## CHANGELOG 
 
+- 180429 闪闪增补两个图库地址
 - 180404 闪闪增补 Smart Resize
 - 180322 闪闪创建
 

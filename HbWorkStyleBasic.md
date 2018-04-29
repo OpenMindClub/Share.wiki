@@ -77,9 +77,7 @@
 	正确做法：
 
 	- 共享给指定用户，且通过 Gmail  账号共享而不是其它域名邮箱。
-	- 共享给公司同事时，请通过 Google group 快速共享，而非一个个添加同事账号，避免遗漏，也减少未来移除的麻烦。具体各小组的 Google group 地址，请见公司信息追踪表：
-		* [开智公司追踪表 - Google 表格](https://docs.google.com/spreadsheets/d/1IOHveO2vAoGgbppd4Z4lmOZlV5oTyEosxylqJmPNkUE/edit#gid=1011182012)
-		* [爱贝睿公司追踪表 - Google 表格](https://docs.google.com/spreadsheets/d/1StusTs2Xurx9KtZEouAfBcdOwGnqMRPtOmTs9Cs9_qk/edit#gid=0)
+	- 共享给公司同事时，请通过 Google group 快速共享，而非一个个添加同事账号，避免遗漏，也减少未来移除的麻烦，操作详见 [安人集团 Google sheet 使用技巧](https://github.com/iBrainBaby/WorkTips/wiki/HbGoogleSheet#%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E8%A1%A8%E6%A0%BC) 。
 
 
 
@@ -167,6 +165,7 @@
 
 ## CHANGELOG 
 
+- 180429 闪闪更新 Google docs 使用要点
 - 180327 闪闪更新不同类型事务的处理原因
 - 180320 闪闪增补老阳给的资料
 - 180303 闪闪从内部仓库迁移到公开库

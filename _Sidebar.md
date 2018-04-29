@@ -6,12 +6,20 @@
 ## 开智用户指南
  
 - [安装使用开智学堂 App ](HbApp)
-- 提交&互评作业/笔记
-	- [视频版](HbAssignmentHandup)
-	- [图文版](HbAssignmentHandUpAndReview)
-- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
+- GitHub 使用指引
+	- [GitHub 世界基础概念](HbGitHub)
+	- [存活级别攻略](HbGitHubBasic)
+	- [进阶级别攻略](HbGitHubInt)
+	- 提交&互评作业/笔记
+		- [视频版](HbAssignmentHandup)
+		- [图文版](HbAssignmentHandUpAndReview)
+	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
+	- [结业项目仓库 wiki 初始化&优雅使用](HbCollaborateWikiandCode)
 - [配置 GitBook ](HbGitBookSetting)
-- [结业项目仓库 wiki 初始化&优雅使用](HbCollaborateWikiandCode)
+- Zotero 使用指引
+	- [存活级别攻略](HbZoteroBasic)
+	- [进阶级别攻略](HbZoteroInt)
+- [MagicAltmetric](https://github.com/OpenMindClub/Share/wiki/MagicAltmetric.md)
 - 线下活动指引
 	- [发起学员互助活动](HbOMeeupOrganizer)
 	- [活动摄影操作指南](HbPhotoChecklist)
@@ -41,6 +49,7 @@
 
 - 素养
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
+	- [协作技能自学&自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit#gid=0)
 	- [职场基础素养](HbWorkStyleBasic)
 	- [职场快速进阶心法](HbWorkStyleAdvanced)
 	- [招聘面试指南](HbEmploy)
@@ -54,6 +63,7 @@
 	- [文章编辑检查清单](HbEditorChecklist)
 	- [文档撰写指南](HbDoc)
 	- [文档命名规约](http://ishanshan.top/community/HbDocName.html)
+	- [GitHub Commit message 用语规范](HbGitHubCommitMessage)
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 	- [缩写规约](HbShortRule)

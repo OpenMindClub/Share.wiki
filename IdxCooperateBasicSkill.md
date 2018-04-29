@@ -28,9 +28,8 @@
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
 	- MarkDown 编辑器推荐见下文工具推荐
 - [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）
+	- 了解 [GitHub 世界基本概念](HbGitHub)，至少达到[存活级别](HbGitHubBasic)
 	- [通过客户端同步 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
-	- 查看文件修订记录
-	- [使用 Issues 进行讨论](https://guides.github.com/features/issues/)
 	- [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
 	- 避免[业余协作姿势](http://ishanshan.top/community/HbGitHubCooperate.html)
 - Mac 的基础使用，可参看
@@ -42,6 +41,8 @@
 - （教研类同事需掌握）使用 [Zotero](https://www.zotero.org/) 收集、阅读、共享论文&网页&PDF 等研究资料：
 	- 常用操作见 [Zotero文献管理 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero)
 	- 新手尤其注意按 [Zotero（1）：文献管理软件Zotero基础及进阶示范 - 阳志平的网志](http://www.yangzhiping.com/tech/zotero1.html) 设置 Dropbox 保存文档，或参考 [sync [Zotero Documentation]](https://www.zotero.org/support/sync) 最后一个组块的建议，设置第三方云盘保存文档，要不你的存储空间会很快满的……
+
+更多协作技能自学&自检指引见 [协作技能自学&自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit#gid=0) 。
 
 ## 工具推荐
 
@@ -145,6 +146,7 @@
 
 ## CHANGELOG
 
+- 180428 闪闪增补[协作技能自学&自检清单](https://docs.google.com/spreadsheets/d/1xdfbrkQgvuV0FvD5uGFEQ070GC2Ybi2yenDEQAmRj9o/edit#gid=0)
 - 180325 闪闪把 MarkDown 资料更换为 [HbMarkdownTrick](https://github.com/ishanshan/CollaborationGuide4Shaper/tree/master/CONTENT/HbMarkdownTrick.md)，并借鉴 [简明 Vim 练级攻略 | | 酷 壳 - CoolShell](https://coolshell.cn/articles/5426.html) 重构组块
 - 180322 闪闪把图片处理相关资料迁移到 [HbImage](HbImage)
 - 180315 闪闪增补基础协作工具

@@ -122,7 +122,7 @@ Zotero 是安人集团常用的文献管理软件，可以方便地收集、组�
 ![](https://ws3.sinaimg.cn/large/006tNc79ly1fqs5um1gkdj30ex06atcp.jpg)
 
 ## CHANGELOG
-- 20170428 补充第四五部分
+- 20180428 补充第四五部分
 
 - 20170910 王超创建（绝大部分 copy 自老阳日志）
 

@@ -28,20 +28,14 @@
 - 课程资料
    - 信息分析
       - [预习建议](https://github.com/OpenMindClub/Share/wiki/SuggestionIACoursePreview)
-      - [预约表单](http://openmind.mikecrm.com/OHkk5zt)
+      - [预约表单](http://mindtools.openmindclub.com/)
 	- 认知写作学
 		- [预习建议](SuggestionWriterCoursePreview)
-		- 	[预约表](http://openmind.mikecrm.com/jiNem7u)
+		- 	[预约表](http://cogwriter.openmindclub.com/)
 	- Python 基础班
 		- [预习建议](SuggestionPy101Preview)
-		- [预约表](http://openmind.mikecrm.com/9CwckQ3)
+		- [预约表](http://python.openmindclub.com/)
 		- [往期优秀实践](IdxGoodPracticePyCourse)
-	- 深度学习基础班
-		- [预习建议](SuggestionDeepLearning101Preview)
-		- [预约表](http://openmind.mikecrm.com/TlVZ3XB)
-	- [像黑客一样创作预约表](http://openmind.mikecrm.com/sVE4SL)
-
-
 
 ## 安人团队共创指南
 
@@ -62,9 +56,7 @@
 - 规约
 	- [文章编辑检查清单](HbEditorChecklist)
 	- [文档撰写指南](HbDoc)
-	- [文档命名规约](http://ishanshan.top/community/HbDocName.html)
 	- [GitHub Commit message 用语规范](HbGitHubCommitMessage)
-	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
 	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 	- [缩写规约](HbShortRule)
 

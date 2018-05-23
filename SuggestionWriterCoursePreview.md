@@ -30,18 +30,18 @@
 - Markdown 写作
 	- 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
 	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
-- [GitHub](https://github.com/)（**会网页版和[客户端](https://desktop.github.com/)常用操作即可**， Git 命令非必需）
-	- [通过客户端提交 MarkDown 文件](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
+- [GitHub](https://github.com/)（**会网页版和常用操作即可**，客户端与 Git 命令非必需）
+	- 通过 github 网页提交作业
 	- 查看文件修订记录
 	- [使用 Issue 进行讨论](https://guides.github.com/features/issues/)
 	- [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
 
 课程信息含量非常大，建议你开始养成固定的阅读、写作习惯，开课后每周至少预留 10h 空闲时间，以便顺利进入学习状态哦~
 
-认知写作学课程将是一段充满挑战与惊喜的旅程，预约课程请点：http://cogwriter.openmindclub.com/
+认知写作学课程将是一段充满挑战与惊喜的旅程，预约课程请点：http://openmind.mikecrm.com/FhFc9GN
 
 ## CHANGELOG 
-
+- 180523 阿宁修改为六期
 - 170908 雪莹修订
 - 170227 卓璇修订
 - 160728 雪莹增补课程其他参考书目

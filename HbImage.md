@@ -29,7 +29,9 @@
   - [Unsplash | Free High-Resolution Photos](https://unsplash.com/)
   - [Free vectors, photos and PSD Downloads | Freepik](http://www.freepik.com/)
   - [10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
+  - [Hand-picked free photos for your inspiration - Magdeleine](https://magdeleine.co/)
   - [高清图库-优设导航](http://hao.uisdc.com/photo/)
+ 
 
 
 ### 公司已购买的付费图库
@@ -58,7 +60,7 @@
 
 
 ## CHANGELOG 
-
+- 180801 珈瑜增补一个图库地址
 - 180429 闪闪增补两个图库地址
 - 180404 闪闪增补 Smart Resize
 - 180322 闪闪创建

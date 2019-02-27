@@ -209,19 +209,138 @@ PS：以下主要为五道口附近活动场地，点击场地名称即可查看
 
 # 深圳
 
+## [1258老树咖啡(科技园店)](https://j.map.baidu.com/7UAfO)
+
+- 地址：深圳市南山区科兴路11-6，深大地铁站 A4 口
+- 会场：三楼情人桌
+- 容纳人数：20 人左右
+- 设备：
+  - 投影
+  - 幕布
+- 价格：半天，¥ 400～450
+  - 其中最低消费 400
+  - 投影、幕布可选， 50
+- WIFI
+  - 有无：有
+  - 速度
+    - 下行 11.3 Mbps
+    - 上传 4.3 Mbps
+
+### 场地照片
+
+#### 内景
+
+![nei](https://ws1.sinaimg.cn/large/006tNbRwgy1fxy43agby0j30sg0lcn1g.jpg)
+
+#### 外景
+
+![wai](https://ws4.sinaimg.cn/large/006tNbRwgy1fxy42vegayj30sg0lcjyi.jpg)
+
+## 萨姆王披萨屋（泰然店）
+
+- 地址：深圳市福田区车公庙泰然大厦 B 座 1 楼 L-21 号商铺
+- 会议室总数：1
+- 会场：餐厅
+- 面积：80 $m^2$
+- 层高：2.6 m
+- 楼层：1 层
+- 价格：半天，10 人，¥ 750；20 人，¥ 1180
+  - 含茶歇，茶歇包含新鲜招牌水果茶，甜品小食，咖啡（不续杯），水果拼盘
+- 容纳人数：
+  - 董事会布局：10
+  - 鱼骨式布局：28
+  - 宴会式布局：30
+- 设备：
+  - 投影
+  - 幕布
+  - 话筒
+  - 音响
+- 联系
+  - 人：刘砾霞
+  - Tel：130 0303 5745
+
+### 场地照片
+
+#### 内景
+
+![nei](https://ws3.sinaimg.cn/large/006tNbRwgy1fxy5ipf2e8j30u0140kdn.jpg)
+
+#### 外景
+
+![wai](https://ws3.sinaimg.cn/large/006tNbRwgy1fxy5jqd1jtj31400u0kjn.jpg)
+
+## 伞友咖啡
+
+- 地址：深圳市南山区科技园南区粤兴三道虚拟大学园产业化大楼一楼
+- 会议室总数：4
+- 会场：细胞房
+- 面积：20 $m^2$
+- 层高：4 m
+- 楼层：2 层
+- 价格：半天，¥ 600
+  - 含柠檬水，其他消费另计
+- 容纳人数：
+  - 董事会布局：12
+  - 鱼骨式布局：20
+  - 宴会式布局：20
+
+### 场地照片
+
+#### 内景_细胞房
+
+![xibao](https://ws2.sinaimg.cn/large/006tNbRwgy1fxy5yskbq9j30sg0lcwji.jpg)
+
+#### 内景_咖啡厅
+
+![kafeiting](https://ws4.sinaimg.cn/large/006tNbRwgy1fxy5ws3lh7j30sg0fsdjv.jpg)
+
+#### 内景_创业房
+
+![chuangyefang](https://ws4.sinaimg.cn/large/006tNbRwgy1fxy616b80xj30sg0lcwit.jpg)
+
+#### 外景
+
+![wai](https://ws1.sinaimg.cn/large/006tNbRwgy1fxy5vphgxdj30k10dvmzy.jpg)
+
+## 火狼设计服务中心
+
+- 地址：深圳南山区科技生态园 2 栋 A 座 301
+- 会议室总数：1
+- 会场：小厅
+- 面积：100 $m^2$
+- 层高：6 m
+- 楼层：3 层
+- 价格：半天，¥ 800
+  - 亦可按最低消费：人均 40～50 元
+- 容纳人数：20～30
+- 设备：
+  - 投影
+  - 幕布
+- 联系：
+  - 赖乐非店长
+  - WeChat，YR99994
+
+### 场地照片
+
+#### 内景
+
+![nei](https://ws1.sinaimg.cn/large/006tNbRwgy1fxy6cnbt4kj30sg0lcjxi.jpg)
+
+#### 外景
+
+![wai](https://ws1.sinaimg.cn/large/006tNbRwgy1fxy6cylh0dj30sg0lcdlv.jpg)
+
 ## [花慕西咖啡(科技园店)](http://www.dianping.com/shop/15095455)
 
 - 人均: 30元
 - 地址: 南山区 高新南十二道康佳研发大厦1楼(近7-11)
 - 电话: 0755-86958181
 
-## 1258老树咖啡(科技园店)
+## 其他场地资源清单
 
-- 地址：科兴路11号深南花园B座1楼（地铁深大站A4出口）
-- 价钱：喝饮料人均30左右，吃饭人均50左右。
-- 备注：有wifi，场地大，中午人少，有大桌也有包间，小包最低消费268
-- [大众点评链接]http://m.dianping.com/appshare/shop/522157?from=singlemessage&isappinstalled=1
-
+- EventTool_活动执行工具导航_活动策划_公关活动_会议策划_演艺策划-EventTool 活动工具网址导航. (n.d.). Retrieved December 7, 2018, from http://www.eventtool.cc/
+- 【会小二】中国领先的会议场地、活动资源在线预订平台官网. (n.d.). Retrieved December 6, 2018, from https://www.huixiaoer.com/
+- 活动行 - 精彩城市生活，尽在活动行！方便发布活动_接受报名_售票付款_在线购票_快速签到_手机验票_活动管理. (n.d.). Retrieved December 7, 2018, from http://www.huodongxing.com/
 
 # 广州
 

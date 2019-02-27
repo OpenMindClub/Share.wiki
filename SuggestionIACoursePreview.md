@@ -30,12 +30,6 @@
 - Markdown 
   - 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
   - MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
-- [GitHub](https://github.com/)（**会网页版和[客户端](https://desktop.github.com/)常用操作即可**， Git 命令非必需）
-  - [通过客户端提交 MarkDown 文件](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
-  - 查看文件修订记录
-  - [使用 Issue 进行讨论](https://guides.github.com/features/issues/)
-  - [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
-
 
 
 ## 3. 实践工具推荐
@@ -63,6 +57,7 @@
 
 ## Changelog
 
+- 181203 雪莹删除 GitHub 相关内容
 - 180920 李晴修订预习书目
 - 180420 雪莹修订
 - 180420 珈瑜创建
